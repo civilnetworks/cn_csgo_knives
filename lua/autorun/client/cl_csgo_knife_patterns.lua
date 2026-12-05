@@ -30,6 +30,7 @@ P.Patterns = {
 	chainlink = { weights = { MAT .. "cs2_chainlink_w1.png", MAT .. "cs2_chainlink_w2.png", MAT .. "cs2_chainlink_w3.png" } },
 	tape = { weights = { MAT .. "cs2_tape_w1.png", MAT .. "cs2_tape_w2.png", MAT .. "cs2_tape_w3.png" } },
 	forced = { image = MAT .. "cs2_forced.jpg" },
+	triangles = { weights = { MAT .. "cs2_triangles_w1.png", MAT .. "cs2_triangles_w2.png", MAT .. "cs2_triangles_w3.png" } },
 }
 
 local function C(r, g, b) return { r, g, b } end
@@ -57,6 +58,27 @@ P.Skins = {
 		brightness = 1, wearStyle = "both",
 		name = "Case Hardened", pattern = "oiled", roll = "offset_rotate", scale = 0.5, rot = 0,
 		gain = { 0.4831, 0.6369, 0.9114 }, add = { 0.0686, -0.0709, -0.2299 },
+	},
+	creamy = {
+		brightness = 1,
+		name = "Creamy", pattern = "triangles", roll = "offset", exact = true, scale = 1, rot = 0,
+		colors = { C(0.17, 0.17, 0.18), C(0.93, 0.33, 0.47), C(0.15, 0.70, 0.80), C(0.95, 0.90, 0.82) },
+	},
+	plasma = {
+		brightness = 1,
+		name = "Plasma", pattern = "smoke2", roll = "offset", exact = true, scale = 0.8, rot = 0,
+		colors = { C(0.06, 0.01, 0.16), C(0.55, 0.08, 0.95), C(0.05, 0.85, 1.0), C(0.85, 0.92, 1.0) },
+		animate = { fps = 30, drift = 0.22, sway = 0.08, spin = 12, pulse = { speed = 3.2, amount = 0.18 } },
+	},
+	aurora_drift = {
+		brightness = 1,
+		name = "Aurora Drift", pattern = "smoke", roll = "offset", exact = true, scale = 0.7, rot = 0,
+		colors = { C(0.02, 0.04, 0.10), C(0.10, 0.90, 0.45), C(0.05, 0.60, 0.60), C(0.60, 1.0, 0.70) },
+		animate = { fps = 30, drift = 0.03, sway = 0.05, setTime = 6, colorSets = {
+			{ C(0.02, 0.04, 0.10), C(0.10, 0.90, 0.45), C(0.05, 0.60, 0.60), C(0.60, 1.0, 0.70) },
+			{ C(0.03, 0.03, 0.12), C(0.50, 0.15, 0.85), C(0.10, 0.80, 0.40), C(0.90, 0.40, 0.80) },
+			{ C(0.04, 0.02, 0.10), C(0.95, 0.30, 0.60), C(0.45, 0.10, 0.80), C(0.10, 0.80, 0.70) },
+		} },
 	},
 	marblefade = {
 		brightness = 0.9,
@@ -348,6 +370,7 @@ P.Knives = {
 			csgo_karambit_doppler = { skin = "doppler", material = "models/csgo_knife/karam", vmt = "painted", fallbackSeed = 0 },
 			csgo_karambit_gamma_doppler_emerald = { skin = "gamma_doppler", material = "models/csgo_knife/karam", vmt = "painted", fallbackSeed = 0 },
 			csgo_karambit_doppler_p1 = { skin = "doppler_p1", material = "models/csgo_knife/karam", vmt = "painted", fallbackSeed = 0 },
+			csgo_karambit_creamy = { skin = "creamy", material = "models/csgo_knife/karam", vmt = "painted", fallbackSeed = 0 },
 			csgo_karambit_doppler_p2 = { skin = "doppler_p2", material = "models/csgo_knife/karam", vmt = "painted", fallbackSeed = 0 },
 			csgo_karambit_doppler_p3 = { skin = "doppler_p3", material = "models/csgo_knife/karam", vmt = "painted", fallbackSeed = 0 },
 			csgo_karambit_doppler_p4 = { skin = "doppler_p4", material = "models/csgo_knife/karam", vmt = "painted", fallbackSeed = 0 },
@@ -1289,6 +1312,40 @@ P.Knives = {
 	},
 }
 
+P.AnimatedBases = { "doppler_p1", "doppler_p2", "doppler_p3", "doppler_p4", "doppler_ruby", "doppler_sapphire", "doppler_blackpearl", "gamma_doppler_p1", "gamma_doppler_p2", "gamma_doppler_p3", "gamma_doppler_p4", "gamma_doppler" }
+P.AnimatedKnives = { bayonet = true, karambit = true }
+P.AnimateDefaults = { fps = 30, drift = 0.05, sway = 0.04 }
+for _, base in ipairs(P.AnimatedBases) do
+	local src = P.Skins[base]
+	if (src) then
+		local sk = table.Copy(src)
+		sk.specials, sk.shades, sk.variants, sk.rotJitter = nil, nil, nil, nil
+		sk.name = src.name .. " (Animated)"
+		sk.animate = P.AnimateDefaults
+		sk.warpId = base
+		sk.animatedFrom = base
+		P.Skins[base .. "_animated"] = sk
+	end
+end
+for kid in pairs(P.AnimatedKnives) do
+	local knife = P.Knives[kid]
+	local add = {}
+	for cls, e in pairs(knife.classes) do
+		local sk = P.Skins[e.skin .. "_animated"]
+		if (sk and sk.animatedFrom == e.skin) then
+			add[cls .. "_animated"] = { skin = e.skin .. "_animated", material = e.material, vmt = e.vmt, fallbackSeed = e.fallbackSeed }
+		end
+	end
+	for cls, e in pairs(add) do knife.classes[cls] = e end
+end
+P.AnimatedExtra = { "plasma", "aurora_drift" }
+for kid in pairs(P.AnimatedKnives) do
+	local knife = P.Knives[kid]
+	for _, sk in ipairs(P.AnimatedExtra) do
+		knife.classes["csgo_" .. kid .. "_" .. sk] = { skin = sk, material = knife.texture, vmt = "painted", fallbackSeed = 0 }
+	end
+end
+
 for id, skin in pairs(P.Skins) do skin.id = id end
 
 P.Classes = {}
@@ -1551,7 +1608,7 @@ P.SkinFinish = {
 	doppler_ruby = "pearl", doppler_sapphire = "pearl", doppler_blackpearl = "pearl",
 	gamma_doppler = "pearl", gamma_doppler_p1 = "pearl", gamma_doppler_p2 = "pearl", gamma_doppler_p3 = "pearl", gamma_doppler_p4 = "pearl",
 	case = "patina", damascus = "patina", bluesteel = "patina", rustcoat = "patina", stained = "patina",
-	crimsonweb = "paint", boreal = "paint", ddpat = "paint", bright_water = "paint",
+	plasma = "anodized", aurora_drift = "anodized", creamy = "paint", crimsonweb = "paint", boreal = "paint", ddpat = "paint", bright_water = "paint",
 	scorched = "paint", safari_mesh = "paint", urban_masked = "paint", nightstripe = "paint", ultraviolet_paint = "paint",
 }
 local pearlCv = CreateClientConVar("vcrates_pattern_pearl", "1", true, false, "Pearlescent colour shift on Doppler highlights (1 = on, 0 = off)")
@@ -1559,8 +1616,8 @@ local glossCv = CreateClientConVar("vcrates_pattern_gloss", "1", true, false, "G
 
 function P.Finish(skin)
 	if (not skin or skin.baked) then return nil end
-	local f = P.Finishes[skin.finish or P.SkinFinish[skin.id] or "paint"] or P.Finishes.paint
-	local warp = f.pearl and pearlCv:GetBool() and ("csgo_knife/patterns/warp/" .. skin.id)
+	local f = P.Finishes[skin.finish or P.SkinFinish[skin.animatedFrom or skin.id] or "paint"] or P.Finishes.paint
+	local warp = f.pearl and pearlCv:GetBool() and ("csgo_knife/patterns/warp/" .. (skin.warpId or skin.id))
 	if (warp and not file.Exists("materials/" .. warp .. ".vtf", "GAME")) then warp = nil end
 	if (f.pearl and not warp) then f = P.Finishes.anodized end
 	local k = 1
@@ -1916,6 +1973,51 @@ BuildBaked = function(slot, entry, knife, plain, layer, amount)
 	return true
 end
 
+local function LerpColors(a, b, t)
+	local out = {}
+	for i = 1, math.max(#a, #b) do
+		local x, y = a[i] or b[i], b[i] or a[i]
+		out[i] = { x[1] + (y[1] - x[1]) * t, x[2] + (y[2] - x[2]) * t, x[3] + (y[3] - x[3]) * t }
+	end
+	return out
+end
+
+function P.Animate(pl, skin, now)
+	local an = skin.animate
+	pl.ox = (pl.ox + now * an.drift) % 1
+	pl.oy = pl.oy + math.sin(now * 0.7) * an.sway
+	if (pl.slide) then pl.slide = pl.slide + math.sin(now * 0.5) * an.sway end
+	if (an.spin) then pl.rot = pl.rot + now * an.spin end
+	if (an.colorSets) then
+		local sets = an.colorSets
+		local f = (now / (an.setTime or 6)) % #sets
+		local i = math.floor(f)
+		local t = f - i
+		t = t * t * (3 - 2 * t)
+		pl.colors = LerpColors(sets[i + 1], sets[(i + 1) % #sets + 1], t)
+	end
+	if (an.pulse) then
+		local k = 1 + math.sin(now * an.pulse.speed) * an.pulse.amount
+		local out = {}
+		for i, c in ipairs(pl.colors) do out[i] = { math.min(c[1] * k, 1), math.min(c[2] * k, 1), math.min(c[3] * k, 1) } end
+		pl.colors = out
+	end
+	local list = an.phases
+	if (list and #list > 0) then
+		local f = (now / an.phaseTime) % #list
+		local i = math.floor(f)
+		local a = P.Skins[list[i + 1]]
+		local b = P.Skins[list[(i + 1) % #list + 1]]
+		local t = f - i
+		t = t * t * (3 - 2 * t)
+		if (a and b and a.colors and b.colors) then
+			pl.colors = LerpColors(a.colors, b.colors, t)
+			pl.label = (t < 0.5 and a or b).name
+		end
+	end
+	return pl
+end
+
 local function Build(slot)
 	local entry, seed = slot.entry, slot.seed
 	local amount = P.WearAmount(slot.wear, entry.skinData, entry.knife)
@@ -1929,6 +2031,7 @@ local function Build(slot)
 	local layerTex = PngTexture(knife.layer)
 	if (not layerTex) then return false end
 	local pl = P.Placement(entry.skinData, seed)
+	if (entry.skinData.animate) then P.Animate(pl, entry.skinData, SysTime()) end
 	local plain = DrawMat("plain_" .. knife.id, Material(knife.texture):GetTexture("$basetexture"))
 	local skinBase, handleMask
 	local paintHandle = (entry.skinData.paintHandle or entry.paintHandle or solidHandle) and knife.handleMask and PngTexture(knife.handleMask)
@@ -2089,6 +2192,11 @@ hook.Add("PreRender", "VCratesPatternsBuild", function()
 	for i = 1, POOL do
 		local s = slots[i]
 		if (s and s.built and now - s.built > 5 and now - s.used < 10) then Build(s) break end
+	end
+	for i = 1, POOL do
+		local s = slots[i]
+		local an = s and s.built and s.entry.skinData.animate
+		if (an and now - s.used < 1 and now - s.built >= 1 / an.fps) then Build(s) end
 	end
 end)
 
@@ -2325,566 +2433,5 @@ function P.DrawPatternSource(entry, seed, px, py, pw, ph)
 	end
 end
 
-local viewerMat
-local viewer
-
-local function LegacyViewer(args)
-	if (IsValid(viewer)) then viewer:Remove() end
-	viewerMat = viewerMat or CreateMaterial("vcpat_viewer_view", "UnlitGeneric", { ["$basetexture"] = "color/white", ["$ignorez"] = "1" })
-
-	local state = { class = P.Classes[args[1] or ""] and args[1] or "csgo_bayonet_fade", seed = 0, wear = 0.03, noWear = false, crop = true }
-
-	local f = vgui.Create("DFrame")
-	viewer = f
-	f:SetTitle("Knife pattern viewer")
-	f:SetSize(math.min(ScrW() - 40, 1180), math.min(ScrH() - 40, 640))
-	f:Center()
-	f:MakePopup()
-	f:SetSizable(true)
-
-	local side = f:Add("DPanel")
-	side:Dock(RIGHT)
-	side:SetWide(300)
-	side:DockPadding(10, 10, 10, 10)
-
-	local function Label(text)
-		local l = side:Add("DLabel")
-		l:Dock(TOP)
-		l:DockMargin(0, 8, 0, 2)
-		l:SetText(text)
-		l:SetDark(true)
-		return l
-	end
-
-	Label("Knife")
-	local combo = side:Add("DComboBox")
-	combo:Dock(TOP)
-	for cls, e in SortedPairs(P.Classes) do
-		combo:AddChoice((e.skinData and e.skinData.name or cls) .. "  (" .. cls .. ")", cls, cls == state.class)
-	end
-	combo.OnSelect = function(_, _, _, cls) state.class = cls end
-
-	local seedSlider = side:Add("DNumSlider")
-	seedSlider:Dock(TOP)
-	seedSlider:DockMargin(0, 12, 0, 0)
-	seedSlider:SetText("Pattern")
-	seedSlider:SetMinMax(0, 999)
-	seedSlider:SetDecimals(0)
-	seedSlider:SetValue(state.seed)
-	seedSlider:SetDark(true)
-	seedSlider.OnValueChanged = function(_, v) state.seed = math.Clamp(math.floor(v + 0.5), 0, 999) end
-
-	local wearSlider = side:Add("DNumSlider")
-	wearSlider:Dock(TOP)
-	wearSlider:SetText("Wear (float)")
-	wearSlider:SetMinMax(0, 1)
-	wearSlider:SetDecimals(3)
-	wearSlider:SetValue(state.wear)
-	wearSlider:SetDark(true)
-	wearSlider.OnValueChanged = function(_, v) state.wear = math.Clamp(v, 0, 1) end
-
-	local quick = side:Add("DPanel")
-	quick:Dock(TOP)
-	quick:SetTall(46)
-	quick:DockMargin(0, 4, 0, 0)
-	quick:SetPaintBackground(false)
-	local ratings = (VCRATES and VCRATES.WearRatings) or {
-		{ name = "Mint Condition", rating = 0.07 }, { name = "Lightly Used", rating = 0.15 }, { name = "Well Used", rating = 0.37 },
-		{ name = "Battle Hardened", rating = 0.6 }, { name = "War Torn", rating = 1 },
-	}
-	local lo = 0
-	for i, r in ipairs(ratings) do
-		local mid = (lo + r.rating) / 2
-		lo = r.rating
-		local b = quick:Add("DButton")
-		b:SetText(string.gsub(r.name, "(%w)%w*%s*", "%1"))
-		b:SetTooltip(r.name .. " (" .. mid .. ")")
-		b:SetSize(52, 20)
-		b:SetPos((i - 1) * 56, 0)
-		b.DoClick = function() wearSlider:SetValue(mid) end
-	end
-	local rnd = quick:Add("DButton")
-	rnd:SetText("Random pattern + wear")
-	rnd:SetSize(276, 20)
-	rnd:SetPos(0, 24)
-	rnd.DoClick = function()
-		seedSlider:SetValue(math.random(0, 999))
-		wearSlider:SetValue(VCRATES and VCRATES.GenerateWearRating and VCRATES:GenerateWearRating() or math.Rand(0, 1))
-	end
-
-	local noWear = side:Add("DCheckBoxLabel")
-	noWear:Dock(TOP)
-	noWear:DockMargin(0, 10, 0, 0)
-	noWear:SetText("No wear (as before wear existed)")
-	noWear:SetDark(true)
-	noWear.OnChange = function(_, v) state.noWear = v end
-
-	local crop = side:Add("DCheckBoxLabel")
-	crop:Dock(TOP)
-	crop:DockMargin(0, 6, 0, 0)
-	crop:SetText("Blade only")
-	crop:SetDark(true)
-	crop:SetValue(true)
-	crop.OnChange = function(_, v) state.crop = v end
-
-	local srcBox = side:Add("DCheckBoxLabel")
-	srcBox:Dock(TOP)
-	srcBox:DockMargin(0, 6, 0, 0)
-	srcBox:SetText("Show pattern source (where the blade takes it from)")
-	srcBox:SetDark(true)
-	srcBox.OnChange = function(_, v) state.source = v end
-
-	local info = side:Add("DLabel")
-	info:Dock(TOP)
-	info:DockMargin(0, 14, 0, 0)
-	info:SetTall(110)
-	info:SetWrap(true)
-	info:SetContentAlignment(7)
-	info:SetDark(true)
-
-	local view = f:Add("DPanel")
-	view:Dock(FILL)
-	view:DockMargin(0, 0, 8, 0)
-	local last
-	view.Paint = function(self, w, h)
-		surface.SetDrawColor(20, 20, 24)
-		surface.DrawRect(0, 0, w, h)
-		local entry = P.Classes[state.class]
-		if (not entry) then return end
-		if (state.source) then
-			P.DrawPatternSource(entry, state.seed, 0, 0, w, h)
-			return
-		end
-		local wear = state.noWear and -1 or state.wear
-		local cur = { entry, state.seed, wear }
-		if (last and (last[1] ~= cur[1] or last[2] ~= cur[2] or KeyFor(entry, last[2], last[3]) ~= KeyFor(entry, cur[2], cur[3]))) then
-			Unqueue(last[1], last[2], last[3])
-		end
-		last = cur
-		local tex = P.GetTexture(entry, state.seed, wear)
-		if (tex) then self.lastTex = tex self.lastKey = KeyFor(entry, state.seed, wear) end
-		tex = tex or self.lastTex
-		if (tex) then
-			local c = (state.crop and entry.knife.viewCrop) or { 0, 0, 1, 1 }
-			local aspect = (c[3] - c[1]) / (c[4] - c[2])
-			local dw, dh = w - 16, (w - 16) / aspect
-			if (dh > h - 16) then dh = h - 16 dw = dh * aspect end
-			viewerMat:SetTexture("$basetexture", tex)
-			surface.SetMaterial(viewerMat)
-			surface.SetDrawColor(255, 255, 255)
-			surface.DrawTexturedRectUV((w - dw) / 2, (h - dh) / 2, dw, dh, c[1], c[2], c[3], c[4])
-		end
-		if (self.lastKey ~= KeyFor(entry, state.seed, wear)) then
-			draw.SimpleText("building...", "DermaDefaultBold", 12, 10, Color(255, 200, 120))
-		end
-	end
-
-	f.Think = function()
-		local entry = P.Classes[state.class]
-		if (not entry) then return end
-		local label = entry.skinData.baked and "no pattern (wear only - needs wear on)" or (P.Describe(state.class, state.seed) or ("Pattern #" .. state.seed))
-		local wearText = "no wear"
-		if (not state.noWear) then
-			local r = VCRATES and VCRATES.GetWearRating and VCRATES:GetWearRating(state.wear)
-			wearText = (r and r.name or "wear") .. "  " .. string.format("%.3f", state.wear) .. "  (" .. math.Round(P.WearAmount(state.wear, entry.skinData, entry.knife) * 100) .. "% of the paint worn off, " .. math.Round(P.GrimeAmount(state.wear, entry.skinData) * 100) .. "% rust / grime)"
-		end
-		info:SetText((entry.skinData and entry.skinData.name or state.class) .. "\n" .. label .. "  (#" .. state.seed .. ")\n" .. wearText
-			.. "\n\nThe flat texture the knife wears. Worn spots show the knife's default texture underneath.")
-	end
-end
-
-surface.CreateFont("VCPatV_Title", { font = "Roboto", size = 22, weight = 700 })
-surface.CreateFont("VCPatV_Mid", { font = "Roboto", size = 17, weight = 600 })
-surface.CreateFont("VCPatV_Small", { font = "Roboto", size = 14, weight = 500 })
-
-local VT = {
-	bg = Color(18, 18, 23),
-	frame = Color(26, 26, 32),
-	panel = Color(34, 34, 42),
-	hover = Color(46, 46, 56),
-	line = Color(54, 54, 66),
-	text = Color(236, 236, 242),
-	dim = Color(150, 150, 165),
-	accent = Color(255, 176, 60),
-}
-
-local function KnifeGroups()
-	local groups = {}
-	for cls, e in pairs(P.Classes) do
-		local kid = e.knife and e.knife.id or "?"
-		local g = groups[kid]
-		if (not g) then
-			g = { id = kid, classes = {} }
-			groups[kid] = g
-		end
-		local wep = weapons.Get(cls)
-		local pn = wep and wep.PrintName or cls
-		g.name = g.name or (string.match(pn, "^(.-)%s*|") or pn)
-		g.classes[#g.classes + 1] = { cls = cls, name = e.skinData and e.skinData.name or cls }
-	end
-	local list = {}
-	for _, g in pairs(groups) do
-		table.sort(g.classes, function(a, b) return a.name < b.name end)
-		list[#list + 1] = g
-	end
-	table.sort(list, function(a, b) return a.name < b.name end)
-	return list, groups
-end
-
-local function VButton(parent, text, primary, onClick)
-	local b = vgui.Create("DButton", parent)
-	b:SetText("")
-	b.label = text
-	b.DoClick = function() surface.PlaySound("ui/buttonclick.wav") onClick(b) end
-	b.Paint = function(self, w, h)
-		local c = primary and VT.accent or (self:IsHovered() and VT.hover or VT.panel)
-		draw.RoundedBox(6, 0, 0, w, h, c)
-		draw.SimpleText(self.label, "VCPatV_Small", w / 2, h / 2, primary and VT.bg or VT.text, TEXT_ALIGN_CENTER, TEXT_ALIGN_CENTER)
-		return true
-	end
-	return b
-end
-
-local function VHeading(parent, text)
-	local l = vgui.Create("DLabel", parent)
-	l:Dock(TOP)
-	l:DockMargin(0, 14, 0, 4)
-	l:SetFont("VCPatV_Small")
-	l:SetTextColor(VT.dim)
-	l:SetText(string.upper(text))
-	return l
-end
-
-local function VRow(parent, h)
-	local r = vgui.Create("DPanel", parent)
-	r:Dock(TOP)
-	r:SetTall(h or 32)
-	r:DockMargin(0, 4, 0, 0)
-	r:SetPaintBackground(false)
-	return r
-end
-
-local function VSlider(parent, label, min, max, dec, value, onChange)
-	local p = vgui.Create("DPanel", parent)
-	p:Dock(TOP)
-	p:SetTall(44)
-	p:DockMargin(0, 4, 0, 0)
-	p.value = value
-	function p:SetValue(v)
-		v = math.Clamp(v, min, max)
-		if (dec == 0) then v = math.floor(v + 0.5) end
-		if (v ~= self.value) then
-			self.value = v
-			onChange(v)
-		end
-	end
-	function p:Paint(w, h)
-		draw.SimpleText(label, "VCPatV_Small", 0, 0, VT.dim)
-		draw.SimpleText(dec == 0 and tostring(self.value) or string.format("%." .. dec .. "f", self.value), "VCPatV_Mid", w, -2, VT.text, TEXT_ALIGN_RIGHT)
-		local y, f = h - 14, (self.value - min) / (max - min)
-		draw.RoundedBox(3, 0, y, w, 6, VT.line)
-		draw.RoundedBox(3, 0, y, w * f, 6, VT.accent)
-		draw.RoundedBox(7, math.Clamp(w * f - 7, 0, w - 14), y - 4, 14, 14, VT.text)
-		return true
-	end
-	function p:OnMousePressed()
-		self.drag = true
-		self:MouseCapture(true)
-	end
-	function p:OnMouseReleased()
-		self.drag = false
-		self:MouseCapture(false)
-	end
-	function p:Think()
-		if (self.drag) then
-			local x = self:ScreenToLocal(gui.MouseX(), gui.MouseY())
-			self:SetValue(min + (max - min) * math.Clamp(x / math.max(self:GetWide(), 1), 0, 1))
-		end
-	end
-	function p:OnMouseWheeled(d)
-		self:SetValue(self.value + d * (dec == 0 and 1 or 0.01))
-		return true
-	end
-	return p
-end
-
-local function OwnViewer(args)
-	if (IsValid(viewer)) then viewer:Remove() end
-	viewerMat = viewerMat or CreateMaterial("vcpat_viewer_view", "UnlitGeneric", { ["$basetexture"] = "color/white", ["$ignorez"] = "1" })
-	local knives, byId = KnifeGroups()
-	local state = { class = P.Classes[args[1] or ""] and args[1] or "csgo_bayonet_fade", seed = 0, wear = 0.03, noWear = false, crop = true, mode = "3d", spin = true }
-
-	local f = vgui.Create("DFrame")
-	viewer = f
-	f:SetTitle("")
-	f:SetSize(math.min(ScrW() - 40, 1320), math.min(ScrH() - 40, 820))
-	f:Center()
-	f:MakePopup()
-	f:SetSizable(true)
-	f:ShowCloseButton(false)
-	f:DockPadding(12, 44, 12, 12)
-	f.Paint = function(self, w, h)
-		draw.RoundedBox(8, 0, 0, w, h, VT.frame)
-		draw.RoundedBoxEx(8, 0, 0, w, 34, VT.panel, true, true, false, false)
-		draw.SimpleText("Knife Pattern Viewer", "VCPatV_Mid", 14, 17, VT.text, TEXT_ALIGN_LEFT, TEXT_ALIGN_CENTER)
-		surface.SetDrawColor(VT.accent)
-		surface.DrawRect(0, 34, w, 2)
-	end
-	local close = vgui.Create("DButton", f)
-	close:SetText("")
-	close:SetSize(34, 34)
-	close.DoClick = function() f:Remove() end
-	close.Paint = function(self, w, h)
-		draw.SimpleText("X", "VCPatV_Mid", w / 2, h / 2, self:IsHovered() and VT.accent or VT.dim, TEXT_ALIGN_CENTER, TEXT_ALIGN_CENTER)
-		return true
-	end
-	f.PerformLayout = function(self, w, h)
-		close:SetPos(w - 38, 0)
-		DFrame.PerformLayout(self, w, h)
-	end
-
-	local side = vgui.Create("DScrollPanel", f)
-	side:Dock(RIGHT)
-	side:SetWide(330)
-	side:DockMargin(12, 0, 0, 0)
-	side:GetCanvas():DockPadding(4, 0, 8, 8)
-
-	local header = vgui.Create("DPanel", side)
-	header:Dock(TOP)
-	header:SetTall(64)
-	header.Paint = function(self, w, h)
-		draw.RoundedBox(6, 0, 0, w, h, VT.panel)
-		surface.SetDrawColor(VT.accent)
-		surface.DrawRect(0, 8, 3, h - 16)
-		draw.SimpleText(self.title or "", "VCPatV_Title", 14, 8, VT.text)
-		draw.SimpleText(self.sub or "", "VCPatV_Small", 14, 38, VT.dim)
-		return true
-	end
-
-	VHeading(side, "Knife")
-	local knifeBtn = VButton(VRow(side), "", false, function() end)
-	knifeBtn:Dock(FILL)
-	local skinBtn = VButton(VRow(side), "", false, function() end)
-	skinBtn:Dock(FILL)
-
-	local function Refresh()
-		local e = P.Classes[state.class]
-		local g = e and byId[e.knife.id]
-		knifeBtn.label = (g and g.name or "Knife")
-		skinBtn.label = (e and e.skinData and e.skinData.name or state.class)
-	end
-
-	knifeBtn.DoClick = function()
-		local m = DermaMenu()
-		for _, g in ipairs(knives) do
-			m:AddOption(g.name, function()
-				local cur = P.Classes[state.class]
-				local want = cur and cur.skin
-				local pick = g.classes[1].cls
-				for _, c in ipairs(g.classes) do
-					if (P.Classes[c.cls].skin == want) then pick = c.cls break end
-				end
-				state.class = pick
-				Refresh()
-			end)
-		end
-		m:Open()
-	end
-	skinBtn.DoClick = function()
-		local e = P.Classes[state.class]
-		local g = e and byId[e.knife.id]
-		if (not g) then return end
-		local m = DermaMenu()
-		for _, c in ipairs(g.classes) do
-			m:AddOption(c.name, function()
-				state.class = c.cls
-				Refresh()
-			end)
-		end
-		m:Open()
-	end
-
-	VHeading(side, "Pattern")
-	local seedSlider = VSlider(side, "Pattern number", 0, 999, 0, state.seed, function(v) state.seed = v end)
-	local stepRow = VRow(side)
-	local prev = VButton(stepRow, "<", false, function() seedSlider:SetValue(seedSlider.value - 1) end)
-	prev:Dock(LEFT)
-	prev:SetWide(50)
-	local nextB = VButton(stepRow, ">", false, function() seedSlider:SetValue(seedSlider.value + 1) end)
-	nextB:Dock(RIGHT)
-	nextB:SetWide(50)
-	local rnd = VButton(stepRow, "Random", true, function() seedSlider:SetValue(math.random(0, 999)) end)
-	rnd:Dock(FILL)
-	rnd:DockMargin(6, 0, 6, 0)
-
-	VHeading(side, "Wear")
-	local wearSlider = VSlider(side, "Float", 0, 1, 3, state.wear, function(v) state.wear = v end)
-	local ratings = (VCRATES and VCRATES.WearRatings) or {
-		{ name = "Mint Condition", rating = 0.07 }, { name = "Lightly Used", rating = 0.15 }, { name = "Well Used", rating = 0.37 },
-		{ name = "Battle Hardened", rating = 0.6 }, { name = "War Torn", rating = 1 },
-	}
-	local wearRow = VRow(side, 28)
-	local lo, wearBtns = 0, {}
-	for i, r in ipairs(ratings) do
-		local mid = (lo + r.rating) / 2
-		lo = r.rating
-		local b = VButton(wearRow, (string.gsub(r.name, "(%w)%w*%s*", "%1")), false, function() wearSlider:SetValue(mid) end)
-		b:SetTooltip(r.name)
-		wearBtns[i] = b
-	end
-	wearRow.PerformLayout = function(self, w, h)
-		local n, gap = #wearBtns, 4
-		local bw = (w - gap * (n - 1)) / n
-		for i, b in ipairs(wearBtns) do
-			b:SetPos((i - 1) * (bw + gap), 0)
-			b:SetSize(bw, h)
-		end
-	end
-
-	VHeading(side, "View")
-	local modes = { "3d", "flat", "source" }
-	local modeNames = { ["3d"] = "3D knife", flat = "Flat texture", source = "Pattern source" }
-	local modeRow = VRow(side)
-	local modeBtns = {}
-	for i, m in ipairs(modes) do
-		local b = VButton(modeRow, modeNames[m], false, function() state.mode = m end)
-		local paint = b.Paint
-		b.Paint = function(self, w, h)
-			if (state.mode == m) then
-				draw.RoundedBox(6, 0, 0, w, h, VT.accent)
-				draw.SimpleText(self.label, "VCPatV_Small", w / 2, h / 2, VT.bg, TEXT_ALIGN_CENTER, TEXT_ALIGN_CENTER)
-				return true
-			end
-			return paint(self, w, h)
-		end
-		modeBtns[i] = b
-	end
-	modeRow.PerformLayout = function(self, w, h)
-		local n, gap = #modeBtns, 4
-		local bw = (w - gap * (n - 1)) / n
-		for i, b in ipairs(modeBtns) do
-			b:SetPos((i - 1) * (bw + gap), 0)
-			b:SetSize(bw, h)
-		end
-	end
-
-	local function Toggle(label, key)
-		local b = VButton(VRow(side), "", false, function() state[key] = not state[key] end)
-		b:Dock(FILL)
-		b.Think = function(self) self.label = label .. ":  " .. (state[key] and "On" or "Off") end
-	end
-	Toggle("Spin", "spin")
-	Toggle("No wear", "noWear")
-	Toggle("Blade only (flat view)", "crop")
-
-	local view = vgui.Create("DPanel", f)
-	view:Dock(FILL)
-	view.Paint = function(self, w, h)
-		draw.RoundedBox(8, 0, 0, w, h, VT.bg)
-		local entry = P.Classes[state.class]
-		if (not entry or state.mode == "3d") then return true end
-		if (state.mode == "source") then
-			P.DrawPatternSource(entry, state.seed, 0, 0, w, h)
-			return true
-		end
-		local wear = state.noWear and -1 or state.wear
-		local tex = P.GetTexture(entry, state.seed, wear)
-		if (tex) then self.lastTex = tex end
-		tex = tex or self.lastTex
-		if (tex) then
-			local c = (state.crop and entry.knife.viewCrop) or { 0, 0, 1, 1 }
-			local aspect = (c[3] - c[1]) / (c[4] - c[2])
-			local dw, dh = w - 24, (w - 24) / aspect
-			if (dh > h - 24) then dh = h - 24 dw = dh * aspect end
-			viewerMat:SetTexture("$basetexture", tex)
-			surface.SetMaterial(viewerMat)
-			surface.SetDrawColor(255, 255, 255)
-			surface.DrawTexturedRectUV((w - dw) / 2, (h - dh) / 2, dw, dh, c[1], c[2], c[3], c[4])
-		end
-		return true
-	end
-
-	local mp = vgui.Create("DModelPanel", view)
-	mp:Dock(FILL)
-	mp:SetFOV(28)
-	mp:SetAmbientLight(Color(70, 70, 80))
-	mp:SetDirectionalLight(BOX_TOP, Color(255, 255, 255))
-	mp:SetDirectionalLight(BOX_FRONT, Color(170, 170, 180))
-	mp:SetDirectionalLight(BOX_RIGHT, Color(90, 90, 110))
-	mp.yaw, mp.pitch, mp.zoom = 0, 0, 1
-	function mp:Think()
-		if (self.loaded ~= state.class) then
-			self.loaded = state.class
-			local wep = weapons.Get(state.class)
-			local mdl = wep and (wep.WorldModel or wep.ViewModel)
-			if (mdl) then
-				self:SetModel(mdl)
-				local ent = self:GetEntity()
-				if (IsValid(ent)) then
-					ent:SetSkin(wep.SkinIndex or 0)
-					local mn, mx = ent:GetRenderBounds()
-					self.center = (mn + mx) * 0.5
-					self.radius = math.max((mx - mn):Length() * 0.5, 1)
-					local size = mx - mn
-					self.yaw = (size.x > size.y) and 90 or 0
-				end
-			end
-		end
-	end
-	function mp:LayoutEntity(ent)
-		if (self.drag) then
-			local x, y = gui.MousePos()
-			self.yaw = self.yaw - (x - self.lx) * 0.5
-			self.pitch = math.Clamp(self.pitch + (y - self.ly) * 0.5, -80, 80)
-			self.lx, self.ly = x, y
-		elseif (state.spin) then
-			self.yaw = self.yaw + FrameTime() * 30
-		end
-		local ang = Angle(self.pitch, self.yaw, 0)
-		local dist = (self.radius or 10) / math.tan(math.rad(self:GetFOV() * 0.5)) * 1.15 * self.zoom
-		self:SetLookAng(ang)
-		self:SetCamPos((self.center or vector_origin) - ang:Forward() * dist)
-		P.ApplyTo(ent, state.class, state.seed, state.noWear and -1 or state.wear)
-	end
-	function mp:OnMousePressed()
-		self.drag = true
-		self.lx, self.ly = gui.MousePos()
-		self:MouseCapture(true)
-	end
-	function mp:OnMouseReleased()
-		self.drag = false
-		self:MouseCapture(false)
-	end
-	function mp:OnMouseWheeled(d)
-		self.zoom = math.Clamp(self.zoom * (1 - d * 0.1), 0.35, 3)
-		return true
-	end
-	function mp:PaintOver(w, h)
-		draw.SimpleText("drag to rotate, scroll to zoom", "VCPatV_Small", w - 12, h - 10, VT.dim, TEXT_ALIGN_RIGHT, TEXT_ALIGN_BOTTOM)
-	end
-
-	f.Think = function(self)
-		DFrame.Think(self)
-		if (IsValid(mp) and mp:IsVisible() ~= (state.mode == "3d")) then mp:SetVisible(state.mode == "3d") end
-		local entry = P.Classes[state.class]
-		if (not entry) then return end
-		local label = entry.skinData.baked and "No pattern" or (P.Describe(state.class, state.seed) or ("Pattern #" .. state.seed))
-		local wearText = "No wear"
-		if (not state.noWear) then
-			local r = VCRATES and VCRATES.GetWearRating and VCRATES:GetWearRating(state.wear)
-			wearText = (r and r.name or "Wear") .. "  " .. string.format("%.3f", state.wear)
-		end
-		header.title = label .. "  #" .. state.seed
-		header.sub = wearText
-	end
-
-	Refresh()
-end
-
-concommand.Add("vcrates_pattern_viewer", function(ply, cmd, args)
-	local ok, err = pcall(OwnViewer, args)
-	if (ok) then return end
-	print("[VCrates] pattern viewer failed, using the classic one: " .. tostring(err))
-	if (IsValid(viewer)) then viewer:Remove() end
-	LegacyViewer(args)
-end)
+P.KeyFor = KeyFor
+P.Unqueue = Unqueue
