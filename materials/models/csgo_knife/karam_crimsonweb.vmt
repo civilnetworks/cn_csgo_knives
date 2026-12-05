@@ -1,11 +1,6 @@
-//
-patch
+VertexLitGeneric
 {
-include "materials/models/csgo_knife/knives_shared.vmt"
-insert
-{
-$basetexture "models/csgo_knife/karam_crimsonweb"
-$bumpmap "models/csgo_knife/karam_hy_normal"
-$phongexponenttexture "models/csgo_knife/karam_hy_exponent"
-}
+	"$baseTexture" 	 "models/csgo_knife/karam_crimsonweb"
+	"$bumpMap"  "models/csgo_knife/flat_normal"
+	"$phongExponentTexture"	   "models/csgo_knife/green_exponent"
 }
