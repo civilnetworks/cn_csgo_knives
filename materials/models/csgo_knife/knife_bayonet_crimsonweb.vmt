@@ -1,12 +1,6 @@
-"VertexLitGeneric"
+VertexLitGeneric
 {
-	"$baseTexture" "models\csgo_knife\knife_bayonet_crimsonweb"
-	"$phongalbedotint" "1"
-	"$phongdisablehalflambert" "1"
-	"$phongexponenttexture" "models\csgo_knife\knife_bayonet_ao"
-	"$phong" "1"
-	"$phongboost" "26"
-	"$phongfresnelranges" "[.8 0.5 1]"
-	"$basemapalphaphongmask" "1"
-	"phongintensity"		"26"
+	"$baseTexture" 	 "models/csgo_knife/knife_bayonet_crimsonweb"
+	"$bumpMap"  "models/csgo_knife/flat_normal"
+	"$phongExponentTexture"	   "models/csgo_knife/green_exponent"
 }

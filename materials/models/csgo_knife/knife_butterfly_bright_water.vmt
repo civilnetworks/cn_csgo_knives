@@ -1,20 +1,6 @@
-
-"VertexLitGeneric"
+VertexLitGeneric
 {
-		"$baseTexture" "models\csgo_knife\knife_butterfly_bright_water"
-	
-	"$phongalbedotint" "1"
-	"$phongdisablehalflambert" "1"
-		"$phongexponenttexture" "models\csgo_knife\knife_butterfly_ao"
-	"$phong" "1"
-	"$phongboost" "9"
-	"$phongfresnelranges" "[.3 0.5 1]"
-	"$phongalbedoboost" "60"
-	
-
-	
-	 
-	"$basemapalphaphongmask" "1"
+	"$baseTexture" 	 "models/csgo_knife/knife_butterfly_bright_water"
+	"$bumpMap"  "models/csgo_knife/flat_normal"
+	"$phongExponentTexture"	   "models/csgo_knife/green_exponent"
 }
-
-

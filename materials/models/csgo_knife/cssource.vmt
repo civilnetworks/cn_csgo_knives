@@ -1,6 +1,6 @@
 VertexLitGeneric
 {
-	"$basetexture"	"models\csgo_knife\cssource"
-	"$envmap" 		"env_cubemap"
-	"$envmapmask" 	"models\csgo_knife\cssource_ref"
+	"$baseTexture" 	 "models/csgo_knife/cssource"
+	"$bumpMap"  "models/csgo_knife/flat_normal"
+	"$phongExponentTexture"	   "models/csgo_knife/green_exponent"
 }

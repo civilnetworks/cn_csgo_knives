@@ -32,7 +32,7 @@ SWEP.AdminSpawnable = true
 SWEP.ViewModel      = "models/weapons/v_csgo_bowie.mdl"
 SWEP.WorldModel     = "models/weapons/w_csgo_bowie.mdl"
 
-SWEP.SkinIndex      = 3
+SWEP.SkinIndex      = 0 -- plain knife: painted by the knife pattern system (cl_csgo_knife_patterns.lua), no skin texture needed
 SWEP.PaintMaterial  = nil
 SWEP.AreDaggers     = false
 

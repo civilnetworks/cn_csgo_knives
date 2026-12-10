@@ -2,7 +2,6 @@
 "VertexLitGeneric"
 {
 $bumpmap "dev/flat_normal"
-$phong 1
 $phongexponenttexture "models/csgo_knife/null_exp"
 $phongalbedotint 1
 $phongboost 2
