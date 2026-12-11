@@ -1,8 +1,6 @@
 AddCSLuaFile()
 
-local TTT = ( GAMEMODE_NAME == "terrortown" or cvars.Bool("csgo_knives_force_ttt", false) )
-
-DEFINE_BASECLASS( TTT and "weapon_tttbase" or "weapon_base" )
+DEFINE_BASECLASS( "weapon_base" )
 
 if ( SERVER ) then
 
@@ -15,10 +13,8 @@ if ( SERVER ) then
   CreateConVar("csgo_knives_primary", 1, FCVAR_ARCHIVE, "Allow primary attacks")
   CreateConVar("csgo_knives_secondary", 1, FCVAR_ARCHIVE, "Allow secondary attacks")
   CreateConVar("csgo_knives_inspecting", 1, FCVAR_ARCHIVE, "Allow inspecting")
-  CreateConVar("csgo_knives_force_ttt", 0, FCVAR_ARCHIVE, "Forces knives to enable TTT mode. For debug purposes. Normally you shouldn't enable it unless you haven't any trouble getting it work in ttt")
   CreateConVar("csgo_knives_decals", 1, FCVAR_ARCHIVE, "Paint wall decals when hit wall" )
   CreateConVar("csgo_knives_hiteffect", 1, FCVAR_ARCHIVE, "Draw effect when hit wall" )
-  CreateConVar("csgo_knives_canbuy", 1, FCVAR_ARCHIVE, "Allow buying knives from traitor shop in TTT. May require server restarting if changing" )
 
   CreateConVar("csgo_knives_dmg_sec_back", 180, FCVAR_ARCHIVE, "How much damage deal when hit with secondary attack from behind")
   CreateConVar("csgo_knives_dmg_sec_front", 65, FCVAR_ARCHIVE, "How much damage deal when hit with secondary attack in front or from side")
@@ -34,7 +30,7 @@ if ( CLIENT ) then
   CreateClientConVar( "cl_csgo_knives_lefthanded", "0", true, false, "Flip knives viewmodel and hold knives on left hand" )
 
   SWEP.PrintName        = "CS:GO baseknife"
-  SWEP.Slot             = TTT and 6 or 2
+  SWEP.Slot             = 2
   SWEP.SlotPos          = 0
   SWEP.DrawAmmo         = false
   SWEP.DrawCrosshair    = true
@@ -72,44 +68,6 @@ SWEP.Secondary.DefaultClip = -1
 SWEP.Secondary.Damage      = -1
 SWEP.Secondary.Automatic   = true
 SWEP.Secondary.Ammo        = "none"
-
---- TTT config values
-
--- Kind specifies the category this weapon is in. Players can only carry one of
--- each. Can be: WEAPON_... MELEE, PISTOL, HEAVY, NADE, CARRY, EQUIP1, EQUIP2 or ROLE.
--- Matching SWEP.Slot values: 0      1       2     3      4      6       7        8
-SWEP.Kind = WEAPON_EQUIP
-
--- If AutoSpawnable is true and SWEP.Kind is not WEAPON_EQUIP1/2, then this gun can
--- be spawned as a random weapon.
-SWEP.AutoSpawnable = false
-
--- The AmmoEnt is the ammo entity that can be picked up when carrying this gun.
--- SWEP.AmmoEnt = "item_ammo_smg1_ttt"
-
--- CanBuy is a table of ROLE_* entries like ROLE_TRAITOR and ROLE_DETECTIVE. If
--- a role is in this table, those players can buy this.
-SWEP.CanBuy = nil -- We are not supposed to buy base knife
-
--- InLoadoutFor is a table of ROLE_* entries that specifies which roles should
--- receive this weapon as soon as the round starts. In this case, none.
-SWEP.InLoadoutFor = nil
-
--- If LimitedStock is true, you can only buy one per round.
-SWEP.LimitedStock = false
-
--- If AllowDrop is false, players can't manually drop the gun with Q
-SWEP.AllowDrop = true
-
--- If IsSilent is true, victims will not scream upon death.
-SWEP.IsSilent = true
-
--- If NoSights is true, the weapon won't have ironsights
-SWEP.NoSights = true
-
--- This sets the icon shown for the weapon in the DNA sampler, search window,
--- equipment menu (if buyable), etc.
-SWEP.Icon = "vgui/ttt/icon_nades" -- most generic icon I guess
 
 function SWEP:SetupDataTables() --This also used for variable declaration and SetVar/GetVar getting work
   self:NetworkVar( "Float", 0, "InspectTime" )
