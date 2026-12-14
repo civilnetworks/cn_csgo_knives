@@ -12,7 +12,9 @@ if ( CLIENT ) then
 end
 
 SWEP.PrintName      = "Bayonet Knife" .. " | " .. "Doppler Black Pearl (Animated)"
-SWEP.Category       = "CS:GO Knives Animated"
+SWEP.Category       = "CS:GO Knives - Animated"
+SWEP.SubCategory    = "Bayonet Knife"
+SWEP.IconOverride   = "entities/csgo_bayonet_doppler_blackpearl.png"
 
 SWEP.Spawnable      = true
 SWEP.AdminSpawnable = true

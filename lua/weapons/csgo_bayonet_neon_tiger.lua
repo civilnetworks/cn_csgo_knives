@@ -12,7 +12,8 @@ if ( CLIENT ) then
 end
 
 SWEP.PrintName      = "Bayonet Knife" .. " | " .. "Tiger Stripe Neon"
-SWEP.Category       = "CS:GO Knives New Skins"
+SWEP.Category       = "CS:GO Knives - Custom"
+SWEP.SubCategory    = "Bayonet Knife"
 
 SWEP.Spawnable      = true
 SWEP.AdminSpawnable = true

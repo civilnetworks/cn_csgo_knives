@@ -13,6 +13,7 @@ end
 
 SWEP.PrintName      = "Navaja Knife" .. " | " .. "Night Stripe"
 SWEP.Category       = "CS:GO Knives"
+SWEP.SubCategory    = "Navaja Knife"
 
 SWEP.Spawnable      = true
 SWEP.AdminSpawnable = true

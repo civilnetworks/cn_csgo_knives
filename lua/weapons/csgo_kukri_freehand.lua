@@ -13,6 +13,7 @@ end
 
 SWEP.PrintName      = "Kukri Knife" .. " | " .. "Freehand"
 SWEP.Category       = "CS:GO Knives"
+SWEP.SubCategory    = "Kukri Knife"
 
 SWEP.Spawnable      = true
 SWEP.AdminSpawnable = true

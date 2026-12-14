@@ -13,6 +13,7 @@ end
 
 SWEP.PrintName      = "Bowie knife" .. " | " .. "Gamma Doppler"
 SWEP.Category       = "CS:GO Knives"
+SWEP.SubCategory    = "Bowie Knife"
 
 SWEP.Spawnable      = true
 SWEP.AdminSpawnable = true

@@ -13,6 +13,7 @@ end
 
 SWEP.PrintName      = "Default CT Knife" .. " | " .. "Golden"
 SWEP.Category       = "CS:GO Knives"
+SWEP.SubCategory    = "Default Knives"
 
 SWEP.Spawnable      = true
 SWEP.AdminSpawnable = true

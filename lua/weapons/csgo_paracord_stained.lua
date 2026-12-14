@@ -13,6 +13,7 @@ end
 
 SWEP.PrintName      = "Paracord Knife" .. " | " .. "Stained"
 SWEP.Category       = "CS:GO Knives"
+SWEP.SubCategory    = "Paracord Knife"
 
 SWEP.Spawnable      = true
 SWEP.AdminSpawnable = true
