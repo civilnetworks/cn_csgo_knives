@@ -1568,6 +1568,14 @@ for _, base in ipairs(P.AnimatedBases) do
     end
 end
 P.Skins.marblefade_animated.variants = P.Skins.marblefade.variants
+for _, base in ipairs({ "doppler", "gamma_doppler_pick" }) do
+    local src = P.Skins[base]
+    local pick = {}
+    for _, p in ipairs(src.pick) do
+        pick[#pick + 1] = { skin = p.skin .. "_animated", label = p.label, chance = p.chance }
+    end
+    P.Skins[base .. "_animated"] = { name = src.name .. " (Animated)", pick = pick, animatedFrom = base }
+end
 for kid in pairs(P.AnimatedKnives) do
     local knife = P.Knives[kid]
     local add = {}
