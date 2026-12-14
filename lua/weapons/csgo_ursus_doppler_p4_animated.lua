@@ -1,0 +1,30 @@
+DEFINE_BASECLASS( "csgo_baseknife" )
+
+if ( SERVER ) then
+    SWEP.Weight         = 5
+    SWEP.AutoSwitchTo   = false
+    SWEP.AutoSwitchFrom = false
+end
+
+if ( CLIENT ) then
+    SWEP.Slot         = 2
+    SWEP.SlotPos      = 0
+end
+
+SWEP.PrintName      = "Ursus Knife" .. " | " .. "Doppler Phase 4 (Animated)"
+SWEP.Category       = "CS:GO Knives - Animated"
+SWEP.SubCategory    = "Ursus Knife"
+SWEP.IconOverride   = "entities/csgo_ursus_doppler_p4.png"
+
+SWEP.Spawnable      = true
+SWEP.AdminSpawnable = true
+
+SWEP.ViewModel      = "models/weapons/horizon/v_csgo_ursus.mdl"
+SWEP.WorldModel     = "models/weapons/horizon/w_csgo_ursus.mdl"
+
+SWEP.SkinIndex      = 0 -- plain knife: painted by the knife pattern system (cl_csgo_knife_patterns.lua)
+SWEP.PaintMaterial  = nil
+SWEP.AreDaggers     = false
+
+util.PrecacheModel( SWEP.ViewModel )
+util.PrecacheModel( SWEP.WorldModel )

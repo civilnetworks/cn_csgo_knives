@@ -1,0 +1,30 @@
+DEFINE_BASECLASS( "csgo_baseknife" )
+
+if ( SERVER ) then
+    SWEP.Weight         = 5
+    SWEP.AutoSwitchTo   = false
+    SWEP.AutoSwitchFrom = false
+end
+
+if ( CLIENT ) then
+    SWEP.Slot         = 2
+    SWEP.SlotPos      = 0
+end
+
+SWEP.PrintName      = "Bowie knife" .. " | " .. "Gamma Doppler Phase 2 (Animated)"
+SWEP.Category       = "CS:GO Knives - Animated"
+SWEP.SubCategory    = "Bowie Knife"
+SWEP.IconOverride   = "entities/csgo_bowie_gamma_doppler_p2.png"
+
+SWEP.Spawnable      = true
+SWEP.AdminSpawnable = true
+
+SWEP.ViewModel      = "models/weapons/v_csgo_bowie.mdl"
+SWEP.WorldModel     = "models/weapons/w_csgo_bowie.mdl"
+
+SWEP.SkinIndex      = 0 -- plain knife: painted by the knife pattern system (cl_csgo_knife_patterns.lua), no skin texture needed
+SWEP.PaintMaterial  = nil
+SWEP.AreDaggers     = false
+
+util.PrecacheModel( SWEP.ViewModel )
+util.PrecacheModel( SWEP.WorldModel )
