@@ -13,6 +13,7 @@ end
 
 SWEP.PrintName      = "Butterfly Knife" .. " | " .. "Black Laminate"
 SWEP.Category       = "CS:GO Knives"
+SWEP.SubCategory    = "Butterfly Knife"
 
 SWEP.Spawnable      = true
 SWEP.AdminSpawnable = true

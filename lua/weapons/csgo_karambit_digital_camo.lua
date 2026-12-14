@@ -12,7 +12,8 @@ if ( CLIENT ) then
 end
 
 SWEP.PrintName      = "Karambit Knife" .. " | " .. "Digital Camo"
-SWEP.Category       = "CS:GO Knives New Skins"
+SWEP.Category       = "CS:GO Knives - Custom"
+SWEP.SubCategory    = "Karambit Knife"
 
 SWEP.Spawnable      = true
 SWEP.AdminSpawnable = true

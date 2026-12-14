@@ -13,6 +13,7 @@ end
 
 SWEP.PrintName      = "Survival Knife" .. " | " .. "Rust Coat"
 SWEP.Category       = "CS:GO Knives"
+SWEP.SubCategory    = "Survival Knife"
 
 SWEP.Spawnable      = true
 SWEP.AdminSpawnable = true

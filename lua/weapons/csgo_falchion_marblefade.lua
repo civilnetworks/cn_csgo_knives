@@ -13,6 +13,7 @@ end
 
 SWEP.PrintName      = "Falchion Knife" .. " | " .. "Marble Fade"
 SWEP.Category       = "CS:GO Knives"
+SWEP.SubCategory    = "Falchion Knife"
 
 SWEP.Spawnable      = true
 SWEP.AdminSpawnable = true

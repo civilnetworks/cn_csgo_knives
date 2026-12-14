@@ -13,6 +13,7 @@ end
 
 SWEP.PrintName      = "M9 Bayonet Knife" .. " | " .. "Forest DDPAT"
 SWEP.Category       = "CS:GO Knives"
+SWEP.SubCategory    = "M9 Bayonet Knife"
 
 SWEP.Spawnable      = true
 SWEP.AdminSpawnable = true

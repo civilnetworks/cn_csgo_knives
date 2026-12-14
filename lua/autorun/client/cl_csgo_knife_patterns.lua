@@ -110,13 +110,22 @@ P.Skins = {
         },
     },
     digital_camo = {
-        brightness = 1, name = "Digital Camo", label = "Woodland", pattern = "digicamo", roll = "offset", exact = true, scale = 1.0, rot = 0,
-        colors = { C(0.42, 0.45, 0.30), C(0.25, 0.30, 0.18), C(0.55, 0.50, 0.35), C(0.12, 0.13, 0.10) },
+        brightness = 1, name = "Digital Camo", label = "Woodland", pattern = "digicamo", roll = "offset", exact = true, scale = 0.5, rot = 0,
+        colors = { C(0.60, 0.54, 0.39), C(0.36, 0.42, 0.24), C(0.35, 0.27, 0.19), C(0.15, 0.15, 0.13) },
         variants = {
-            { name = "Desert", chance = 0.22, colors = { C(0.78, 0.68, 0.5), C(0.62, 0.5, 0.35), C(0.88, 0.82, 0.68), C(0.42, 0.34, 0.24) } },
-            { name = "Arctic", chance = 0.22, colors = { C(0.88, 0.9, 0.92), C(0.62, 0.66, 0.7), C(0.98, 0.98, 1.0), C(0.3, 0.33, 0.38) } },
-            { name = "Urban", chance = 0.22, colors = { C(0.45, 0.46, 0.48), C(0.25, 0.26, 0.28), C(0.65, 0.66, 0.68), C(0.1, 0.1, 0.11) } },
-            { name = "Neon", chance = 0.04, colors = { C(0.05, 0.05, 0.08), C(1.0, 0.1, 0.6), C(0.1, 0.9, 1.0), C(0.6, 1.0, 0.1) } },
+            { name = "Desert", chance = 0.14, colors = { C(0.80, 0.72, 0.57), C(0.65, 0.55, 0.40), C(0.49, 0.38, 0.27), C(0.36, 0.28, 0.21) } },
+            { name = "UCP", chance = 0.1, colors = { C(0.79, 0.77, 0.68), C(0.61, 0.62, 0.54), C(0.49, 0.51, 0.42), C(0.37, 0.38, 0.32) } },
+            { name = "CADPAT", chance = 0.1, colors = { C(0.47, 0.52, 0.35), C(0.30, 0.35, 0.20), C(0.31, 0.27, 0.20), C(0.15, 0.15, 0.12) } },
+            { name = "Urban", chance = 0.08, colors = { C(0.71, 0.71, 0.69), C(0.54, 0.54, 0.53), C(0.37, 0.37, 0.36), C(0.18, 0.18, 0.18) } },
+            { name = "Arctic", chance = 0.07, colors = { C(0.93, 0.93, 0.94), C(0.79, 0.80, 0.82), C(0.64, 0.66, 0.69), C(0.43, 0.45, 0.48) } },
+            { name = "Sunset", chance = 0.05, colors = { C(0.96, 0.76, 0.47), C(0.92, 0.44, 0.24), C(0.72, 0.20, 0.35), C(0.29, 0.10, 0.30) } },
+            { name = "Candy", chance = 0.05, colors = { C(0.97, 0.84, 0.90), C(0.72, 0.91, 0.83), C(0.79, 0.71, 0.95), C(0.95, 0.56, 0.72) } },
+            { name = "Inferno", chance = 0.04, colors = { C(0.95, 0.76, 0.31), C(0.89, 0.44, 0.11), C(0.70, 0.13, 0.11), C(0.17, 0.05, 0.04) } },
+            { name = "Ocean", chance = 0.04, colors = { C(0.60, 0.82, 0.83), C(0.23, 0.56, 0.65), C(0.12, 0.31, 0.47), C(0.05, 0.11, 0.16) } },
+            { name = "Hazard", chance = 0.04, colors = { C(0.95, 0.82, 0.14), C(0.17, 0.17, 0.17), C(0.54, 0.54, 0.54), C(0.94, 0.50, 0.07) } },
+            { name = "Royal", chance = 0.03, colors = { C(0.89, 0.76, 0.42), C(0.42, 0.18, 0.63), C(0.24, 0.10, 0.43), C(0.09, 0.04, 0.17) } },
+            { name = "Mint Chip", chance = 0.03, colors = { C(0.75, 0.94, 0.85), C(0.50, 0.82, 0.68), C(0.35, 0.24, 0.17), C(0.18, 0.12, 0.09) } },
+            { name = "Black Ops", chance = 0.03, colors = { C(0.23, 0.23, 0.22), C(0.16, 0.17, 0.16), C(0.11, 0.12, 0.11), C(0.07, 0.07, 0.07) } },
         },
     },
     hex_grid = {
@@ -148,6 +157,165 @@ P.Skins = {
             { C(0.03, 0.03, 0.12), C(0.50, 0.15, 0.85), C(0.10, 0.80, 0.40), C(0.90, 0.40, 0.80) },
             { C(0.04, 0.02, 0.10), C(0.95, 0.30, 0.60), C(0.45, 0.10, 0.80), C(0.10, 0.80, 0.70) },
         } },
+    },
+    lava_flow = {
+        brightness = 1,
+        name = "Lava Flow", label = "Magma", pattern = "dapple", roll = "offset", exact = true, scale = 0.9, rot = 0,
+        colors = { C(0.05, 0.02, 0.015), C(0.55, 0.08, 0.01), C(0.95, 0.35, 0.02), C(1.0, 0.75, 0.2) },
+        variants = {
+            { name = "Blue Fire", chance = 0.08, colors = { C(0.01, 0.02, 0.05), C(0.02, 0.15, 0.6), C(0.05, 0.5, 1.0), C(0.6, 0.95, 1.0) }, fx = { glow = C(0.1, 0.45, 1.0) } },
+            { name = "Toxic", chance = 0.08, colors = { C(0.02, 0.04, 0.01), C(0.15, 0.5, 0.02), C(0.45, 0.95, 0.05), C(0.85, 1.0, 0.4) }, fx = { glow = C(0.4, 1.0, 0.1) } },
+            { name = "Obsidian", chance = 0.03, colors = { C(0.02, 0.01, 0.03), C(0.35, 0.05, 0.6), C(0.75, 0.2, 0.95), C(1.0, 0.7, 1.0) }, fx = { glow = C(0.7, 0.2, 1.0) } },
+        },
+        animate = { fps = 30, drift = 0, sway = 0, flow = 0.02, pulse = { speed = 1.6, amount = 0.12 } },
+        effect = { kind = "lava", image = MAT .. "cs2_damascus.jpg", scale = 0.55, rot = 0, flow = 0.06, glow = C(1.0, 0.35, 0.03), strength = 0.6, bias = 0.3, pulse = 2.4 },
+    },
+    glitch = {
+        brightness = 1,
+        name = "Glitch", label = "Synthwave", pattern = "triangles", roll = "offset", exact = true, scale = 1.2, rot = 0,
+        colors = { C(0.03, 0.02, 0.06), C(0.95, 0.15, 0.6), C(0.1, 0.85, 1.0), C(0.95, 0.95, 1.0) },
+        variants = {
+            { name = "Matrix", chance = 0.15, colors = { C(0.01, 0.03, 0.01), C(0.1, 0.8, 0.2), C(0.02, 0.4, 0.08), C(0.7, 1.0, 0.7) }, fx = { splitA = C(0.2, 1.0, 0.3), splitB = C(0.9, 1.0, 0.9) } },
+            { name = "Vaporwave", chance = 0.15, colors = { C(0.08, 0.03, 0.12), C(1.0, 0.55, 0.8), C(0.55, 0.4, 1.0), C(0.4, 0.95, 0.95) } },
+            { name = "Corrupted", chance = 0.03, colors = { C(0.02, 0.0, 0.0), C(0.9, 0.05, 0.05), C(0.3, 0.0, 0.0), C(1.0, 0.9, 0.9) }, fx = { splitA = C(1.0, 0.0, 0.0), splitB = C(1.0, 1.0, 1.0) } },
+        },
+        animate = { fps = 30, drift = 0, sway = 0 },
+        effect = { kind = "glitch", period = 2.6, burst = 0.5, steps = 15, slices = 7, shift = 70, split = 12, blocks = 6, ghost = 90, splitA = C(1.0, 0.1, 0.45), splitB = C(0.1, 0.9, 1.0) },
+    },
+    energy_sweep = {
+        brightness = 1,
+        name = "Energy Sweep", label = "Arc", pattern = "smoke2", roll = "offset", exact = true, scale = 0.8, rot = 0,
+        colors = { C(0.02, 0.025, 0.04), C(0.06, 0.09, 0.14), C(0.04, 0.06, 0.1), C(0.1, 0.16, 0.24) },
+        variants = {
+            { name = "Arc", chance = 0.18, fx = { color = C(0.1, 0.8, 1.0) } },
+            { name = "Crimson", chance = 0.1, fx = { color = C(1.0, 0.12, 0.08) } },
+            { name = "Toxic", chance = 0.1, fx = { color = C(0.35, 1.0, 0.1) } },
+            { name = "Violet", chance = 0.1, fx = { color = C(0.6, 0.2, 1.0) } },
+            { name = "Sunset", chance = 0.1, fx = { color = C(1.0, 0.45, 0.05) } },
+            { name = "Ice", chance = 0.08, fx = { color = C(0.6, 0.9, 1.0) } },
+            { name = "Rose", chance = 0.08, fx = { color = C(1.0, 0.3, 0.7) } },
+            { name = "Gold", chance = 0.06, fx = { color = C(1.0, 0.72, 0.15) } },
+            { name = "Plasma Core", chance = 0.05, fx = { gradient = { C(0.1, 0.35, 1.0), C(0.6, 0.1, 1.0) } } },
+            { name = "Fire & Ice", chance = 0.04, fx = { gradient = { C(1.0, 0.1, 0.05), C(1.0, 1.0, 1.0), C(0.1, 0.35, 1.0) } } },
+            { name = "Venom", chance = 0.04, fx = { gradient = { C(1.0, 0.95, 0.1), C(0.2, 1.0, 0.1) } } },
+            { name = "Spectrum", chance = 0.04, fx = { cycle = { C(0.1, 0.8, 1.0), C(1.0, 0.12, 0.08), C(0.35, 1.0, 0.1), C(0.6, 0.2, 1.0), C(1.0, 0.72, 0.15) } } },
+            { name = "Prism", chance = 0.03, fx = { prism = true } },
+        },
+        animate = { fps = 30, drift = 0, sway = 0 },
+        effect = { kind = "sweep", period = 3.0, travel = 0.4, width = 0.09, trail = 0.3, color = C(0.1, 0.8, 1.0), core = C(1.0, 1.0, 1.0), glow = 0.85 },
+    },
+    holo_foil = {
+        brightness = 1, finish = "holo",
+        name = "Holographic", label = "Diamond Glitter", pattern = "smoke2", roll = "offset", exact = true, scale = 0.7, rot = 0,
+        colors = { C(0.62, 0.64, 0.68), C(0.78, 0.8, 0.84), C(0.5, 0.52, 0.56), C(0.92, 0.93, 0.96) },
+        variants = {
+            { name = "Gold Glitter", chance = 0.18, fx = { glitter = C(1.0, 0.8, 0.35) } },
+            { name = "Rose Glitter", chance = 0.15, fx = { glitter = C(1.0, 0.55, 0.75) } },
+            { name = "Ice Glitter", chance = 0.15, fx = { glitter = C(0.6, 0.85, 1.0) } },
+            { name = "Emerald Glitter", chance = 0.1, fx = { glitter = C(0.4, 1.0, 0.6) } },
+            { name = "Rainbow Glitter", chance = 0.05, fx = { glitterRainbow = true } },
+        },
+        animate = { fps = 30, drift = 0, sway = 0 },
+        effect = { kind = "holo", yawSpan = 120, pitchSpan = 70, drift = 0.02, angle = 35, bandWidth = 600, strength = 0.6, sparkles = 250, twinkle = 2.5, sparkleShow = 0.5, glitter = C(1.0, 1.0, 1.0) },
+    },
+    frost_creep = {
+        brightness = 1,
+        name = "Frost Creep", label = "Glacier", pattern = "smoke", roll = "offset", exact = true, scale = 0.8, rot = 0,
+        colors = { C(0.2, 0.24, 0.3), C(0.3, 0.36, 0.45), C(0.15, 0.18, 0.24), C(0.45, 0.55, 0.65) },
+        variants = {
+            { name = "Arctic", chance = 0.18, fx = { tint = C(0.93, 0.95, 1.0), crystal = C(1.0, 1.0, 1.0) } },
+            { name = "Shatter", chance = 0.12, fx = { shatter = true, melt = 1.2 } },
+            { name = "Flash Freeze", chance = 0.1, fx = { tint = C(0.55, 0.85, 1.0), crystal = C(0.8, 1.0, 1.0), grow = 0.35, hold = 4 } },
+            { name = "Permafrost", chance = 0.07, fx = { permanent = true, tint = C(0.85, 0.92, 1.0) } },
+            { name = "Black Ice", chance = 0.05, colors = { C(0.03, 0.035, 0.05), C(0.06, 0.07, 0.1), C(0.02, 0.025, 0.04), C(0.12, 0.14, 0.2) }, fx = { tint = C(0.12, 0.14, 0.2), crystal = C(0.6, 0.75, 1.0) } },
+            { name = "Golden Frost", chance = 0.04, fx = { tint = C(1.0, 0.85, 0.5), crystal = C(1.0, 0.95, 0.7) } },
+            { name = "Blood Frost", chance = 0.04, colors = { C(0.08, 0.01, 0.015), C(0.18, 0.02, 0.03), C(0.05, 0.005, 0.01), C(0.3, 0.04, 0.05) }, fx = { tint = C(0.45, 0.03, 0.05), crystal = C(0.9, 0.2, 0.25) } },
+        },
+        animate = { fps = 30, drift = 0, sway = 0 },
+        effect = { kind = "frost", rest = 1.5, grow = 4, hold = 2, melt = 1.5, cover = 150, crystals = 170, tint = C(0.75, 0.88, 1.0), crystal = C(0.85, 0.95, 1.0) },
+    },
+    electric_arc = {
+        brightness = 1,
+        name = "Electric Arc", label = "Blue Arc", pattern = "smoke2", roll = "offset", exact = true, scale = 0.8, rot = 0,
+        colors = { C(0.04, 0.045, 0.06), C(0.1, 0.12, 0.16), C(0.06, 0.07, 0.1), C(0.18, 0.22, 0.3) },
+        variants = {
+            { name = "Yellow Volt", chance = 0.14, fx = { color = C(1.0, 0.9, 0.2) } },
+            { name = "Red Surge", chance = 0.12, fx = { color = C(1.0, 0.2, 0.15) } },
+            { name = "Tesla Coil", chance = 0.12, fx = { tesla = true, bolts = 5, color = C(0.55, 0.75, 1.0) } },
+            { name = "Overcharged", chance = 0.08, fx = { bolts = 7, bigEvery = 0.8, color = C(0.5, 0.85, 1.0) } },
+            { name = "White Lightning", chance = 0.04, fx = { color = C(0.95, 0.95, 1.0) } },
+            { name = "Rainbow Storm", chance = 0.03, fx = { rainbow = true } },
+        },
+        animate = { fps = 30, drift = 0, sway = 0 },
+        effect = { kind = "arc", bolts = 3, life = 0.9, segs = 12, jag = 0.22, wiggle = 14, bigEvery = 2.2, bigLife = 0.45, bigSpan = 0.7, bigThick = 2.5, branches = 2, color = C(0.35, 0.7, 1.0), core = C(1.0, 1.0, 1.0) },
+    },
+    galaxy = {
+        brightness = 1,
+        name = "Galaxy", label = "Nebula", pattern = "smoke2", roll = "offset", exact = true, scale = 0.6, rot = 0,
+        colors = { C(0.01, 0.01, 0.04), C(0.25, 0.05, 0.45), C(0.05, 0.2, 0.55), C(0.7, 0.3, 0.8) },
+        variants = {
+            { name = "Andromeda", chance = 0.15, colors = { C(0.01, 0.015, 0.03), C(0.55, 0.1, 0.4), C(0.05, 0.45, 0.5), C(0.85, 0.6, 0.9) } },
+            { name = "Supernova", chance = 0.12, colors = { C(0.02, 0.005, 0.005), C(0.6, 0.08, 0.05), C(0.85, 0.35, 0.05), C(1.0, 0.85, 0.4) }, fx = { star = C(1.0, 0.95, 0.8) } },
+            { name = "Meteor Shower", chance = 0.1, fx = { shoot = 1.2 } },
+            { name = "Constellation", chance = 0.1, colors = { C(0.005, 0.01, 0.025), C(0.03, 0.06, 0.15), C(0.02, 0.04, 0.1), C(0.08, 0.12, 0.25) }, fx = { constellation = true } },
+            { name = "Cosmic Dust", chance = 0.07, colors = { C(0.02, 0.015, 0.01), C(0.4, 0.25, 0.1), C(0.6, 0.45, 0.2), C(0.95, 0.85, 0.6) }, fx = { star = C(1.0, 0.95, 0.85) } },
+            { name = "Void", chance = 0.04, colors = { C(0.005, 0.005, 0.008), C(0.03, 0.03, 0.04), C(0.06, 0.06, 0.08), C(0.12, 0.12, 0.15) } },
+            { name = "Black Hole", chance = 0.03, colors = { C(0.0, 0.0, 0.0), C(0.02, 0.01, 0.005), C(0.6, 0.25, 0.05), C(1.0, 0.7, 0.3) }, fx = { star = C(1.0, 0.85, 0.6) } },
+        },
+        animate = { fps = 30, drift = 0.008, sway = 0.02 },
+        effect = { kind = "galaxy", starsMin = 120, starsMax = 240, big = 14, twinkle = 1, shoot = 12, star = C(0.9, 0.95, 1.0) },
+    },
+    ripple = {
+        brightness = 1,
+        name = "Ripple", label = "Sonar", pattern = "smoke", roll = "offset", exact = true, scale = 0.8, rot = 0,
+        colors = { C(0.02, 0.06, 0.08), C(0.04, 0.12, 0.15), C(0.02, 0.08, 0.1), C(0.08, 0.2, 0.24) },
+        variants = {
+            { name = "Heartbeat", chance = 0.14, fx = { color = C(1.0, 0.15, 0.2), period = 1.2, beats = { 0, 0.22 } } },
+            { name = "Raindrop", chance = 0.12, fx = { rain = 0.14, period = 0.35, beats = { 0, 0.17 }, life = 1.1, color = C(0.6, 0.85, 1.0) } },
+            { name = "Gold", chance = 0.1, fx = { color = C(1.0, 0.75, 0.2) } },
+            { name = "Deep Sea", chance = 0.1, colors = { C(0.005, 0.015, 0.04), C(0.01, 0.04, 0.1), C(0.005, 0.02, 0.06), C(0.03, 0.08, 0.18) }, fx = { color = C(0.15, 0.4, 1.0) } },
+            { name = "Shockwave", chance = 0.04, fx = { color = C(1.0, 1.0, 1.0), period = 2.4 } },
+            { name = "Rainbow", chance = 0.03, fx = { rainbow = true } },
+        },
+        animate = { fps = 30, drift = 0, sway = 0 },
+        effect = { kind = "ripple", period = 1.8, beats = { 0 }, life = 1.6, sizeMin = 0.45, sizeMax = 1.3, rateMin = 0.5, rateMax = 1.8, segments = 64, width = 8, color = C(0.1, 0.9, 0.85) },
+    },
+    burn = {
+        brightness = 1,
+        name = "Burn", label = "Inferno", pattern = "smoke", roll = "offset", exact = true, scale = 0.8, rot = 0,
+        colors = { C(0.05, 0.04, 0.035), C(0.12, 0.09, 0.07), C(0.08, 0.06, 0.05), C(0.2, 0.14, 0.1) },
+        variants = {
+            { name = "Blue Flame", chance = 0.14, fx = { heat = C(0.1, 0.4, 1.0), mid = C(0.3, 0.6, 1.0), core = C(0.6, 0.9, 1.0) } },
+            { name = "Wildfire", chance = 0.12, fx = { heightMin = 1.6, heightMax = 1.8, speedMul = 1.8, sparks = 30 } },
+            { name = "Smolder", chance = 0.1, fx = { heightMin = 0.2, heightMax = 0.3, speedMul = 0.5, sparks = 40, heat = C(1.0, 0.25, 0.03) } },
+            { name = "Crimson Blaze", chance = 0.1, fx = { heat = C(0.8, 0.05, 0.02), mid = C(1.0, 0.2, 0.05), core = C(1.0, 0.5, 0.2) } },
+            { name = "Solar", chance = 0.08, fx = { heat = C(1.0, 0.7, 0.1), mid = C(1.0, 0.85, 0.3), core = C(1.0, 1.0, 0.8) } },
+            { name = "White Phosphor", chance = 0.04, fx = { heat = C(1.0, 0.9, 0.8), mid = C(1.0, 0.95, 0.9), core = C(1.0, 1.0, 1.0) } },
+        },
+        animate = { fps = 30, drift = 0, sway = 0 },
+        effect = { kind = "burn", noise = MAT .. "cs2_smoke2_w1.png", heightMin = 0.55, heightMax = 1.5, speedMul = 1, spread = 1.6, ember = 0.3, sparks = 14, sparkSpeed = 0.35, heat = C(1.0, 0.35, 0.05), mid = C(1.0, 0.6, 0.1), core = C(1.0, 0.9, 0.55),
+            layers = {
+                { color = "heat", reach = 0.6, scale = 1.6, speed = 0.55, bias = 0.1, gain = 1.3 },
+                { color = "mid", reach = 0.42, scale = 1.9, speed = 0.7, bias = 0.18, gain = 1.2 },
+                { color = "core", reach = 0.24, scale = 2.3, speed = 0.85, bias = 0.26, gain = 1.4 },
+            },
+        },
+    },
+    drip = {
+        brightness = 1,
+        name = "Drip", label = "Molten Gold", pattern = "smoke", roll = "offset", exact = true, scale = 0.8, rot = 0,
+        colors = { C(0.5, 0.52, 0.55), C(0.62, 0.64, 0.68), C(0.42, 0.44, 0.47), C(0.75, 0.77, 0.8) },
+        variants = {
+            { name = "Blood", chance = 0.16, fx = { color = C(0.55, 0.02, 0.03) } },
+            { name = "Rain", chance = 0.12, fx = { color = C(0.75, 0.85, 1.0), drips = 22, speed = 0.55, width = 0.45, trail = 0.3 } },
+            { name = "Honey", chance = 0.1, fx = { color = C(0.95, 0.6, 0.08), drips = 5, speed = 0.07, width = 1.8, trail = 0.75 } },
+            { name = "Ink", chance = 0.1, fx = { color = C(0.03, 0.03, 0.05) } },
+            { name = "Lava", chance = 0.08, fx = { color = C(1.0, 0.3, 0.02) } },
+            { name = "Oil Slick", chance = 0.07, fx = { color = C(0.08, 0.06, 0.12), sheen = 2 } },
+            { name = "Mercury", chance = 0.05, fx = { color = C(0.85, 0.87, 0.9) } },
+        },
+        animate = { fps = 30, drift = 0, sway = 0 },
+        effect = { kind = "drip", drips = 9, speed = 0.22, trail = 0.45, width = 1, sheen = 1, color = C(1.0, 0.72, 0.15) },
     },
     marblefade = {
         brightness = 0.9,
@@ -1381,8 +1549,11 @@ P.Knives = {
     },
 }
 
-P.AnimatedBases = { "doppler_p1", "doppler_p2", "doppler_p3", "doppler_p4", "doppler_ruby", "doppler_sapphire", "doppler_blackpearl", "gamma_doppler_p1", "gamma_doppler_p2", "gamma_doppler_p3", "gamma_doppler_p4", "gamma_doppler" }
-P.AnimatedKnives = { bayonet = true, karambit = true }
+P.AnimatedBases = { "doppler_p1", "doppler_p2", "doppler_p3", "doppler_p4", "doppler_ruby", "doppler_sapphire", "doppler_blackpearl", "gamma_doppler_p1", "gamma_doppler_p2", "gamma_doppler_p3", "gamma_doppler_p4", "gamma_doppler", "marblefade" }
+P.AnimatedKnives = {}
+for kid in pairs(P.Knives) do
+    P.AnimatedKnives[kid] = true
+end
 P.AnimateDefaults = { fps = 30, drift = 0.05, sway = 0.04 }
 for _, base in ipairs(P.AnimatedBases) do
     local src = P.Skins[base]
@@ -1395,6 +1566,15 @@ for _, base in ipairs(P.AnimatedBases) do
         sk.animatedFrom = base
         P.Skins[base .. "_animated"] = sk
     end
+end
+P.Skins.marblefade_animated.variants = P.Skins.marblefade.variants
+for _, base in ipairs({ "doppler", "gamma_doppler_pick" }) do
+    local src = P.Skins[base]
+    local pick = {}
+    for _, p in ipairs(src.pick) do
+        pick[#pick + 1] = { skin = p.skin .. "_animated", label = p.label, chance = p.chance }
+    end
+    P.Skins[base .. "_animated"] = { name = src.name .. " (Animated)", pick = pick, animatedFrom = base }
 end
 for kid in pairs(P.AnimatedKnives) do
     local knife = P.Knives[kid]
@@ -1417,7 +1597,7 @@ for kid in pairs(P.NewSkinKnives) do
         knife.classes["csgo_" .. kid .. "_" .. sk] = { skin = sk, material = knife.texture, vmt = "painted", fallbackSeed = 0 }
     end
 end
-P.AnimatedExtra = { "plasma", "aurora_drift" }
+P.AnimatedExtra = { "plasma", "aurora_drift", "lava_flow", "glitch", "energy_sweep", "holo_foil", "frost_creep", "electric_arc", "galaxy", "ripple", "burn", "drip" }
 for kid in pairs(P.AnimatedKnives) do
     local knife = P.Knives[kid]
     for _, sk in ipairs(P.AnimatedExtra) do
@@ -1567,6 +1747,7 @@ function P.Placement(skin, seed)
             if (r < acc) then
                 pl.colors, pl.label = v.colors or pl.colors, v.name
                 pl.gain, pl.add = v.gain, v.add
+                pl.fx = v.fx
                 break
             end
         end
@@ -1740,6 +1921,7 @@ P.Finishes = {
     patina = { shine = 0.85, phong = 16, envmap = 0.15, gloss = true },
     paint = { shine = 0.5, phong = 20, envmap = 0.04 },
     pearl = { shine = 1.0, phong = 10, envmap = 0.2, pearl = true, gloss = true },
+    holo = { shine = 1.0, phong = 16, envmap = 0.3, pearl = true, gloss = true },
 }
 P.SkinFinish = {
     fade = "anodized", marblefade = "anodized", slaughter = "anodized", tiger = "anodized", freehand = "anodized",
@@ -1747,7 +1929,7 @@ P.SkinFinish = {
     doppler_ruby = "pearl", doppler_sapphire = "pearl", doppler_blackpearl = "pearl",
     gamma_doppler = "pearl", gamma_doppler_p1 = "pearl", gamma_doppler_p2 = "pearl", gamma_doppler_p3 = "pearl", gamma_doppler_p4 = "pearl",
     case = "patina", damascus = "patina", bluesteel = "patina", rustcoat = "patina", stained = "patina",
-    plasma = "anodized", aurora_drift = "anodized", creamy = "paint", chromatic_case = "patina", neon_tiger = "anodized", hex_grid = "anodized",
+    plasma = "anodized", aurora_drift = "anodized", lava_flow = "patina", glitch = "paint", energy_sweep = "anodized", frost_creep = "anodized", electric_arc = "anodized", galaxy = "anodized", ripple = "anodized", burn = "patina", drip = "anodized", creamy = "paint", chromatic_case = "patina", neon_tiger = "anodized", hex_grid = "anodized",
     zebra_pop = "paint", leopard_pop = "paint", digital_camo = "paint", crimsonweb = "paint", boreal = "paint", ddpat = "paint", bright_water = "paint",
     scorched = "paint", safari_mesh = "paint", urban_masked = "paint", nightstripe = "paint", ultraviolet_paint = "paint",
 }
@@ -1925,6 +2107,889 @@ local function endTarget()
     render.PopRenderTarget()
 end
 
+local FX_BLADES = {
+    bayonet = {
+        { base = { 1000, 95 }, tip = { 0, 100 }, half = 95, rect = { 0, 0, 1024, 191 } },
+        { base = { 1000, 287 }, tip = { 0, 282 }, half = 95, rect = { 0, 191, 1024, 382 }, mirror = true },
+    },
+
+    karambit = {
+        { base = { 70, 250 }, tip = { 660, 195 }, half = 95, rect = { 0, 80, 650, 350 } },
+        { base = { 880, 1000 }, tip = { 990, 420 }, half = 90, rect = { 720, 380, 1024, 1024 } },
+    },
+    m9 = {
+        { base = { 816, 1024 }, tip = { 816, 15 }, half = 215, rect = { 600, 0, 1024, 1024 } },
+    },
+
+    butterfly = {
+        { base = { 160, 930 }, tip = { 200, 8 }, half = 100, rect = { 0, 0, 300, 1024 } },
+    },
+    flip = {
+        { base = { 1010, 267 }, tip = { 0, 253 }, half = 250, rect = { 0, 0, 1024, 520 } },
+    },
+    gut = {
+        { base = { 553, 835 }, tip = { 0, 830 }, half = 70, rect = { 0, 770, 560, 900 } },
+        { base = { 553, 960 }, tip = { 0, 975 }, half = 70, rect = { 0, 900, 560, 1024 } },
+        { base = { 0, 470 }, tip = { 1000, 330 }, half = 130, rect = { 0, 280, 1024, 590 } },
+        { base = { 0, 700 }, tip = { 995, 880 }, half = 130, rect = { 0, 590, 1024, 940 } },
+    },
+
+
+    falchion = {
+        { base = { 300, 920 }, tip = { 330, 10 }, half = 150, rect = { 150, 0, 430, 960 } },
+    },
+    huntsman = {
+        { base = { 215, 1010 }, tip = { 300, 60 }, half = 200, rect = { 60, 0, 460, 1024 } },
+    },
+
+    bowie = {
+        { base = { 133, 960 }, tip = { 80, 53 }, half = 90, rect = { 0, 0, 330, 1024 } },
+    },
+    daggers = {
+        { base = { 340, 1010 }, tip = { 340, 40 }, half = 210, rect = { 130, 0, 560, 1024 } },
+        { base = { 720, 0 }, tip = { 720, 993 }, half = 210, rect = { 510, 0, 920, 1024 } },
+    },
+
+
+    navaja = {
+        { base = { 80, 760 }, tip = { 70, 50 }, half = 115, rect = { 0, 30, 180, 790 } },
+        { base = { 288, 970 }, tip = { 215, 235 }, half = 115, rect = { 160, 220, 350, 1000 }, mirror = true },
+    },
+
+
+    stiletto = {
+        { base = { 50, 860 }, tip = { 45, 0 }, half = 55, rect = { 0, 0, 100, 880 } },
+        { base = { 150, 90 }, tip = { 130, 1024 }, half = 55, rect = { 100, 60, 210, 1024 }, mirror = true },
+    },
+
+    talon = {
+        { base = { 80, 660 }, tip = { 150, 330 }, half = 120, rect = { 0, 300, 260, 700 }, u0 = 0, u1 = 0.3 },
+        { base = { 150, 330 }, tip = { 330, 120 }, half = 120, rect = { 40, 40, 420, 420 }, u0 = 0.3, u1 = 0.6 },
+        { base = { 330, 120 }, tip = { 650, 35 }, half = 120, rect = { 240, 0, 720, 230 }, u0 = 0.6, u1 = 1 },
+        { base = { 944, 364 }, tip = { 874, 694 }, half = 120, rect = { 764, 324, 1024, 724 }, u0 = 0, u1 = 0.3, mirror = true },
+        { base = { 874, 694 }, tip = { 694, 904 }, half = 120, rect = { 604, 604, 984, 984 }, u0 = 0.3, u1 = 0.6, mirror = true },
+        { base = { 694, 904 }, tip = { 374, 989 }, half = 120, rect = { 304, 794, 784, 1024 }, u0 = 0.6, u1 = 1, mirror = true },
+    },
+
+
+    ursus = {
+        { base = { 240, 970 }, tip = { 240, 10 }, half = 240, rect = { 0, 0, 490, 1000 } },
+    },
+    kukri = {
+        { base = { 240, 1024 }, tip = { 240, 0 }, half = 240, rect = { 0, 0, 480, 1024 } },
+    },
+
+    classic = {
+        { base = { 805, 1024 }, tip = { 805, 0 }, half = 190, rect = { 600, 0, 1024, 1024 } },
+    },
+
+    nomad = {
+        { base = { 740, 1010 }, tip = { 725, 0 }, half = 300, rect = { 430, 0, 1024, 1024 } },
+    },
+
+
+    paracord = {
+        { base = { 787, 1024 }, tip = { 780, 0 }, half = 215, rect = { 560, 0, 1024, 1024 } },
+    },
+
+    skeleton = {
+        { base = { 765, 1024 }, tip = { 755, 0 }, half = 280, rect = { 450, 0, 1024, 1024 } },
+    },
+
+    survival = {
+        { base = { 760, 1024 }, tip = { 760, 0 }, half = 260, rect = { 500, 0, 1024, 1024 } },
+    },
+
+}
+local fxBladeDefault = {}
+local fxF = {}
+
+local function fxBlades(knife)
+    local list = FX_BLADES[knife.id]
+    if (list) then
+        return list
+    end
+
+    local cached = fxBladeDefault[knife.id]
+    if (not cached) then
+        local d, m, len = knife.fadeDir, knife.fadeMid, knife.fadeLen
+        cached = { { base = { m[1] - d[1] * len * 0.5, m[2] - d[2] * len * 0.5 }, tip = { m[1] + d[1] * len * 0.5, m[2] + d[2] * len * 0.5 }, half = len * 0.18 } }
+        fxBladeDefault[knife.id] = cached
+    end
+    return cached
+end
+
+local function fxFrame(blade, s)
+    local bx, by = blade.base[1] * s, blade.base[2] * s
+    local dx, dy = blade.tip[1] * s - bx, blade.tip[2] * s - by
+    local len = math.sqrt(dx * dx + dy * dy)
+    local u0 = blade.u0 or 0
+    local span = (blade.u1 or 1) - u0
+    fxF.bx, fxF.by, fxF.len, fxF.u0 = bx, by, len / span, u0
+    fxF.dx, fxF.dy = dx / len, dy / len
+    fxF.px, fxF.py = -dy / len, dx / len
+    if (blade.mirror) then
+        fxF.px, fxF.py = -fxF.px, -fxF.py
+    end
+    fxF.half = blade.half * s
+    fxF.deg = math.deg(math.atan2(-fxF.dy, fxF.dx))
+    return fxF
+end
+
+local function fxAt(f, u, v)
+    local d = (u - f.u0) * f.len
+    return f.bx + f.dx * d + f.px * v * f.half, f.by + f.dy * d + f.py * v * f.half
+end
+
+local function fxScissor(blade, s)
+    local r = blade.rect
+    if (r) then
+        render.SetScissorRect(r[1] * s, r[2] * s, r[3] * s, r[4] * s, true)
+    end
+end
+
+local function fxUnscissor(blade)
+    if (blade.rect) then
+        render.SetScissorRect(0, 0, 0, 0, false)
+    end
+end
+
+local FX_BAND_STEPS = 12
+local FX_BAND_LENGTH = 4096
+
+P.Effects = {}
+
+local function fxHash(n)
+    local v = math.sin(n * 12.9898 + 78.233) * 43758.5453
+    return v - math.floor(v)
+end
+
+local function fxValue(pl, fx, key)
+    local over = pl.fx and pl.fx[key]
+    if (over != nil) then
+        return over
+    end
+    return fx[key]
+end
+
+local function fxWhite()
+    local m = drawMat("fx_white", "color/white")
+    m:SetVector("$color", VECTOR_1_1_1)
+    return m
+end
+
+local function glitchRT(size)
+    return GetRenderTargetEx("vcpat_glitch_" .. size, size, size, RT_SIZE_LITERAL, MATERIAL_RT_DEPTH_NONE, 0, 0, IMAGE_FORMAT_RGBA8888)
+end
+
+local fxPrismColor = { 1, 1, 1 }
+local fxGradientColor = { 1, 1, 1 }
+
+local function fxGradient(out, list, p)
+    local f = math.Clamp(p, 0, 1) * (#list - 1)
+    local i = math.min(math.floor(f), #list - 2)
+    local t = f - i
+    local a, b = list[i + 1], list[i + 2]
+    out[1] = a[1] + (b[1] - a[1]) * t
+    out[2] = a[2] + (b[2] - a[2]) * t
+    out[3] = a[3] + (b[3] - a[3]) * t
+    return out
+end
+
+local function fxHue(out, h)
+    h = h % 1
+    out[1] = math.Clamp(math.abs(h * 6 - 3) - 1, 0, 1)
+    out[2] = math.Clamp(2 - math.abs(h * 6 - 2), 0, 1)
+    out[3] = math.Clamp(2 - math.abs(h * 6 - 4), 0, 1)
+    return out
+end
+
+local FX_HOLO_STRIPS = 256
+
+local function drawBand(cx, cy, dx, dy, deg, width, c, alpha)
+    local stripW = width / FX_BAND_STEPS
+    for i = -FX_BAND_STEPS, FX_BAND_STEPS do
+        local k = 1 - math.abs(i) / FX_BAND_STEPS
+        local o = i * stripW
+        surface.SetDrawColor(c[1] * 255, c[2] * 255, c[3] * 255, alpha * k * k)
+        surface.DrawTexturedRectRotated(cx + dx * o, cy + dy * o, stripW + 1, FX_BAND_LENGTH, deg)
+    end
+end
+
+P.Effects.sweep = function(knife, skin, pl, size, fx, now)
+    local p = (now % fx.period) / fx.period / fx.travel
+    if (p > 1 + fx.trail) then
+        return
+    end
+
+    local s = size / 1024
+    local col = fxValue(pl, fx, "color")
+    local core = fxValue(pl, fx, "core")
+    local cycle = fxValue(pl, fx, "cycle")
+    if (cycle) then
+        col = cycle[math.floor(now / fx.period) % #cycle + 1]
+    end
+    local gradient = fxValue(pl, fx, "gradient")
+    if (gradient) then
+        col = fxGradient(fxGradientColor, gradient, p)
+    end
+    if (fxValue(pl, fx, "prism")) then
+        col = fxHue(fxPrismColor, p * 0.85)
+    end
+    local glow = 255 * fx.glow
+
+    cam.Start2D()
+    surface.SetMaterial(fxWhite())
+    render.OverrideBlend(true, BLEND_SRC_ALPHA, BLEND_ONE, BLENDFUNC_ADD, BLEND_ZERO, BLEND_ONE, BLENDFUNC_ADD)
+
+    for _, blade in ipairs(fxBlades(knife)) do
+        fxScissor(blade, s)
+        local f = fxFrame(blade, s)
+        local width = fx.width * f.len
+
+        local trailU = -0.08 + 1.16 * math.Clamp(p - fx.trail * 0.5, 0, 1)
+        local tx, ty = fxAt(f, trailU, 0)
+        drawBand(tx, ty, f.dx, f.dy, f.deg, width * 3, col, glow * 0.3 * math.Clamp(1 + fx.trail - p, 0, 1))
+
+        if (p <= 1) then
+            local cx, cy = fxAt(f, -0.08 + 1.16 * p, 0)
+            drawBand(cx, cy, f.dx, f.dy, f.deg, width, col, glow)
+            drawBand(cx, cy, f.dx, f.dy, f.deg, width * 0.3, core, 255)
+        end
+
+        fxUnscissor(blade)
+    end
+
+    render.OverrideBlend(false)
+    cam.End2D()
+end
+
+P.Effects.holo = function(knife, skin, pl, size, fx, now)
+    local view = 0
+    local ply = LocalPlayer()
+    if (IsValid(ply)) then
+        local ang = ENTITY.EyeAngles(ply)
+        view = ang.y / fx.yawSpan + ang.p / fx.pitchSpan
+    end
+
+    local phase = view + now * fx.drift
+    local s = size / 1024
+    local d = knife.fadeDir
+    local deg = math.deg(math.atan2(-d[2], d[1])) + fx.angle
+    local rad = math.rad(deg)
+    local dx, dy = math.cos(rad), -math.sin(rad)
+    local span = size * 1.5
+    local stripW = span / FX_HOLO_STRIPS
+    local band = fx.bandWidth * s
+    local strength = fxValue(pl, fx, "strength")
+    local half = size * 0.5
+
+    cam.Start2D()
+    surface.SetMaterial(fxWhite())
+    render.OverrideBlend(true, BLEND_DST_COLOR, BLEND_ZERO, BLENDFUNC_ADD, BLEND_ZERO, BLEND_ONE, BLENDFUNC_ADD)
+    for i = 0, FX_HOLO_STRIPS - 1 do
+        local o = (i + 0.5) * stripW - span * 0.5
+        local c = fxHue(fxPrismColor, o / band + phase)
+        surface.SetDrawColor((1 - strength + c[1] * strength) * 255, (1 - strength + c[2] * strength) * 255, (1 - strength + c[3] * strength) * 255, 255)
+        surface.DrawTexturedRectRotated(half + dx * o, half + dy * o, stripW + 1, FX_BAND_LENGTH, deg)
+    end
+
+    render.OverrideBlend(true, BLEND_SRC_ALPHA, BLEND_ONE, BLENDFUNC_ADD, BLEND_ZERO, BLEND_ONE, BLENDFUNC_ADD)
+    local seed = (pl.baseOx or pl.ox) * 1000
+    local glitter = fxValue(pl, fx, "glitter")
+    local rainbow = fxValue(pl, fx, "glitterRainbow")
+    local gr, gg, gb = glitter[1] * 255, glitter[2] * 255, glitter[3] * 255
+    for i = 1, fx.sparkles do
+        local h = fxHash(seed + i * 7.31)
+        local tw = math.sin(now * fx.twinkle * (0.5 + h) + h * 6.283)
+        if (tw > fx.sparkleShow) then
+            local k = math.min((tw - fx.sparkleShow) / (1 - fx.sparkleShow) * 1.6, 1)
+            local x, y = fxHash(seed + i * 3.17) * size, fxHash(seed + i * 5.53) * size
+            local dot = (2 + h * 3) * s
+            if (rainbow) then
+                local c = fxHue(fxGradientColor, fxHash(seed + i * 9.71))
+                gr, gg, gb = c[1] * 255, c[2] * 255, c[3] * 255
+            end
+            if (i % 2 == 0) then
+                dot = (0.5 + h * 3.5) * s
+                surface.SetDrawColor(gr, gg, gb, 90 * k)
+                surface.DrawTexturedRect(x - dot, y - dot, dot * 3, dot * 3)
+            end
+            surface.SetDrawColor(gr, gg, gb, 255 * k)
+            surface.DrawTexturedRect(x, y, dot, dot)
+            surface.DrawTexturedRect(x, y, dot, dot)
+        end
+    end
+
+    render.OverrideBlend(false)
+    cam.End2D()
+end
+
+local function fxAdditive()
+    render.OverrideBlend(true, BLEND_SRC_ALPHA, BLEND_ONE, BLENDFUNC_ADD, BLEND_ZERO, BLEND_ONE, BLENDFUNC_ADD)
+end
+
+local function fxLine(x1, y1, x2, y2, w)
+    local dx, dy = x2 - x1, y2 - y1
+    local l = math.sqrt(dx * dx + dy * dy)
+    if (l < 0.01) then
+        return
+    end
+    surface.DrawTexturedRectRotated((x1 + x2) * 0.5, (y1 + y2) * 0.5, l + w * 0.5, w, math.deg(math.atan2(-dy, dx)))
+end
+
+local function fxDot(x, y, r, cr, cg, cb, a)
+    surface.SetDrawColor(cr, cg, cb, a * 0.25)
+    surface.DrawTexturedRectRotated(x, y, r * 3, r * 3, 45)
+    surface.SetDrawColor(cr, cg, cb, a * 0.5)
+    surface.DrawTexturedRectRotated(x, y, r * 1.6, r * 1.6, 45)
+    surface.SetDrawColor(cr, cg, cb, a)
+    surface.DrawTexturedRectRotated(x, y, r * 0.8, r * 0.8, 45)
+end
+
+local function fxFill(f, u0, u1, steps, cr, cg, cb, a0, a1)
+    local w = (u1 - u0) * f.len / steps
+    for i = 0, steps - 1 do
+        local k = (i + 0.5) / steps
+        local x, y = fxAt(f, u0 + (u1 - u0) * k, 0)
+        surface.SetDrawColor(cr, cg, cb, a0 + (a1 - a0) * k)
+        surface.DrawTexturedRectRotated(x, y, w + 1, f.half * 2.4, f.deg)
+    end
+end
+
+P.Effects.frost = function(knife, skin, pl, size, fx, now)
+    local grow, hold, melt = fxValue(pl, fx, "grow"), fxValue(pl, fx, "hold"), fxValue(pl, fx, "melt")
+    local permanent, shatter = fxValue(pl, fx, "permanent"), fxValue(pl, fx, "shatter")
+    local t = now % (grow + hold + melt + fx.rest)
+    local front, alpha, breakK = 0, 1, 0
+    if (permanent) then
+        t = grow + hold * 0.5
+        front = -0.08
+    elseif (t < grow) then
+        local k = t / grow
+        front = 1.08 - k * (2 - k) * 1.16
+    elseif (t > grow + hold + melt) then
+        return
+    elseif (t > grow + hold) then
+        front = -0.08
+        breakK = (t - grow - hold) / melt
+        alpha = 1 - breakK
+    else
+        front = -0.08
+    end
+
+    local s = size / 1024
+    local seed = (pl.baseOx or pl.ox) * 1000
+    local tint, crystal = fxValue(pl, fx, "tint"), fxValue(pl, fx, "crystal")
+    local tr, tg, tb = tint[1] * 255, tint[2] * 255, tint[3] * 255
+    local cr, cg, cb = crystal[1] * 255, crystal[2] * 255, crystal[3] * 255
+    local flash = math.Clamp(1 - math.abs(t - grow - hold) / 0.12, 0, 1)
+    if (permanent) then
+        flash = 0
+    end
+
+    cam.Start2D()
+    surface.SetMaterial(fxWhite())
+    for _, blade in ipairs(fxBlades(knife)) do
+        fxScissor(blade, s)
+        local f = fxFrame(blade, s)
+
+        render.OverrideBlend(false)
+        local coverA = shatter and (1 - math.min(breakK * 3, 1)) or alpha
+        fxFill(f, front - 0.06, front + 0.02, 6, tr, tg, tb, 0, fx.cover * coverA)
+        fxFill(f, front + 0.02, 1.1, 20, tr, tg, tb, fx.cover * coverA, fx.cover * coverA * 1.15)
+
+        fxAdditive()
+        for i = 1, fx.crystals do
+            local u = fxHash(seed + i * 1.37) * 1.08
+            if (u >= front) then
+                local size2 = math.min((u - front) * 10, 1)
+                local v = fxHash(seed + i * 2.71) * 2 - 1
+                local rot = fxHash(seed + i * 6.1) * 60
+                local ca = 190 * alpha
+                if (shatter and breakK > 0) then
+                    local fall = breakK * breakK * (1.5 + fxHash(seed + i * 8.3) * 2.5)
+                    u = u + (fxHash(seed + i * 9.1) - 0.5) * breakK * 0.2
+                    v = v + (v >= 0 and fall or -fall)
+                    rot = rot + breakK * (fxHash(seed + i * 7.7) - 0.5) * 720
+                    ca = 230 * (1 - breakK)
+                elseif (permanent) then
+                    ca = 190 * (0.6 + 0.4 * math.sin(now * 1.3 + i))
+                end
+                local x, y = fxAt(f, u, v)
+                local r = (6 + fxHash(seed + i * 4.13) * 16) * s * size2
+                surface.SetDrawColor(cr, cg, cb, ca)
+                for k = 0, 2 do
+                    surface.DrawTexturedRectRotated(x, y, r * 2, 1.6 * s, rot + k * 60)
+                end
+            end
+        end
+        if (flash > 0) then
+            fxFill(f, -0.1, 1.1, 4, 255, 255, 255, 120 * flash, 120 * flash)
+        end
+        fxUnscissor(blade)
+    end
+    render.OverrideBlend(false)
+    cam.End2D()
+end
+
+local function fxBolt(x1, y1, x2, y2, key, slot, frac, segs, jag, thick, env, cr, cg, cb, kr, kg, kb)
+    local dx, dy = x2 - x1, y2 - y1
+    local dist = math.sqrt(dx * dx + dy * dy)
+    if (dist < 0.01) then
+        return x1, y1
+    end
+    local nx, ny = -dy / dist, dx / dist
+    local px, py = x1, y1
+    local mx, my = x1, y1
+    for k = 1, segs do
+        local q = k / segs
+        local off = 0
+        if (k < segs) then
+            local a = fxHash(key + slot * 0.37 + k * 1.91) - 0.5
+            local c = fxHash(key + (slot + 1) * 0.37 + k * 1.91) - 0.5
+            off = (a + (c - a) * frac) * dist * jag * math.sin(q * math.pi)
+        end
+        local qx, qy = x1 + dx * q + nx * off, y1 + dy * q + ny * off
+        surface.SetDrawColor(cr, cg, cb, 60 * env)
+        fxLine(px, py, qx, qy, 12 * thick)
+        surface.SetDrawColor(cr, cg, cb, 200 * env)
+        fxLine(px, py, qx, qy, 3.5 * thick)
+        surface.SetDrawColor(kr, kg, kb, 255 * env)
+        fxLine(px, py, qx, qy, 1.4 * thick)
+        if (k == math.floor(segs * 0.5)) then
+            mx, my = qx, qy
+        end
+        px, py = qx, qy
+    end
+    return mx, my
+end
+
+P.Effects.arc = function(knife, skin, pl, size, fx, now)
+    local s = size / 1024
+    local col, core = fxValue(pl, fx, "color"), fx.core
+    local cr, cg, cb = col[1] * 255, col[2] * 255, col[3] * 255
+    local kr, kg, kb = core[1] * 255, core[2] * 255, core[3] * 255
+    local rainbow = fxValue(pl, fx, "rainbow")
+    local tesla = fxValue(pl, fx, "tesla")
+    local bolts, bigEvery = fxValue(pl, fx, "bolts"), fxValue(pl, fx, "bigEvery")
+    local jit = now * fx.wiggle
+    local slot = math.floor(jit)
+    local frac = jit - slot
+
+    local bigClock = now / bigEvery
+    local bigCycle = math.floor(bigClock)
+    local bigStart = bigCycle * bigEvery + fxHash(bigCycle * 2.9) * (bigEvery - fx.bigLife)
+    local bigP = (now - bigStart) / fx.bigLife
+    local bigEnv = 0
+    if (bigP >= 0 and bigP <= 1) then
+        bigEnv = math.min(bigP * 12, 1) * (1 - bigP) ^ 1.5
+    end
+    local blades = fxBlades(knife)
+    local bigBlade = math.floor(fxHash(bigCycle * 4.3) * #blades) + 1
+
+    cam.Start2D()
+    surface.SetMaterial(fxWhite())
+    fxAdditive()
+    for bi, blade in ipairs(blades) do
+        fxScissor(blade, s)
+        local f = fxFrame(blade, s)
+        for b = 1, bolts do
+            local life = fx.life * (0.75 + 0.5 * fxHash(b * 3.7 + bi))
+            local clock = now / life + fxHash(b * 5.3 + bi * 2)
+            local cycle = math.floor(clock)
+            local p = clock - cycle
+            local key = cycle * 17 + b * 7 + bi * 101
+            local env = math.sin(p * math.pi) ^ 0.6 * (0.8 + 0.2 * fxHash(slot + b))
+            local u0 = 0.05 + fxHash(key) * 0.75 + p * 0.12
+            local x1, y1, x2, y2
+            if (tesla) then
+                x1, y1 = fxAt(f, 0.01, (fxHash(key + 0.8) - 0.5) * 0.3)
+                x2, y2 = fxAt(f, 0.3 + fxHash(key + 0.9) * 0.65, fxHash(key + 1.1) * 1.4 - 0.7)
+            elseif (fxHash(key + 0.4) < 0.5) then
+                x1, y1 = fxAt(f, u0, -0.6)
+                x2, y2 = fxAt(f, u0 + 0.06 + fxHash(key + 0.6) * 0.12, 0.6)
+            else
+                x1, y1 = fxAt(f, u0, fxHash(key + 0.8) * 0.8 - 0.4)
+                x2, y2 = fxAt(f, u0 + 0.15 + fxHash(key + 0.9) * 0.15, fxHash(key + 1.1) * 0.8 - 0.4)
+            end
+            local r, g, b = cr, cg, cb
+            if (rainbow) then
+                local c = fxHue(fxGradientColor, fxHash(key + 3.3))
+                r, g, b = c[1] * 255, c[2] * 255, c[3] * 255
+            end
+            fxBolt(x1, y1, x2, y2, key, slot, frac, fx.segs, fx.jag, s, env, r, g, b, kr, kg, kb)
+            fxDot(x1, y1, 5 * s, r, g, b, 160 * env)
+            fxDot(x2, y2, 5 * s, r, g, b, 160 * env)
+        end
+
+        if (bigEnv > 0 and bi == bigBlade) then
+            local key = bigCycle * 31 + 7
+            local u0 = fxHash(key) * 0.3
+            local r, g, b = cr, cg, cb
+            if (rainbow) then
+                local c = fxHue(fxGradientColor, fxHash(key + 3.3))
+                r, g, b = c[1] * 255, c[2] * 255, c[3] * 255
+            end
+            local x1, y1 = fxAt(f, u0, fxHash(key + 0.2) * 0.6 - 0.3)
+            local x2, y2 = fxAt(f, u0 + fx.bigSpan * (0.7 + 0.3 * fxHash(key + 0.3)), fxHash(key + 0.4) * 0.6 - 0.3)
+            fxFill(f, -0.1, 1.1, 6, r, g, b, 45 * bigEnv, 45 * bigEnv)
+            local mx, my = fxBolt(x1, y1, x2, y2, key, slot, frac, fx.segs + 6, fx.jag, s * fx.bigThick, bigEnv, r, g, b, kr, kg, kb)
+            for br = 1, fx.branches do
+                local bx, by = fxAt(f, u0 + fx.bigSpan * (0.3 + 0.4 * fxHash(key + br * 1.7)), (fxHash(key + br * 2.3) < 0.5) and -0.85 or 0.85)
+                fxBolt(mx, my, bx, by, key + br * 13, slot, frac, fx.segs, fx.jag * 1.2, s * fx.bigThick * 0.55, bigEnv, r, g, b, kr, kg, kb)
+            end
+            fxDot(x1, y1, 10 * s, r, g, b, 220 * bigEnv)
+            fxDot(x2, y2, 10 * s, r, g, b, 220 * bigEnv)
+        end
+        fxUnscissor(blade)
+    end
+    render.OverrideBlend(false)
+    cam.End2D()
+end
+
+P.Effects.galaxy = function(knife, skin, pl, size, fx, now)
+    local s = size / 1024
+    local seed = (pl.baseOy or pl.oy) * 1000
+    local star = fxValue(pl, fx, "star")
+    local sr, sg, sb = star[1] * 255, star[2] * 255, star[3] * 255
+    local shoot = fxValue(pl, fx, "shoot")
+    local count = math.floor(fx.starsMin + (fx.starsMax - fx.starsMin) * (pl.baseOx or pl.ox) + 0.5)
+
+    cam.Start2D()
+    surface.SetMaterial(fxWhite())
+    fxAdditive()
+    for i = 1, count do
+        local h = fxHash(seed + i * 7.31)
+        local tw = 0.55 + 0.45 * math.sin(now * fx.twinkle * (0.4 + h) + h * 6.283)
+        local x, y = fxHash(seed + i * 3.17) * size, fxHash(seed + i * 5.53) * size
+        local r = (0.8 + h * 1.6) * s
+        surface.SetDrawColor(sr, sg, sb, 255 * tw)
+        surface.DrawTexturedRect(x - r * 0.5, y - r * 0.5, r, r)
+        if (i <= fx.big) then
+            local fl = (10 + h * 14) * s * tw
+            surface.SetDrawColor(sr, sg, sb, 140 * tw)
+            surface.DrawTexturedRectRotated(x, y, fl * 2, 1.2 * s, 0)
+            surface.DrawTexturedRectRotated(x, y, 1.2 * s, fl * 2, 0)
+            fxDot(x, y, r * 1.6, sr, sg, sb, 255 * tw)
+        end
+    end
+
+    if (fxValue(pl, fx, "constellation")) then
+        local lx, ly
+        for i = 1, fx.big do
+            local x, y = fxHash(seed + i * 3.17) * size, fxHash(seed + i * 5.53) * size
+            if (lx and math.abs(x - lx) + math.abs(y - ly) < 260 * s) then
+                surface.SetDrawColor(sr, sg, sb, 70 + 30 * math.sin(now * 0.8 + i))
+                fxLine(lx, ly, x, y, 1.6 * s)
+            end
+            lx, ly = x, y
+        end
+    end
+
+    local cycle = math.floor(now / shoot)
+    local t = now - cycle * shoot
+    if (t < 0.7) then
+        local blades = fxBlades(knife)
+        local blade = blades[math.floor(fxHash(cycle * 3.3) * #blades) + 1]
+        fxScissor(blade, s)
+        local f = fxFrame(blade, s)
+        local v0, v1 = fxHash(cycle * 5.1) * 1.6 - 0.8, fxHash(cycle * 6.7) * 1.6 - 0.8
+        local p = t / 0.7
+        for k = 0, 7 do
+            local a = p - k * 0.035
+            local b = a - 0.035
+            if (b > -0.1) then
+                local x1, y1 = fxAt(f, a * 1.2 - 0.1, v0 + (v1 - v0) * a)
+                local x2, y2 = fxAt(f, b * 1.2 - 0.1, v0 + (v1 - v0) * b)
+                surface.SetDrawColor(sr, sg, sb, 230 * (1 - k / 8))
+                fxLine(x1, y1, x2, y2, (3 - k * 0.3) * s)
+            end
+        end
+        fxUnscissor(blade)
+    end
+
+    render.OverrideBlend(false)
+    cam.End2D()
+end
+
+P.Effects.ripple = function(knife, skin, pl, size, fx, now)
+    local s = size / 1024
+    local col = fxValue(pl, fx, "color")
+    local cr, cg, cb = col[1] * 255, col[2] * 255, col[3] * 255
+    local period = fxValue(pl, fx, "period")
+    local beats = fxValue(pl, fx, "beats")
+    local rainbow = fxValue(pl, fx, "rainbow")
+    local rain = fxValue(pl, fx, "rain")
+    local life = fxValue(pl, fx, "life")
+    local sizeK = fx.sizeMin + (fx.sizeMax - fx.sizeMin) * (pl.baseOy or pl.oy)
+    local rateK = fx.rateMin + (fx.rateMax - fx.rateMin) * (pl.baseOx or pl.ox)
+    period = period * rateK
+    local base = math.floor(now / period)
+
+    cam.Start2D()
+    surface.SetMaterial(fxWhite())
+    fxAdditive()
+    for _, blade in ipairs(fxBlades(knife)) do
+        fxScissor(blade, s)
+        local f = fxFrame(blade, s)
+        local ox, oy = fxAt(f, 0, 0)
+        for n = 0, math.ceil(life / period) do
+            for bt, beat in ipairs(beats) do
+                local age = now - ((base - n) * period + beat * rateK)
+                if (age >= 0 and age <= life) then
+                    local k = age / life
+                    local r = k * f.len * 1.15 * sizeK
+                    if (rain) then
+                        local key = (base - n) * 7.3 + bt * 1.9
+                        ox, oy = fxAt(f, fxHash(key), fxHash(key + 0.5) * 1.6 - 0.8)
+                        r = k * f.len * rain * sizeK
+                    end
+                    local a = (1 - k) ^ 1.5
+                    local step = math.pi * 2 / fx.segments
+                    local px, py = ox + r, oy
+                    if (rainbow) then
+                        local c = fxHue(fxGradientColor, (base - n) * 0.17 + beat)
+                        cr, cg, cb = c[1] * 255, c[2] * 255, c[3] * 255
+                    end
+                    for j = 1, fx.segments do
+                        local nx, ny = ox + math.cos(j * step) * r, oy + math.sin(j * step) * r
+                        surface.SetDrawColor(cr, cg, cb, 70 * a)
+                        fxLine(px, py, nx, ny, fx.width * 2.5 * s * (0.6 + 0.4 * sizeK))
+                        surface.SetDrawColor(cr, cg, cb, 220 * a)
+                        fxLine(px, py, nx, ny, fx.width * 0.6 * s * (0.6 + 0.4 * sizeK))
+                        px, py = nx, ny
+                    end
+                end
+            end
+        end
+        fxUnscissor(blade)
+    end
+    render.OverrideBlend(false)
+    cam.End2D()
+end
+
+local function fireRT(size)
+    return GetRenderTargetEx("vcpat_fire_" .. size, size, size, RT_SIZE_LITERAL, MATERIAL_RT_DEPTH_NONE, 0, 0, IMAGE_FORMAT_RGBA8888)
+end
+
+local function fxNoiseQuad(mat, f, sx, sy, tx, ty, alpha, spread)
+    mat:SetMatrix("$basetexturetransform", Matrix({
+        { sx, 0, 0, tx },
+        { 0, sy, 0, ty },
+        { 0, 0, 1, 0 },
+        { 0, 0, 0, 1 },
+    }))
+    surface.SetMaterial(mat)
+    surface.SetDrawColor(255, 255, 255, alpha)
+    local x, y = fxAt(f, 0.5, 0)
+    surface.DrawTexturedRectRotated(x, y, f.len * 1.4, f.half * 2.6 * spread, f.deg)
+end
+
+local function fxShade(f, u0, u1, steps, g0, g1, spread)
+    local w = (u1 - u0) * f.len / steps
+    for i = 0, steps - 1 do
+        local k = (i + 0.5) / steps
+        local g = g0 + (g1 - g0) * k
+        local x, y = fxAt(f, u0 + (u1 - u0) * k, 0)
+        surface.SetDrawColor(g, g, g, 255)
+        surface.DrawTexturedRectRotated(x, y, w + 1, f.half * 2.8 * spread, f.deg)
+    end
+end
+
+P.Effects.burn = function(knife, skin, pl, size, fx, now)
+    local noise = pngTexture(fx.noise, true)
+    if (not noise) then
+        return
+    end
+
+    local s = size / 1024
+    local blades = fxBlades(knife)
+    local fire = fireRT(size)
+    local noiseMat = drawMat("fx_firenoise", noise)
+    noiseMat:SetVector("$color", VECTOR_1_1_1)
+    local fireMat = drawMat("fx_fire_" .. size, fire)
+    local pulse = 0.85 + 0.15 * math.sin(now * 2.3) + 0.08 * math.sin(now * 7.1)
+    local hMin, hMax = fxValue(pl, fx, "heightMin"), fxValue(pl, fx, "heightMax")
+    local height = hMin + (hMax - hMin) * (pl.baseOy or pl.oy)
+    local speedMul = fxValue(pl, fx, "speedMul")
+    local spread = fx.spread
+
+    endTarget()
+    for li, layer in ipairs(fx.layers) do
+        local col = fxValue(pl, fx, layer.color)
+        startTarget(fire, size)
+        render.Clear(0, 0, 0, 255)
+        cam.Start2D()
+        for bi, blade in ipairs(blades) do
+            fxScissor(blade, s)
+            local f = fxFrame(blade, s)
+            fxAdditive()
+            fxNoiseQuad(noiseMat, f, layer.scale, layer.scale * 0.6 * spread, -now * layer.speed * speedMul + li * 0.31 + bi * 0.17, li * 0.23, 255, spread)
+            fxNoiseQuad(noiseMat, f, layer.scale * 2.1, layer.scale * 1.3 * spread, -now * layer.speed * 1.7 * speedMul + li * 0.53, bi * 0.41, 170, spread)
+            render.OverrideBlend(true, BLEND_DST_COLOR, BLEND_ZERO, BLENDFUNC_ADD, BLEND_ZERO, BLEND_ONE, BLENDFUNC_ADD)
+            surface.SetMaterial(fxWhite())
+            fxShade(f, -0.25, -0.06, 2, 0, 0, spread)
+            local reach = math.min(layer.reach * height * pulse, 1.1)
+            fxShade(f, -0.06, reach, 18, 255, 0, spread)
+            fxShade(f, reach, 1.3, 4, 0, 0, spread)
+            render.OverrideBlend(true, BLEND_ONE, BLEND_ONE, BLENDFUNC_REVERSE_SUBTRACT, BLEND_ZERO, BLEND_ONE, BLENDFUNC_ADD)
+            fxShade(f, -0.25, 1.3, 2, layer.bias * 255, layer.bias * 255, spread)
+            render.OverrideBlend(false)
+            fxUnscissor(blade)
+        end
+        cam.End2D()
+        endTarget()
+
+        startTarget(paintRT(size), size)
+        fireMat:SetVector("$color", tintVector(col[1] * layer.gain, col[2] * layer.gain, col[3] * layer.gain))
+        render.OverrideBlend(true, BLEND_ONE, BLEND_ONE, BLENDFUNC_ADD, BLEND_ZERO, BLEND_ONE, BLENDFUNC_ADD)
+        drawFull(fireMat)
+        render.OverrideBlend(false)
+        fireMat:SetVector("$color", VECTOR_1_1_1)
+        endTarget()
+    end
+    startTarget(paintRT(size), size)
+
+    local heat = fxValue(pl, fx, "heat")
+    local hr, hg, hb = heat[1] * 255, heat[2] * 255, heat[3] * 255
+    cam.Start2D()
+    surface.SetMaterial(fxWhite())
+    fxAdditive()
+    for bi, blade in ipairs(blades) do
+        fxScissor(blade, s)
+        local f = fxFrame(blade, s)
+        fxFill(f, -0.08, fx.ember * height, 12, hr, hg, hb, 90 * pulse, 0)
+        for i = 1, fxValue(pl, fx, "sparks") do
+            local key = i * 3.91 + bi * 57
+            local phase = (now * fx.sparkSpeed * (0.6 + 0.8 * fxHash(key)) + fxHash(key + 0.7)) % 1
+            local x, y = fxAt(f, phase * 0.75 * height, (fxHash(key + 2.1) * 2 - 1) * 0.8 * spread + math.sin(now * 2 + i) * 0.05)
+            fxDot(x, y, 2.2 * s, 255, 200, 120, 220 * (1 - phase))
+        end
+        fxUnscissor(blade)
+    end
+    render.OverrideBlend(false)
+    cam.End2D()
+end
+
+P.Effects.drip = function(knife, skin, pl, size, fx, now)
+    local s = size / 1024
+    local col = fxValue(pl, fx, "color")
+    local cr, cg, cb = col[1] * 255, col[2] * 255, col[3] * 255
+    local seed = (pl.baseOx or pl.ox) * 1000
+    local speed, width, trail = fxValue(pl, fx, "speed"), fxValue(pl, fx, "width"), fxValue(pl, fx, "trail")
+
+    cam.Start2D()
+    surface.SetMaterial(fxWhite())
+    for bi, blade in ipairs(fxBlades(knife)) do
+        fxScissor(blade, s)
+        local f = fxFrame(blade, s)
+        for i = 1, fxValue(pl, fx, "drips") do
+            local key = seed + i * 4.77 + bi * 31
+            local h = fxHash(key)
+            local cycle = (1 / speed) * (0.8 + 0.6 * h)
+            local phase = ((now + fxHash(key + 0.3) * cycle) / cycle) % 1
+            local head = phase ^ 1.4 * 1.25 - 0.08
+            local lane = fxHash(key + 0.9) * 1.6 - 0.8
+            local tail = math.max(head - trail, -0.08)
+            local fade = math.Clamp((1 - phase) * 4, 0, 1)
+
+            render.OverrideBlend(false)
+            local steps = 8
+            for k = 0, steps - 1 do
+                local a = tail + (head - tail) * k / steps
+                local b = tail + (head - tail) * (k + 1) / steps
+                local wob = math.sin(a * 18 + h * 6) * 0.03
+                local x1, y1 = fxAt(f, a, lane + wob)
+                local x2, y2 = fxAt(f, b, lane + math.sin(b * 18 + h * 6) * 0.03)
+                surface.SetDrawColor(cr, cg, cb, 220 * fade * (k + 1) / steps)
+                fxLine(x1, y1, x2, y2, (3 + 3 * (k + 1) / steps) * width * s)
+            end
+            local x, y = fxAt(f, head, lane + math.sin(head * 18 + h * 6) * 0.03)
+            fxDot(x, y, 7 * width * s, cr, cg, cb, 255 * fade)
+
+            fxAdditive()
+            surface.SetDrawColor(255, 255, 255, 150 * fade * fxValue(pl, fx, "sheen"))
+            surface.DrawTexturedRectRotated(x - f.px * 2 * s, y - f.py * 2 * s, 3 * s, 3 * s, 45)
+        end
+        fxUnscissor(blade)
+    end
+    render.OverrideBlend(false)
+    cam.End2D()
+end
+
+P.Effects.glitch = function(knife, skin, pl, size, fx, now)
+    local cycle = math.floor(now / fx.period)
+    local start = (cycle + fxHash(cycle) * (1 - fx.burst / fx.period)) * fx.period
+    local t = now - start
+    if (t < 0 or t > fx.burst) then
+        return
+    end
+
+    local step = math.floor(now * fx.steps)
+    local s = size / 1024
+    local copy = glitchRT(size)
+
+    endTarget()
+    render.CopyTexture(paintRT(size), copy)
+    startTarget(paintRT(size), size)
+
+    local copyMat = drawMat("fx_glitch_" .. size, copy)
+    copyMat:SetVector("$color", VECTOR_1_1_1)
+
+    local a, b = fxValue(pl, fx, "splitA"), fxValue(pl, fx, "splitB")
+    local split = fx.split * s
+
+    cam.Start2D()
+    surface.SetMaterial(copyMat)
+    surface.SetDrawColor(a[1] * 255, a[2] * 255, a[3] * 255, fx.ghost)
+    surface.DrawTexturedRect(split, 0, size, size)
+    surface.SetDrawColor(b[1] * 255, b[2] * 255, b[3] * 255, fx.ghost)
+    surface.DrawTexturedRect(-split, 0, size, size)
+
+    surface.SetDrawColor(255, 255, 255, 255)
+    for i = 1, fx.slices do
+        local y = math.floor(fxHash(step * 31 + i) * size)
+        local h = math.floor((0.01 + fxHash(step * 17 + i) * 0.05) * size)
+        local dx = (fxHash(step * 13 + i) - 0.5) * 2 * fx.shift * s
+        surface.DrawTexturedRectUV(dx, y, size, h, 0, y / size, 1, (y + h) / size)
+    end
+
+    surface.SetMaterial(fxWhite())
+    for i = 1, fx.blocks do
+        local c = (i % 2 == 0) and a or b
+        local w = (8 + fxHash(step * 7 + i) * 40) * s
+        local h = (4 + fxHash(step * 11 + i) * 16) * s
+        surface.SetDrawColor(c[1] * 255, c[2] * 255, c[3] * 255, 220)
+        surface.DrawTexturedRect(fxHash(step * 3 + i) * size, fxHash(step * 5 + i) * size, w, h)
+    end
+
+    cam.End2D()
+end
+
+P.Effects.lava = function(knife, skin, pl, size, fx, now)
+    local tex = pngTexture(fx.image, true)
+    if (not tex) then
+        return
+    end
+
+    local flowPl = { scale = fx.scale, rot = pl.rot + fx.rot, ox = pl.oy, oy = pl.ox, slide = (now % 3600) * fx.flow, colors = pl.colors }
+    local glow = fxValue(pl, fx, "glow")
+    local k = fx.strength * (1 + math.sin(now * fx.pulse) * 0.25)
+
+    render.OverrideBlend(true, BLEND_ONE, BLEND_ONE, BLENDFUNC_ADD, BLEND_ZERO, BLEND_ONE, BLENDFUNC_ADD)
+    for _, part in ipairs(P.PatternParts(knife, skin, flowPl)) do
+        patternQuad(drawMat("fx_lava", tex), size, part.uvAt, glow[1] * k, glow[2] * k, glow[3] * k, part.rect)
+    end
+
+    local solid = fxWhite()
+    solid:SetVector("$color", tintVector(glow[1] * fx.bias, glow[2] * fx.bias, glow[3] * fx.bias))
+    render.OverrideBlend(true, BLEND_ONE, BLEND_ONE, BLENDFUNC_REVERSE_SUBTRACT, BLEND_ZERO, BLEND_ONE, BLENDFUNC_ADD)
+    drawFull(solid)
+    solid:SetVector("$color", VECTOR_1_1_1)
+    render.OverrideBlend(false)
+end
+
 function P.MakeUV(knife, skin, pl)
     local size = knife.size
     local uvAt
@@ -2009,6 +3074,12 @@ function P.PaintSkin(entry, pl, layer, knifeView, handleColor)
             end
         end
         render.OverrideBlend(false)
+    end
+    local fx = skin.effect
+    if (fx and P.Effects[fx.kind]) then
+        render.OverrideAlphaWriteEnable(true, false)
+        P.Effects[fx.kind](knife, skin, pl, size, fx, SysTime())
+        render.OverrideAlphaWriteEnable(true, true)
     end
     if (handleColor and knife.handleMask) then
         local ht = pngTexture(knife.handleMask)
@@ -2156,6 +3227,7 @@ end
 
 function P.Animate(pl, skin, now)
     local an = skin.animate
+    pl.baseOx, pl.baseOy = pl.ox, pl.oy
     pl.ox = (pl.ox + now * an.drift) % 1
     pl.oy = pl.oy + math.sin(now * 0.7) * an.sway
     if (pl.slide) then
@@ -2163,6 +3235,9 @@ function P.Animate(pl, skin, now)
     end
     if (an.spin) then
         pl.rot = pl.rot + now * an.spin
+    end
+    if (an.flow) then
+        pl.slide = (pl.slide or 0) + (now % 3600) * an.flow
     end
     if (an.colorSets) then
         local sets = an.colorSets

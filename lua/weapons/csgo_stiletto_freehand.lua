@@ -13,6 +13,7 @@ end
 
 SWEP.PrintName      = "Stiletto Knife" .. " | " .. "Freehand"
 SWEP.Category       = "CS:GO Knives"
+SWEP.SubCategory    = "Stiletto Knife"
 
 SWEP.Spawnable      = true
 SWEP.AdminSpawnable = true

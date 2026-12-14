@@ -13,6 +13,7 @@ end
 
 SWEP.PrintName      = "Shadow Daggers" .. " | " .. "Fade"
 SWEP.Category       = "CS:GO Knives"
+SWEP.SubCategory    = "Shadow Daggers"
 
 SWEP.Spawnable      = true
 SWEP.AdminSpawnable = true

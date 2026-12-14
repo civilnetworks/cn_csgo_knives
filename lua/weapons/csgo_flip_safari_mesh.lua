@@ -13,6 +13,7 @@ end
 
 SWEP.PrintName      = "Flip Knife" .. " | " .. "Safari Mesh"
 SWEP.Category       = "CS:GO Knives"
+SWEP.SubCategory    = "Flip Knife"
 
 SWEP.Spawnable      = true
 SWEP.AdminSpawnable = true

@@ -13,6 +13,7 @@ end
 
 SWEP.PrintName      = "Karambit Knife" .. " | " .. "Case Hardened"
 SWEP.Category       = "CS:GO Knives"
+SWEP.SubCategory    = "Karambit Knife"
 
 SWEP.Spawnable      = true
 SWEP.AdminSpawnable = true
