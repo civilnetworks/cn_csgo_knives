@@ -941,13 +941,13 @@ P.Knives = {
     },
     daggers = {
         texture = "models/csgo_knife/knife_push",
+        plainFinish = true,
         layer = MAT .. "knife_daggers_layer.png",
         viewCrop = { 0.003, 0.003, 0.997, 0.997 },
         handleMask = MAT .. "knife_daggers_handle.png",
         wear = MAT .. "knife_daggers_wear.png",
         grime = MAT .. "knife_grime.jpg",
         gridView = MAT .. "debug_knife_daggers_grid.png",
-        shineScale = 0.45,
         size = 1024,
         hydro = { layer = MAT .. "knife_daggers_hydro_layer.png", handleMask = MAT .. "knife_daggers_hydro_handle.png" },
         solidHandle = {
@@ -975,7 +975,7 @@ P.Knives = {
             { rect = { 0, 0, 525, 1024 }, dir = { 0.0, -1.0 }, mid = { 282.0, 337.0 }, len = 600.0 },
             { rect = { 525, 0, 1024, 1024 }, dir = { 0.0, 1.0 }, mid = { 716.0, 717.0 }, len = 600.0 },
         },
-        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/knife_push_exponent", ["$phongboost"] = "20", ["$phongalbedoboost"] = "40", ["$phongfresnelranges"] = "[.8 .8 1]", ["$envmap"] = "env_cubemap", ["$envmapmask"] = "models/csgo_knife/knife_push_envmapmask", ["$envmapfresnel"] = "1", ["$envmaptint"] = "[.1 .1 .1]" },
+        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/knife_push_exponent", ["$phongboost"] = "5", ["$phongalbedoboost"] = "40", ["$phongfresnelranges"] = "[.8 .8 1]" },
         classes = {
             csgo_daggers_bluesteel = { skin = "bluesteel", material = "models/csgo_knife/knife_push", vmt = "painted", fallbackSeed = 0 },
             csgo_daggers_boreal = { skin = "boreal", material = "models/csgo_knife/knife_push_boreal" },
@@ -1963,6 +1963,9 @@ function P.ApplyFinish(m, skin, knife)
     if (not m or not f) then
         return
     end
+    if (knife and knife.plainFinish) then
+        return
+    end
     local k = knife and knife.shineScale or 1
     m:SetFloat("$phongboost", f.phong * k)
     m:SetVector("$envmaptint", Vector(f.envmap * k, f.envmap * k, f.envmap * k))
@@ -2011,7 +2014,7 @@ local function slotMaterial(i, entry)
         return nil
     end
     local params = table.Copy(sp.params)
-    local f = P.Finish(entry.skinData)
+    local f = (not entry.knife.plainFinish) and P.Finish(entry.skinData) or nil
     if (f and f.envmap > 0) then
         params["$envmap"] = "env_cubemap"
         params["$envmapfresnel"] = "1"
@@ -3360,7 +3363,7 @@ local function build(slot)
 
         render.OverrideAlphaWriteEnable(true, true)
         render.OverrideColorWriteEnable(true, false)
-        local finish = P.Finish(entry.skinData)
+        local finish = (not knife.plainFinish) and P.Finish(entry.skinData) or nil
         if (finish) then
             local solid = drawMat("solid_white", "color/white")
             solid:SetFloat("$alpha", finish.shine * (knife.shineScale or 1))
