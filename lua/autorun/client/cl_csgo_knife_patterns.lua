@@ -10,39 +10,44 @@ CSGOKnives = CSGOKnives or {}
 CSGOKnives.Patterns = CSGOKnives.Patterns or {}
 local P = CSGOKnives.Patterns
 
-local MAT = "csgo_knife/patterns/"
+local MAT = "models/csgo_knife/"
 
 P.Patterns = {
     fade = {
-        weights = { MAT .. "cs2_fade_w1.png", MAT .. "cs2_fade_w2.png", MAT .. "cs2_fade_w3.png" },
+        weights = { MAT .. "cs2_fade_w1", MAT .. "cs2_fade_w2", MAT .. "cs2_fade_w3" },
         clamp = true,
     },
     smoke2 = {
-        weights = { MAT .. "cs2_smoke2_w1.png", MAT .. "cs2_smoke2_w2.png", MAT .. "cs2_smoke2_w3.png" },
+        weights = { MAT .. "cs2_smoke2_w1", MAT .. "cs2_smoke2_w2", MAT .. "cs2_smoke2_w3" },
     },
     oiled = {
-        image = MAT .. "cs2_oiled.jpg",
+        image = MAT .. "cs2_oiled",
     },
-    webs = { weights = { MAT .. "cs2_webs_w1.png", MAT .. "cs2_webs_w2.png", MAT .. "cs2_webs_w3.png" } },
-    camo_wood = { weights = { MAT .. "cs2_camo_wood_w1.png", MAT .. "cs2_camo_wood_w2.png", MAT .. "cs2_camo_wood_w3.png" } },
-    ddpat = { weights = { MAT .. "cs2_ddpat_w1.png", MAT .. "cs2_ddpat_w2.png", MAT .. "cs2_ddpat_w3.png" } },
-    zebra = { weights = { MAT .. "cs2_zebra_w1.png", MAT .. "cs2_zebra_w2.png", MAT .. "cs2_zebra_w3.png" } },
-    tiger = { weights = { MAT .. "cs2_tiger_w1.png", MAT .. "cs2_tiger_w2.png", MAT .. "cs2_tiger_w3.png" } },
-    stealth = { weights = { MAT .. "cs2_stealth_w1.png", MAT .. "cs2_stealth_w2.png", MAT .. "cs2_stealth_w3.png" } },
-    damascus = { image = MAT .. "cs2_damascus.jpg" },
-    watermarked = { image = MAT .. "cs2_watermarked.jpg" },
-    steel = { image = MAT .. "cs2_steel.jpg" },
-    rustcoat = { image = MAT .. "cs2_rustcoat.jpg" },
-    smoke = { weights = { MAT .. "cs2_smoke_w1.png", MAT .. "cs2_smoke_w2.png", MAT .. "cs2_smoke_w3.png" } },
-    dapple = { weights = { MAT .. "cs2_dapple_w1.png", MAT .. "cs2_dapple_w2.png", MAT .. "cs2_dapple_w3.png" } },
-    chainlink = { weights = { MAT .. "cs2_chainlink_w1.png", MAT .. "cs2_chainlink_w2.png", MAT .. "cs2_chainlink_w3.png" } },
-    tape = { weights = { MAT .. "cs2_tape_w1.png", MAT .. "cs2_tape_w2.png", MAT .. "cs2_tape_w3.png" } },
-    forced = { image = MAT .. "cs2_forced.jpg" },
-    triangles = { weights = { MAT .. "cs2_triangles_w1.png", MAT .. "cs2_triangles_w2.png", MAT .. "cs2_triangles_w3.png" } },
-    neontiger = { weights = { MAT .. "cs2_neontiger_w1.png", MAT .. "cs2_neontiger_w2.png", MAT .. "cs2_neontiger_w3.png" } },
-    leopard = { weights = { MAT .. "cs2_leopard_w1.png", MAT .. "cs2_leopard_w2.png", MAT .. "cs2_leopard_w3.png" } },
-    digicamo = { weights = { MAT .. "cs2_digicamo_w1.png", MAT .. "cs2_digicamo_w2.png", MAT .. "cs2_digicamo_w3.png" } },
-    hexgrid = { weights = { MAT .. "cs2_hexgrid_w1.png", MAT .. "cs2_hexgrid_w2.png", MAT .. "cs2_hexgrid_w3.png" } },
+    webs = { weights = { MAT .. "cs2_webs_w1", MAT .. "cs2_webs_w2", MAT .. "cs2_webs_w3" } },
+    camo_wood = { weights = { MAT .. "cs2_camo_wood_w1", MAT .. "cs2_camo_wood_w2", MAT .. "cs2_camo_wood_w3" } },
+    ddpat = { weights = { MAT .. "cs2_ddpat_w1", MAT .. "cs2_ddpat_w2", MAT .. "cs2_ddpat_w3" } },
+    zebra = { weights = { MAT .. "cs2_zebra_w1", MAT .. "cs2_zebra_w2", MAT .. "cs2_zebra_w3" } },
+    tiger = { weights = { MAT .. "cs2_tiger_w1", MAT .. "cs2_tiger_w2", MAT .. "cs2_tiger_w3" } },
+    stealth = { weights = { MAT .. "cs2_stealth_w1", MAT .. "cs2_stealth_w2", MAT .. "cs2_stealth_w3" } },
+    damascus = { image = MAT .. "cs2_damascus" },
+    watermarked = { image = MAT .. "cs2_watermarked" },
+    steel = { image = MAT .. "cs2_steel" },
+    rustcoat = { image = MAT .. "cs2_rustcoat" },
+    smoke = { weights = { MAT .. "cs2_smoke_w1", MAT .. "cs2_smoke_w2", MAT .. "cs2_smoke_w3" } },
+    dapple = { weights = { MAT .. "cs2_dapple_w1", MAT .. "cs2_dapple_w2", MAT .. "cs2_dapple_w3" } },
+    chainlink = { weights = { MAT .. "cs2_chainlink_w1", MAT .. "cs2_chainlink_w2", MAT .. "cs2_chainlink_w3" } },
+    tape = { weights = { MAT .. "cs2_tape_w1", MAT .. "cs2_tape_w2", MAT .. "cs2_tape_w3" } },
+    forced = { image = MAT .. "cs2_forced" },
+    triangles = { weights = { MAT .. "cs2_triangles_w1", MAT .. "cs2_triangles_w2", MAT .. "cs2_triangles_w3" } },
+    neontiger = { weights = { MAT .. "cs2_neontiger_w1", MAT .. "cs2_neontiger_w2", MAT .. "cs2_neontiger_w3" } },
+    leopard = { weights = { MAT .. "cs2_leopard_w1", MAT .. "cs2_leopard_w2", MAT .. "cs2_leopard_w3" } },
+    digicamo = { weights = { MAT .. "cs2_digicamo_w1", MAT .. "cs2_digicamo_w2", MAT .. "cs2_digicamo_w3" } },
+    hexgrid = { weights = { MAT .. "cs2_hexgrid_w1", MAT .. "cs2_hexgrid_w2", MAT .. "cs2_hexgrid_w3" } },
+    kintsugi = { weights = { MAT .. "cs2_kintsugi_w1", MAT .. "cs2_kintsugi_w2", MAT .. "cs2_kintsugi_w3" } },
+    dragonscale = { weights = { MAT .. "cs2_dragonscale_w1", MAT .. "cs2_dragonscale_w2", MAT .. "cs2_dragonscale_w3" } },
+    carbon = { weights = { MAT .. "cs2_carbon_w1", MAT .. "cs2_carbon_w2", MAT .. "cs2_carbon_w3" } },
+    agate = { weights = { MAT .. "cs2_agate_w1", MAT .. "cs2_agate_w2", MAT .. "cs2_agate_w3" } },
+    gilded = { weights = { MAT .. "cs2_gilded_w1", MAT .. "cs2_gilded_w2", MAT .. "cs2_gilded_w3" } },
 }
 
 local function C(r, g, b) return { r, g, b } end
@@ -168,7 +173,7 @@ P.Skins = {
             { name = "Obsidian", chance = 0.03, colors = { C(0.02, 0.01, 0.03), C(0.35, 0.05, 0.6), C(0.75, 0.2, 0.95), C(1.0, 0.7, 1.0) }, fx = { glow = C(0.7, 0.2, 1.0) } },
         },
         animate = { fps = 30, drift = 0, sway = 0, flow = 0.02, pulse = { speed = 1.6, amount = 0.12 } },
-        effect = { kind = "lava", image = MAT .. "cs2_damascus.jpg", scale = 0.55, rot = 0, flow = 0.06, glow = C(1.0, 0.35, 0.03), strength = 0.6, bias = 0.3, pulse = 2.4 },
+        effect = { kind = "lava", image = MAT .. "cs2_damascus", scale = 0.55, rot = 0, flow = 0.06, glow = C(1.0, 0.35, 0.03), strength = 0.6, bias = 0.3, pulse = 2.4 },
     },
     glitch = {
         brightness = 1,
@@ -293,7 +298,7 @@ P.Skins = {
             { name = "White Phosphor", chance = 0.04, fx = { heat = C(1.0, 0.9, 0.8), mid = C(1.0, 0.95, 0.9), core = C(1.0, 1.0, 1.0) } },
         },
         animate = { fps = 30, drift = 0, sway = 0 },
-        effect = { kind = "burn", noise = MAT .. "cs2_smoke2_w1.png", heightMin = 0.55, heightMax = 1.5, speedMul = 1, spread = 1.6, ember = 0.3, sparks = 14, sparkSpeed = 0.35, heat = C(1.0, 0.35, 0.05), mid = C(1.0, 0.6, 0.1), core = C(1.0, 0.9, 0.55),
+        effect = { kind = "burn", noise = MAT .. "cs2_smoke2_w1", heightMin = 0.55, heightMax = 1.5, speedMul = 1, spread = 1.6, ember = 0.3, sparks = 14, sparkSpeed = 0.35, heat = C(1.0, 0.35, 0.05), mid = C(1.0, 0.6, 0.1), core = C(1.0, 0.9, 0.55),
             layers = {
                 { color = "heat", reach = 0.6, scale = 1.6, speed = 0.55, bias = 0.1, gain = 1.3 },
                 { color = "mid", reach = 0.42, scale = 1.9, speed = 0.7, bias = 0.18, gain = 1.2 },
@@ -316,6 +321,75 @@ P.Skins = {
         },
         animate = { fps = 30, drift = 0, sway = 0 },
         effect = { kind = "drip", drips = 9, speed = 0.22, trail = 0.45, width = 1, sheen = 1, color = C(1.0, 0.72, 0.15) },
+    },
+    kintsugi_marble = {
+        brightness = 1,
+        finish = "gem", metalLayer = 3, stoneShine = 0.8, sparkle = true,
+        name = "Kintsugi Marble", label = "Ruby", pattern = "kintsugi", roll = "offset_rotate", exact = true, scale = 0.8, rot = 0,
+        colors = { C(0.02, 0.02, 0.022), C(0.93, 0.93, 0.92), C(0.4, 0.4, 0.42), C(0.92, 0.05, 0.14) },
+        variants = {
+            { name = "Emerald", chance = 0.15, colors = { C(0.02, 0.02, 0.022), C(0.93, 0.93, 0.92), C(0.4, 0.4, 0.42), C(0.05, 0.85, 0.42) } },
+            { name = "Sapphire", chance = 0.14, colors = { C(0.02, 0.02, 0.022), C(0.93, 0.93, 0.92), C(0.4, 0.4, 0.42), C(0.15, 0.42, 1.0) } },
+            { name = "Amethyst", chance = 0.12, colors = { C(0.02, 0.02, 0.022), C(0.93, 0.93, 0.92), C(0.4, 0.4, 0.42), C(0.66, 0.26, 1.0) } },
+            { name = "Topaz", chance = 0.1, colors = { C(0.02, 0.02, 0.022), C(0.93, 0.93, 0.92), C(0.4, 0.4, 0.42), C(1.0, 0.42, 0.06) } },
+            { name = "Aquamarine", chance = 0.1, colors = { C(0.02, 0.02, 0.022), C(0.93, 0.93, 0.92), C(0.4, 0.4, 0.42), C(0.35, 0.9, 0.95) } },
+            { name = "Gold", chance = 0.06, colors = { C(0.02, 0.02, 0.022), C(0.93, 0.93, 0.92), C(0.4, 0.4, 0.42), C(1.0, 0.76, 0.25) } },
+            { name = "Diamond", chance = 0.04, colors = { C(0.02, 0.02, 0.022), C(0.93, 0.93, 0.92), C(0.4, 0.4, 0.42), C(0.93, 0.97, 1.0) } },
+        },
+    },
+    agate_marble = {
+        brightness = 1,
+        finish = "gem", metalLayer = 3, stoneShine = 0.8, sparkle = true,
+        name = "Agate Marble", label = "Ruby", pattern = "agate", roll = "offset_rotate", exact = true, scale = 0.8, rot = 0,
+        colors = { C(0.03, 0.03, 0.035), C(0.33, 0.38, 0.4), C(0.9, 0.85, 0.75), C(0.92, 0.05, 0.14) },
+        variants = {
+            { name = "Emerald", chance = 0.15, colors = { C(0.03, 0.03, 0.035), C(0.33, 0.38, 0.4), C(0.9, 0.85, 0.75), C(0.05, 0.85, 0.42) } },
+            { name = "Sapphire", chance = 0.14, colors = { C(0.03, 0.03, 0.035), C(0.33, 0.38, 0.4), C(0.9, 0.85, 0.75), C(0.15, 0.42, 1.0) } },
+            { name = "Amethyst", chance = 0.12, colors = { C(0.03, 0.03, 0.035), C(0.33, 0.38, 0.4), C(0.9, 0.85, 0.75), C(0.66, 0.26, 1.0) } },
+            { name = "Topaz", chance = 0.1, colors = { C(0.03, 0.03, 0.035), C(0.33, 0.38, 0.4), C(0.9, 0.85, 0.75), C(1.0, 0.42, 0.06) } },
+            { name = "Aquamarine", chance = 0.1, colors = { C(0.03, 0.03, 0.035), C(0.33, 0.38, 0.4), C(0.9, 0.85, 0.75), C(0.35, 0.9, 0.95) } },
+            { name = "Gold", chance = 0.06, colors = { C(0.03, 0.03, 0.035), C(0.33, 0.38, 0.4), C(0.9, 0.85, 0.75), C(1.0, 0.76, 0.25) } },
+            { name = "Diamond", chance = 0.04, colors = { C(0.03, 0.03, 0.035), C(0.33, 0.38, 0.4), C(0.9, 0.85, 0.75), C(0.93, 0.97, 1.0) } },
+        },
+    },
+    gilded_marble = {
+        brightness = 1,
+        finish = "gem", metalLayer = 3, stoneShine = 0.8, sparkle = true,
+        name = "Gilded Marble", label = "Ruby", pattern = "gilded", roll = "offset_rotate", exact = true, scale = 0.8, rot = 0,
+        colors = { C(0.02, 0.02, 0.025), C(0.45, 0.45, 0.47), C(0.9, 0.9, 0.9), C(0.92, 0.05, 0.14) },
+        variants = {
+            { name = "Emerald", chance = 0.15, colors = { C(0.02, 0.02, 0.025), C(0.45, 0.45, 0.47), C(0.9, 0.9, 0.9), C(0.05, 0.85, 0.42) } },
+            { name = "Sapphire", chance = 0.14, colors = { C(0.02, 0.02, 0.025), C(0.45, 0.45, 0.47), C(0.9, 0.9, 0.9), C(0.15, 0.42, 1.0) } },
+            { name = "Amethyst", chance = 0.12, colors = { C(0.02, 0.02, 0.025), C(0.45, 0.45, 0.47), C(0.9, 0.9, 0.9), C(0.66, 0.26, 1.0) } },
+            { name = "Topaz", chance = 0.1, colors = { C(0.02, 0.02, 0.025), C(0.45, 0.45, 0.47), C(0.9, 0.9, 0.9), C(1.0, 0.42, 0.06) } },
+            { name = "Aquamarine", chance = 0.1, colors = { C(0.02, 0.02, 0.025), C(0.45, 0.45, 0.47), C(0.9, 0.9, 0.9), C(0.35, 0.9, 0.95) } },
+            { name = "Gold", chance = 0.06, colors = { C(0.02, 0.02, 0.025), C(0.45, 0.45, 0.47), C(0.9, 0.9, 0.9), C(1.0, 0.76, 0.25) } },
+            { name = "Diamond", chance = 0.04, colors = { C(0.02, 0.02, 0.025), C(0.45, 0.45, 0.47), C(0.9, 0.9, 0.9), C(0.93, 0.97, 1.0) } },
+        },
+    },
+    dragon_scale = {
+        brightness = 1,
+        name = "Dragon Scale", label = "Emerald", pattern = "dragonscale", roll = "offset", exact = true, scale = 1.0, rot = 0,
+        colors = { C(0.01, 0.03, 0.02), C(0.06, 0.35, 0.18), C(0.6, 0.9, 0.5), C(0.85, 1.0, 0.7) },
+        variants = {
+            { name = "Ruby", chance = 0.16, colors = { C(0.04, 0.005, 0.005), C(0.45, 0.05, 0.05), C(1.0, 0.5, 0.3), C(1.0, 0.85, 0.6) } },
+            { name = "Sapphire", chance = 0.16, colors = { C(0.005, 0.01, 0.04), C(0.08, 0.2, 0.55), C(0.55, 0.8, 1.0), C(0.9, 0.95, 1.0) } },
+            { name = "Obsidian", chance = 0.1, colors = { C(0.01, 0.01, 0.015), C(0.06, 0.05, 0.08), C(0.55, 0.25, 0.85), C(0.8, 0.6, 1.0) } },
+            { name = "Frost", chance = 0.08, colors = { C(0.25, 0.3, 0.38), C(0.7, 0.8, 0.9), C(0.95, 0.98, 1.0), C(1.0, 1.0, 1.0) } },
+            { name = "Gold", chance = 0.04, colors = { C(0.05, 0.03, 0.005), C(0.55, 0.38, 0.08), C(1.0, 0.85, 0.4), C(1.0, 0.95, 0.75) } },
+        },
+    },
+    carbon_fibre = {
+        brightness = 1,
+        name = "Carbon Fibre", label = "Classic", pattern = "carbon", roll = "offset", exact = true, scale = 1.5, rot = 0,
+        colors = { C(0.015, 0.015, 0.017), C(0.24, 0.24, 0.26), C(0.13, 0.13, 0.14), C(0.13, 0.13, 0.14) },
+        variants = {
+            { name = "Red Hybrid", chance = 0.15, colors = { C(0.015, 0.015, 0.017), C(0.24, 0.24, 0.26), C(0.13, 0.13, 0.14), C(0.75, 0.05, 0.05) } },
+            { name = "Blue Hybrid", chance = 0.15, colors = { C(0.015, 0.015, 0.017), C(0.24, 0.24, 0.26), C(0.13, 0.13, 0.14), C(0.1, 0.35, 0.95) } },
+            { name = "Toxic Hybrid", chance = 0.1, colors = { C(0.015, 0.015, 0.017), C(0.24, 0.24, 0.26), C(0.13, 0.13, 0.14), C(0.35, 0.95, 0.15) } },
+            { name = "Forged White", chance = 0.08, colors = { C(0.55, 0.55, 0.57), C(0.95, 0.95, 0.96), C(0.78, 0.78, 0.8), C(0.78, 0.78, 0.8) } },
+            { name = "Kevlar Gold", chance = 0.04, colors = { C(0.02, 0.018, 0.01), C(0.24, 0.24, 0.26), C(0.13, 0.13, 0.14), C(0.95, 0.72, 0.15) } },
+        },
     },
     marblefade = {
         brightness = 0.9,
@@ -466,16 +540,19 @@ P.Skins = {
 P.Knives = {
     bayonet = {
         texture = "models/csgo_knife/knife_bayonet",
-        layer = MAT .. "knife_bayonet_layer.png",
+        layer = MAT .. "knife_bayonet_layer",
         viewCrop = { 0, 0, 1, 0.36 },
-        handleMask = MAT .. "knife_bayonet_handle.png",
-        wear = MAT .. "knife_bayonet_wear.png",
-        gloss = "csgo_knife/patterns/knife_bayonet_gloss",
-        grime = MAT .. "knife_grime.jpg",
-        gridView = MAT .. "debug_knife_bayonet_grid.png",
+        handleMask = MAT .. "knife_bayonet_handle",
+        wear = MAT .. "knife_bayonet_wear",
+        ao = MAT .. "knife_bayonet_cs2ao",
+        wearScale = 1.45,
+        gloss = "models/csgo_knife/knife_bayonet_gloss",
+        grime = MAT .. "knife_grime",
+        gridView = MAT .. "debug_knife_bayonet_grid",
         size = 1024,
         centre = { 546.7, 183.1 },
         fadeDir = { -0.9936, -0.1132 }, fadeMid = { 499.0, 177.7 }, fadeLen = 966.1,
+        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/bayonet_exponent", ["$phongboost"] = "8", ["$phongalbedoboost"] = "100", ["$phongfresnelranges"] = "[.2 .5 1]", ["$envmap"] = "env_cubemap", ["$basealphaenvmapmask"] = "1", ["$envmapfresnel"] = "1", ["$envmaptint"] = "[.2 .2 .2]" },
         classes = {
             csgo_bayonet_fade = { skin = "fade", material = "models/csgo_knife/knife_bayonet", vmt = "painted", fallbackSeed = 0 },
             csgo_bayonet_case = { skin = "case", material = "models/csgo_knife/knife_bayonet", vmt = "painted", fallbackSeed = 0 },
@@ -483,13 +560,13 @@ P.Knives = {
             csgo_bayonet_gamma_doppler = { skin = "gamma_doppler_pick", material = "models/csgo_knife/knife_bayonet", vmt = "painted", fallbackSeed = 0 },
             csgo_bayonet_gamma_doppler_emerald = { skin = "gamma_doppler", material = "models/csgo_knife/knife_bayonet", vmt = "painted", fallbackSeed = 0 },
             csgo_bayonet_doppler = { skin = "doppler", material = "models/csgo_knife/knife_bayonet", vmt = "painted", fallbackSeed = 0 },
-            csgo_bayonet_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/knife_bayonet_crimsonweb" },
+            csgo_bayonet_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/knife_bayonet_crimsonweb", fallbackSeed = 0 },
             csgo_bayonet_damascus = { skin = "damascus", material = "models/csgo_knife/knife_bayonet", vmt = "painted", fallbackSeed = 0 },
             csgo_bayonet_slaughter = { skin = "slaughter", material = "models/csgo_knife/knife_bayonet", vmt = "painted", fallbackSeed = 0 },
             csgo_bayonet_tiger = { skin = "tiger", material = "models/csgo_knife/knife_bayonet", vmt = "painted", fallbackSeed = 0 },
-            csgo_bayonet_boreal = { skin = "boreal", material = "models/csgo_knife/knife_bayonet_boreal" },
-            csgo_bayonet_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_bayonet_ddpat" },
-            csgo_bayonet_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_bayonet_bright_water" },
+            csgo_bayonet_boreal = { skin = "boreal", material = "models/csgo_knife/knife_bayonet_boreal", fallbackSeed = 0 },
+            csgo_bayonet_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_bayonet_ddpat", fallbackSeed = 0 },
+            csgo_bayonet_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_bayonet_bright_water", fallbackSeed = 0 },
             csgo_bayonet_freehand = { skin = "freehand", material = "models/csgo_knife/knife_bayonet", vmt = "painted", fallbackSeed = 0 },
             csgo_bayonet_bluesteel = { skin = "bluesteel", material = "models/csgo_knife/knife_bayonet", vmt = "painted", fallbackSeed = 0 },
             csgo_bayonet_rustcoat = { skin = "rustcoat", material = "models/csgo_knife/knife_bayonet", vmt = "painted", fallbackSeed = 0 },
@@ -518,27 +595,29 @@ P.Knives = {
     },
     m9 = {
         texture = "models/csgo_knife/knife_m9_bay",
-        layer = MAT .. "knife_m9_layer.png",
+        layer = MAT .. "knife_m9_layer",
         viewCrop = { 0.571, 0.119, 0.997, 0.919 },
-        handleMask = MAT .. "knife_m9_handle.png",
-        wear = MAT .. "knife_m9_wear.png",
-        gloss = "csgo_knife/patterns/knife_m9_gloss",
-        grime = MAT .. "knife_grime.jpg",
-        gridView = MAT .. "debug_knife_m9_grid.png",
+        handleMask = MAT .. "knife_m9_handle",
+        wear = MAT .. "knife_m9_wear",
+        ao = MAT .. "knife_m9_cs2ao",
+        wearScale = 1.45,
+        gloss = "models/csgo_knife/knife_m9_gloss",
+        grime = MAT .. "knife_grime",
+        gridView = MAT .. "debug_knife_m9_grid",
         size = 1024,
         centre = { 817.6, 531.9 },
         fadeDir = { -0.0184, -0.9998 }, fadeMid = { 817.6, 529.9 }, fadeLen = 782.1,
-        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/knife_m9_bay_ao", ["$phongboost"] = "1", ["$phongfresnelranges"] = "[.2 0.5 1]" },
+        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/m9_exponent", ["$phongboost"] = "8", ["$phongalbedoboost"] = "100", ["$phongfresnelranges"] = "[.2 .5 1]", ["$envmap"] = "env_cubemap", ["$basealphaenvmapmask"] = "1", ["$envmapfresnel"] = "1", ["$envmaptint"] = "[.2 .2 .2]" },
         classes = {
             csgo_m9_autotronic = { skin = "autotronic", material = "models/csgo_knife/knife_m9_autotronic" },
             csgo_m9_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/knife_m9_black_laminate" },
             csgo_m9_bluesteel = { skin = "bluesteel", material = "models/csgo_knife/knife_m9_bay", vmt = "painted", fallbackSeed = 0 },
-            csgo_m9_boreal = { skin = "boreal", material = "models/csgo_knife/knife_m9_boreal" },
-            csgo_m9_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_m9_bright_water" },
+            csgo_m9_boreal = { skin = "boreal", material = "models/csgo_knife/knife_m9_boreal", fallbackSeed = 0 },
+            csgo_m9_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_m9_bright_water", fallbackSeed = 0 },
             csgo_m9_case = { skin = "case", material = "models/csgo_knife/knife_m9_bay", vmt = "painted", fallbackSeed = 0 },
-            csgo_m9_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/knife_m9_crimsonweb" },
+            csgo_m9_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/knife_m9_crimsonweb", fallbackSeed = 0 },
             csgo_m9_damascus = { skin = "damascus", material = "models/csgo_knife/knife_m9_bay", vmt = "painted", fallbackSeed = 0 },
-            csgo_m9_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_m9_ddpat" },
+            csgo_m9_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_m9_ddpat", fallbackSeed = 0 },
             csgo_m9_fade = { skin = "fade", material = "models/csgo_knife/knife_m9_bay", vmt = "painted", fallbackSeed = 0 },
             csgo_m9_freehand = { skin = "freehand", material = "models/csgo_knife/knife_m9_bay", vmt = "painted", fallbackSeed = 0 },
             csgo_m9_gamma_doppler = { skin = "gamma_doppler_pick", material = "models/csgo_knife/knife_m9_bay", vmt = "painted", fallbackSeed = 0 },
@@ -572,28 +651,28 @@ P.Knives = {
     karambit = {
         wearScale = 1.45,
         texture = "models/csgo_knife/karam",
-        layer = MAT .. "knife_karambit_layer.png",
+        layer = MAT .. "knife_karambit_layer",
         viewCrop = { 0.035, 0.082, 0.997, 0.981 },
-        handleMask = MAT .. "knife_karambit_handle.png",
-        wear = MAT .. "knife_karambit_wear.png",
-        gloss = "csgo_knife/patterns/knife_karambit_gloss",
-        grime = MAT .. "knife_grime.jpg",
-        gridView = MAT .. "debug_knife_karambit_grid.png",
+        handleMask = MAT .. "knife_karambit_handle",
+        wear = MAT .. "knife_karambit_wear",
+        gloss = "models/csgo_knife/knife_karambit_gloss",
+        grime = MAT .. "knife_grime",
+        gridView = MAT .. "debug_knife_karambit_grid",
         size = 1024,
         centre = { 677.9, 423.3 },
         fadeDir = { 0.8071, -0.5904 }, fadeMid = { 693.5, 411.8 }, fadeLen = 827.9,
         patRot = 180,
-        painted = { ["$phongexponenttexture"] = "models/csgo_knife/karam_ao", ["$phongboost"] = "2", ["$phongalbedoboost"] = "40", ["$phongfresnelranges"] = "[.8 .8 1]" },
+        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/karambit_exponent", ["$phongboost"] = "8", ["$phongalbedoboost"] = "100", ["$phongfresnelranges"] = "[.2 .5 1]", ["$envmap"] = "env_cubemap", ["$basealphaenvmapmask"] = "1", ["$envmapfresnel"] = "1", ["$envmaptint"] = "[.2 .2 .2]" },
         classes = {
             csgo_karambit_autotronic = { skin = "autotronic", material = "models/csgo_knife/karam_autotronic" },
             csgo_karambit_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/karam_black_laminate" },
             csgo_karambit_bluesteel = { skin = "bluesteel", material = "models/csgo_knife/karam", vmt = "painted", fallbackSeed = 0 },
-            csgo_karambit_boreal = { skin = "boreal", material = "models/csgo_knife/karam_boreal" },
-            csgo_karambit_bright_water = { skin = "bright_water", material = "models/csgo_knife/karam_bright_water" },
+            csgo_karambit_boreal = { skin = "boreal", material = "models/csgo_knife/karam_boreal", fallbackSeed = 0 },
+            csgo_karambit_bright_water = { skin = "bright_water", material = "models/csgo_knife/karam_bright_water", fallbackSeed = 0 },
             csgo_karambit_case = { skin = "case", material = "models/csgo_knife/karam", vmt = "painted", fallbackSeed = 0 },
-            csgo_karambit_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/karam_crimsonweb" },
+            csgo_karambit_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/karam_crimsonweb", fallbackSeed = 0 },
             csgo_karambit_damascus = { skin = "damascus", material = "models/csgo_knife/karam", vmt = "painted", fallbackSeed = 0 },
-            csgo_karambit_ddpat = { skin = "ddpat", material = "models/csgo_knife/karam_ddpat" },
+            csgo_karambit_ddpat = { skin = "ddpat", material = "models/csgo_knife/karam_ddpat", fallbackSeed = 0 },
             csgo_karambit_fade = { skin = "fade", material = "models/csgo_knife/karam", vmt = "painted", fallbackSeed = 0 },
             csgo_karambit_freehand = { skin = "freehand", material = "models/csgo_knife/karam", vmt = "painted", fallbackSeed = 0 },
             csgo_karambit_gamma_doppler = { skin = "gamma_doppler_pick", material = "models/csgo_knife/karam", vmt = "painted", fallbackSeed = 0 },
@@ -628,25 +707,26 @@ P.Knives = {
     butterfly = {
         wearScale = 1.45,
         texture = "models/csgo_knife/knife_butterfly",
-        layer = MAT .. "knife_butterfly_layer.png",
+        layer = MAT .. "knife_butterfly_layer",
         viewCrop = { 0.003, 0.003, 0.328, 0.997 },
-        handleMask = MAT .. "knife_butterfly_handle.png",
-        wear = MAT .. "knife_butterfly_wear.png",
-        gloss = "csgo_knife/patterns/knife_butterfly_gloss",
-        grime = MAT .. "knife_grime.jpg",
-        gridView = MAT .. "debug_knife_butterfly_grid.png",
+        handleMask = MAT .. "knife_butterfly_handle",
+        wear = MAT .. "knife_butterfly_wear",
+        ao = MAT .. "knife_butterfly_cs2ao",
+        gloss = "models/csgo_knife/knife_butterfly_gloss",
+        grime = MAT .. "knife_grime",
+        gridView = MAT .. "debug_knife_butterfly_grid",
         size = 1024,
         centre = { 199.4, 539.0 },
         fadeDir = { 0.347, -0.9379 }, fadeMid = { 209.1, 512.7 }, fadeLen = 937.0,
-        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/knife_butterfly_ao", ["$phongboost"] = "9", ["$phongfresnelranges"] = "[.3 0.5 1]", ["$phongalbedoboost"] = "60" },
+        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/butterfly_exponent", ["$phongboost"] = "8", ["$phongalbedoboost"] = "100", ["$phongfresnelranges"] = "[.2 .5 1]", ["$envmap"] = "env_cubemap", ["$basealphaenvmapmask"] = "1", ["$envmapfresnel"] = "1", ["$envmaptint"] = "[.2 .2 .2]" },
         classes = {
             csgo_butterfly_bluesteel = { skin = "bluesteel", material = "models/csgo_knife/knife_butterfly", vmt = "painted", fallbackSeed = 0 },
-            csgo_butterfly_boreal = { skin = "boreal", material = "models/csgo_knife/knife_butterfly_boreal" },
-            csgo_butterfly_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_butterfly_bright_water" },
+            csgo_butterfly_boreal = { skin = "boreal", material = "models/csgo_knife/knife_butterfly_boreal", fallbackSeed = 0 },
+            csgo_butterfly_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_butterfly_bright_water", fallbackSeed = 0 },
             csgo_butterfly_case = { skin = "case", material = "models/csgo_knife/knife_butterfly", vmt = "painted", fallbackSeed = 0 },
-            csgo_butterfly_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/knife_butterfly_crimsonweb" },
+            csgo_butterfly_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/knife_butterfly_crimsonweb", fallbackSeed = 0 },
             csgo_butterfly_damascus = { skin = "damascus", material = "models/csgo_knife/knife_butterfly", vmt = "painted", fallbackSeed = 0 },
-            csgo_butterfly_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_butterfly_ddpat" },
+            csgo_butterfly_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_butterfly_ddpat", fallbackSeed = 0 },
             csgo_butterfly_fade = { skin = "fade", material = "models/csgo_knife/knife_butterfly", vmt = "painted", fallbackSeed = 0 },
             csgo_butterfly_freehand = { skin = "freehand", material = "models/csgo_knife/knife_butterfly", vmt = "painted", fallbackSeed = 0 },
             csgo_butterfly_gamma_doppler = { skin = "gamma_doppler_pick", material = "models/csgo_knife/knife_butterfly", vmt = "painted", fallbackSeed = 0 },
@@ -671,7 +751,7 @@ P.Knives = {
             csgo_butterfly_gamma_doppler_p4 = { skin = "gamma_doppler_p4", material = "models/csgo_knife/knife_butterfly", vmt = "painted", fallbackSeed = 0 },
             csgo_butterfly_stained = { skin = "stained", material = "models/csgo_knife/knife_butterfly", vmt = "painted", fallbackSeed = 0 },
             csgo_butterfly_nightstripe = { skin = "nightstripe", material = "models/csgo_knife/knife_butterfly", vmt = "painted", fallbackSeed = 0 },
-            csgo_butterfly_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/knife_butterfly", skinTexture = MAT .. "knife_butterfly_black_laminate.png" },
+            csgo_butterfly_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/knife_butterfly", skinTexture = MAT .. "knife_butterfly_black_laminate" },
             csgo_butterfly_scorched = { skin = "scorched", material = "models/csgo_knife/knife_butterfly", vmt = "painted", fallbackSeed = 0 },
             csgo_butterfly_safari_mesh = { skin = "safari_mesh", material = "models/csgo_knife/knife_butterfly", vmt = "painted", fallbackSeed = 0 },
             csgo_butterfly_urban_masked = { skin = "urban_masked", material = "models/csgo_knife/knife_butterfly", vmt = "painted", fallbackSeed = 0 },
@@ -679,27 +759,29 @@ P.Knives = {
     },
     flip = {
         texture = "models/csgo_knife/knife_flip",
-        layer = MAT .. "knife_flip_layer.png",
+        layer = MAT .. "knife_flip_layer",
         viewCrop = { 0.094, 0.003, 0.997, 0.554 },
-        handleMask = MAT .. "knife_flip_handle.png",
-        wear = MAT .. "knife_flip_wear.png",
-        gloss = "csgo_knife/patterns/knife_flip_gloss",
-        grime = MAT .. "knife_grime.jpg",
-        gridView = MAT .. "debug_knife_flip_grid.png",
+        handleMask = MAT .. "knife_flip_handle",
+        wear = MAT .. "knife_flip_wear",
+        ao = MAT .. "knife_flip_cs2ao",
+        wearScale = 1.45,
+        gloss = "models/csgo_knife/knife_flip_gloss",
+        grime = MAT .. "knife_grime",
+        gridView = MAT .. "debug_knife_flip_grid",
         size = 1024,
         centre = { 609.5, 257.1 },
         fadeDir = { -0.9997, -0.0237 }, fadeMid = { 568.5, 256.2 }, fadeLen = 887.2,
-        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/knife_flip_ao", ["$phongboost"] = "8", ["$phongfresnelranges"] = "[.8 0.5 1]" },
+        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/flip_exponent", ["$phongboost"] = "8", ["$phongalbedoboost"] = "100", ["$phongfresnelranges"] = "[.2 .5 1]", ["$envmap"] = "env_cubemap", ["$basealphaenvmapmask"] = "1", ["$envmapfresnel"] = "1", ["$envmaptint"] = "[.2 .2 .2]" },
         classes = {
             csgo_flip_autotronic = { skin = "autotronic", material = "models/csgo_knife/knife_flip_autotronic" },
             csgo_flip_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/knife_flip_black_laminate" },
             csgo_flip_bluesteel = { skin = "bluesteel", material = "models/csgo_knife/knife_flip", vmt = "painted", fallbackSeed = 0 },
-            csgo_flip_boreal = { skin = "boreal", material = "models/csgo_knife/knife_flip_boreal" },
-            csgo_flip_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_flip_bright_water" },
+            csgo_flip_boreal = { skin = "boreal", material = "models/csgo_knife/knife_flip_boreal", fallbackSeed = 0 },
+            csgo_flip_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_flip_bright_water", fallbackSeed = 0 },
             csgo_flip_case = { skin = "case", material = "models/csgo_knife/knife_flip", vmt = "painted", fallbackSeed = 0 },
-            csgo_flip_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/knife_flip_crimsonweb" },
+            csgo_flip_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/knife_flip_crimsonweb", fallbackSeed = 0 },
             csgo_flip_damascus = { skin = "damascus", material = "models/csgo_knife/knife_flip", vmt = "painted", fallbackSeed = 0 },
-            csgo_flip_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_flip_ddpat" },
+            csgo_flip_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_flip_ddpat", fallbackSeed = 0 },
             csgo_flip_fade = { skin = "fade", material = "models/csgo_knife/knife_flip", vmt = "painted", fallbackSeed = 0 },
             csgo_flip_freehand = { skin = "freehand", material = "models/csgo_knife/knife_flip", vmt = "painted", fallbackSeed = 0 },
             csgo_flip_gamma_doppler = { skin = "gamma_doppler_pick", material = "models/csgo_knife/knife_flip", vmt = "painted", fallbackSeed = 0 },
@@ -732,27 +814,29 @@ P.Knives = {
     },
     gut = {
         texture = "models/csgo_knife/knife_gut",
-        layer = MAT .. "knife_gut_layer.png",
+        layer = MAT .. "knife_gut_layer",
         viewCrop = { 0.003, 0.343, 0.902, 0.983 },
-        handleMask = MAT .. "knife_gut_handle.png",
-        wear = MAT .. "knife_gut_wear.png",
-        gloss = "csgo_knife/patterns/knife_gut_gloss",
-        grime = MAT .. "knife_grime.jpg",
-        gridView = MAT .. "debug_knife_gut_grid.png",
+        handleMask = MAT .. "knife_gut_handle",
+        wear = MAT .. "knife_gut_wear",
+        ao = MAT .. "knife_gut_cs2ao",
+        wearScale = 1.45,
+        gloss = "models/csgo_knife/knife_gut_gloss",
+        grime = MAT .. "knife_grime",
+        gridView = MAT .. "debug_knife_gut_grid",
         size = 1024,
         centre = { 489.8, 934.1 },
         fadeDir = { -0.8856, -0.4645 }, fadeMid = { 492.5, 935.5 }, fadeLen = 818.1,
-        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/knife_gut_ao", ["$phongboost"] = ".2", ["$phongfresnelranges"] = "[.2 0.5 1]" },
+        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/gut_exponent", ["$phongboost"] = "8", ["$phongalbedoboost"] = "100", ["$phongfresnelranges"] = "[.2 .5 1]", ["$envmap"] = "env_cubemap", ["$basealphaenvmapmask"] = "1", ["$envmapfresnel"] = "1", ["$envmaptint"] = "[.2 .2 .2]" },
         classes = {
             csgo_gut_autotronic = { skin = "autotronic", material = "models/csgo_knife/knife_gut_autotronic" },
             csgo_gut_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/knife_gut_black_laminate" },
             csgo_gut_bluesteel = { skin = "bluesteel", material = "models/csgo_knife/knife_gut", vmt = "painted", fallbackSeed = 0 },
-            csgo_gut_boreal = { skin = "boreal", material = "models/csgo_knife/knife_gut_boreal" },
-            csgo_gut_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_gut_bright_water" },
+            csgo_gut_boreal = { skin = "boreal", material = "models/csgo_knife/knife_gut_boreal", fallbackSeed = 0 },
+            csgo_gut_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_gut_bright_water", fallbackSeed = 0 },
             csgo_gut_case = { skin = "case", material = "models/csgo_knife/knife_gut", vmt = "painted", fallbackSeed = 0 },
-            csgo_gut_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/knife_gut_crimsonweb" },
+            csgo_gut_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/knife_gut_crimsonweb", fallbackSeed = 0 },
             csgo_gut_damascus = { skin = "damascus", material = "models/csgo_knife/knife_gut", vmt = "painted", fallbackSeed = 0 },
-            csgo_gut_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_gut_ddpat" },
+            csgo_gut_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_gut_ddpat", fallbackSeed = 0 },
             csgo_gut_fade = { skin = "fade", material = "models/csgo_knife/knife_gut", vmt = "painted", fallbackSeed = 0 },
             csgo_gut_freehand = { skin = "freehand", material = "models/csgo_knife/knife_gut", vmt = "painted", fallbackSeed = 0 },
             csgo_gut_gamma_doppler = { skin = "gamma_doppler_pick", material = "models/csgo_knife/knife_gut", vmt = "painted", fallbackSeed = 0 },
@@ -786,25 +870,26 @@ P.Knives = {
     falchion = {
         wearScale = 1.45,
         texture = "models/csgo_knife/knife_falchion_advanced",
-        layer = MAT .. "knife_falchion_layer.png",
+        layer = MAT .. "knife_falchion_layer",
         viewCrop = { 0.026, 0.133, 0.882, 0.996 },
-        handleMask = MAT .. "knife_falchion_handle.png",
-        wear = MAT .. "knife_falchion_wear.png",
-        gloss = "csgo_knife/patterns/knife_falchion_gloss",
-        grime = MAT .. "knife_grime.jpg",
-        gridView = MAT .. "debug_knife_falchion_grid.png",
+        handleMask = MAT .. "knife_falchion_handle",
+        wear = MAT .. "knife_falchion_wear",
+        ao = MAT .. "knife_falchion_cs2ao",
+        gloss = "models/csgo_knife/knife_falchion_gloss",
+        grime = MAT .. "knife_grime",
+        gridView = MAT .. "debug_knife_falchion_grid",
         size = 1024,
         centre = { 387.7, 583.1 },
         fadeDir = { -0.0072, -1.0 }, fadeMid = { 387.5, 555.6 }, fadeLen = 800.2,
-        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/knife_falchion_advanced_ao", ["$phongboost"] = "13", ["$phongfresnelranges"] = "[.8 .8 1]" },
+        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/falchion_exponent", ["$phongboost"] = "8", ["$phongalbedoboost"] = "100", ["$phongfresnelranges"] = "[.2 .5 1]", ["$envmap"] = "env_cubemap", ["$basealphaenvmapmask"] = "1", ["$envmapfresnel"] = "1", ["$envmaptint"] = "[.2 .2 .2]" },
         classes = {
             csgo_falchion_bluesteel = { skin = "bluesteel", material = "models/csgo_knife/knife_falchion_advanced", vmt = "painted", fallbackSeed = 0 },
-            csgo_falchion_boreal = { skin = "boreal", material = "models/csgo_knife/knife_falchion_boreal" },
-            csgo_falchion_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_falchion_bright_water" },
+            csgo_falchion_boreal = { skin = "boreal", material = "models/csgo_knife/knife_falchion_boreal", fallbackSeed = 0 },
+            csgo_falchion_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_falchion_bright_water", fallbackSeed = 0 },
             csgo_falchion_case = { skin = "case", material = "models/csgo_knife/knife_falchion_advanced", vmt = "painted", fallbackSeed = 0 },
-            csgo_falchion_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/knife_falchion_crimsonwebs" },
+            csgo_falchion_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/knife_falchion_crimsonwebs", fallbackSeed = 0 },
             csgo_falchion_damascus = { skin = "damascus", material = "models/csgo_knife/knife_falchion_advanced", vmt = "painted", fallbackSeed = 0 },
-            csgo_falchion_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_falchion_ddpat" },
+            csgo_falchion_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_falchion_ddpat", fallbackSeed = 0 },
             csgo_falchion_fade = { skin = "fade", material = "models/csgo_knife/knife_falchion_advanced", vmt = "painted", fallbackSeed = 0 },
             csgo_falchion_freehand = { skin = "freehand", material = "models/csgo_knife/knife_falchion_advanced", vmt = "painted", fallbackSeed = 0 },
             csgo_falchion_gamma_doppler = { skin = "gamma_doppler_pick", material = "models/csgo_knife/knife_falchion_advanced", vmt = "painted", fallbackSeed = 0 },
@@ -829,7 +914,7 @@ P.Knives = {
             csgo_falchion_gamma_doppler_p4 = { skin = "gamma_doppler_p4", material = "models/csgo_knife/knife_falchion_advanced", vmt = "painted", fallbackSeed = 0 },
             csgo_falchion_stained = { skin = "stained", material = "models/csgo_knife/knife_falchion_advanced", vmt = "painted", fallbackSeed = 0 },
             csgo_falchion_nightstripe = { skin = "nightstripe", material = "models/csgo_knife/knife_falchion_advanced", vmt = "painted", fallbackSeed = 0 },
-            csgo_falchion_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/knife_falchion_advanced", skinTexture = MAT .. "knife_falchion_black_laminate.png" },
+            csgo_falchion_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/knife_falchion_advanced", skinTexture = MAT .. "knife_falchion_black_laminate" },
             csgo_falchion_scorched = { skin = "scorched", material = "models/csgo_knife/knife_falchion_advanced", vmt = "painted", fallbackSeed = 0 },
             csgo_falchion_safari_mesh = { skin = "safari_mesh", material = "models/csgo_knife/knife_falchion_advanced", vmt = "painted", fallbackSeed = 0 },
             csgo_falchion_urban_masked = { skin = "urban_masked", material = "models/csgo_knife/knife_falchion_advanced", vmt = "painted", fallbackSeed = 0 },
@@ -838,25 +923,26 @@ P.Knives = {
     huntsman = {
         wearScale = 1.45,
         texture = "models/csgo_knife/knife_tactical",
-        layer = MAT .. "knife_huntsman_layer.png",
+        layer = MAT .. "knife_huntsman_layer",
         viewCrop = { 0.003, 0.003, 0.537, 0.997 },
-        handleMask = MAT .. "knife_huntsman_handle.png",
-        wear = MAT .. "knife_huntsman_wear.png",
-        gloss = "csgo_knife/patterns/knife_huntsman_gloss",
-        grime = MAT .. "knife_grime.jpg",
-        gridView = MAT .. "debug_knife_huntsman_grid.png",
+        handleMask = MAT .. "knife_huntsman_handle",
+        wear = MAT .. "knife_huntsman_wear",
+        ao = MAT .. "knife_huntsman_cs2ao",
+        gloss = "models/csgo_knife/knife_huntsman_gloss",
+        grime = MAT .. "knife_grime",
+        gridView = MAT .. "debug_knife_huntsman_grid",
         size = 1024,
         centre = { 230.2, 546.9 },
         fadeDir = { 0.1301, -0.9915 }, fadeMid = { 250, 470 }, fadeLen = 900,
-        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/knife_tactical_ao", ["$phongboost"] = "8", ["$phongfresnelranges"] = "[.2 0.5 1]", ["$phongalbedoboost"] = "100" },
+        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/huntsman_exponent", ["$phongboost"] = "8", ["$phongalbedoboost"] = "100", ["$phongfresnelranges"] = "[.2 .5 1]", ["$envmap"] = "env_cubemap", ["$basealphaenvmapmask"] = "1", ["$envmapfresnel"] = "1", ["$envmaptint"] = "[.2 .2 .2]" },
         classes = {
             csgo_huntsman_bluesteel = { skin = "bluesteel", material = "models/csgo_knife/knife_tactical", vmt = "painted", fallbackSeed = 0 },
-            csgo_huntsman_boreal = { skin = "boreal", material = "models/csgo_knife/knife_tactical_boreal" },
-            csgo_huntsman_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_tactical_bright_water" },
+            csgo_huntsman_boreal = { skin = "boreal", material = "models/csgo_knife/knife_tactical_boreal", fallbackSeed = 0 },
+            csgo_huntsman_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_tactical_bright_water", fallbackSeed = 0 },
             csgo_huntsman_case = { skin = "case", material = "models/csgo_knife/knife_tactical", vmt = "painted", fallbackSeed = 0 },
-            csgo_huntsman_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/knife_tactical_crimsonweb" },
+            csgo_huntsman_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/knife_tactical_crimsonweb", fallbackSeed = 0 },
             csgo_huntsman_damascus = { skin = "damascus", material = "models/csgo_knife/knife_tactical", vmt = "painted", fallbackSeed = 0 },
-            csgo_huntsman_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_tactical_ddpat" },
+            csgo_huntsman_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_tactical_ddpat", fallbackSeed = 0 },
             csgo_huntsman_fade = { skin = "fade", material = "models/csgo_knife/knife_tactical", vmt = "painted", fallbackSeed = 0 },
             csgo_huntsman_freehand = { skin = "freehand", material = "models/csgo_knife/knife_tactical", vmt = "painted", fallbackSeed = 0 },
             csgo_huntsman_gamma_doppler = { skin = "gamma_doppler_pick", material = "models/csgo_knife/knife_tactical", vmt = "painted", fallbackSeed = 0 },
@@ -881,7 +967,7 @@ P.Knives = {
             csgo_huntsman_gamma_doppler_p4 = { skin = "gamma_doppler_p4", material = "models/csgo_knife/knife_tactical", vmt = "painted", fallbackSeed = 0 },
             csgo_huntsman_stained = { skin = "stained", material = "models/csgo_knife/knife_tactical", vmt = "painted", fallbackSeed = 0 },
             csgo_huntsman_nightstripe = { skin = "nightstripe", material = "models/csgo_knife/knife_tactical", vmt = "painted", fallbackSeed = 0 },
-            csgo_huntsman_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/knife_tactical", skinTexture = MAT .. "knife_huntsman_black_laminate.png" },
+            csgo_huntsman_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/knife_tactical", skinTexture = MAT .. "knife_huntsman_black_laminate" },
             csgo_huntsman_scorched = { skin = "scorched", material = "models/csgo_knife/knife_tactical", vmt = "painted", fallbackSeed = 0 },
             csgo_huntsman_safari_mesh = { skin = "safari_mesh", material = "models/csgo_knife/knife_tactical", vmt = "painted", fallbackSeed = 0 },
             csgo_huntsman_urban_masked = { skin = "urban_masked", material = "models/csgo_knife/knife_tactical", vmt = "painted", fallbackSeed = 0 },
@@ -890,25 +976,26 @@ P.Knives = {
     bowie = {
         wearScale = 1.45,
         texture = "models/csgo_knife/knife_survival_bowie",
-        layer = MAT .. "knife_bowie_layer.png",
+        layer = MAT .. "knife_bowie_layer",
         viewCrop = { 0.019, 0.011, 0.997, 0.997 },
-        handleMask = MAT .. "knife_bowie_handle.png",
-        wear = MAT .. "knife_bowie_wear.png",
-        gloss = "csgo_knife/patterns/knife_bowie_gloss",
-        grime = MAT .. "knife_grime.jpg",
-        gridView = MAT .. "debug_knife_bowie_grid.png",
+        handleMask = MAT .. "knife_bowie_handle",
+        wear = MAT .. "knife_bowie_wear",
+        ao = MAT .. "knife_bowie_cs2ao",
+        gloss = "models/csgo_knife/knife_bowie_gloss",
+        grime = MAT .. "knife_grime",
+        gridView = MAT .. "debug_knife_bowie_grid",
         size = 1024,
         centre = { 454.1, 554.4 },
         fadeDir = { 0.2057, -0.9786 }, fadeMid = { 471.6, 471.0 }, fadeLen = 1041.6,
-        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/knife_survival_bowie_exponent", ["$phongboost"] = "15", ["$phongfresnelranges"] = "[.2 0.5 1]" },
+        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/bowie_exponent", ["$phongboost"] = "8", ["$phongalbedoboost"] = "100", ["$phongfresnelranges"] = "[.2 .5 1]", ["$envmap"] = "env_cubemap", ["$basealphaenvmapmask"] = "1", ["$envmapfresnel"] = "1", ["$envmaptint"] = "[.2 .2 .2]" },
         classes = {
             csgo_bowie_bluesteel = { skin = "bluesteel", material = "models/csgo_knife/knife_survival_bowie", vmt = "painted", fallbackSeed = 0 },
-            csgo_bowie_boreal = { skin = "boreal", material = "models/csgo_knife/knife_survival_boreal" },
-            csgo_bowie_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_survival_bright_water" },
+            csgo_bowie_boreal = { skin = "boreal", material = "models/csgo_knife/knife_survival_boreal", fallbackSeed = 0 },
+            csgo_bowie_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_survival_bright_water", fallbackSeed = 0 },
             csgo_bowie_case = { skin = "case", material = "models/csgo_knife/knife_survival_bowie", vmt = "painted", fallbackSeed = 0 },
-            csgo_bowie_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/knife_survival_webs" },
+            csgo_bowie_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/knife_survival_webs", fallbackSeed = 0 },
             csgo_bowie_damascus = { skin = "damascus", material = "models/csgo_knife/knife_survival_bowie", vmt = "painted", fallbackSeed = 0 },
-            csgo_bowie_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_survival_ddpat" },
+            csgo_bowie_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_survival_ddpat", fallbackSeed = 0 },
             csgo_bowie_fade = { skin = "fade", material = "models/csgo_knife/knife_survival_bowie", vmt = "painted", fallbackSeed = 0 },
             csgo_bowie_freehand = { skin = "freehand", material = "models/csgo_knife/knife_survival_bowie", vmt = "painted", fallbackSeed = 0 },
             csgo_bowie_gamma_doppler = { skin = "gamma_doppler_pick", material = "models/csgo_knife/knife_survival_bowie", vmt = "painted", fallbackSeed = 0 },
@@ -933,7 +1020,7 @@ P.Knives = {
             csgo_bowie_gamma_doppler_p4 = { skin = "gamma_doppler_p4", material = "models/csgo_knife/knife_survival_bowie", vmt = "painted", fallbackSeed = 0 },
             csgo_bowie_stained = { skin = "stained", material = "models/csgo_knife/knife_survival_bowie", vmt = "painted", fallbackSeed = 0 },
             csgo_bowie_nightstripe = { skin = "nightstripe", material = "models/csgo_knife/knife_survival_bowie", vmt = "painted", fallbackSeed = 0 },
-            csgo_bowie_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/knife_survival_bowie", skinTexture = MAT .. "knife_bowie_black_laminate.png" },
+            csgo_bowie_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/knife_survival_bowie", skinTexture = MAT .. "knife_bowie_black_laminate" },
             csgo_bowie_scorched = { skin = "scorched", material = "models/csgo_knife/knife_survival_bowie", vmt = "painted", fallbackSeed = 0 },
             csgo_bowie_safari_mesh = { skin = "safari_mesh", material = "models/csgo_knife/knife_survival_bowie", vmt = "painted", fallbackSeed = 0 },
             csgo_bowie_urban_masked = { skin = "urban_masked", material = "models/csgo_knife/knife_survival_bowie", vmt = "painted", fallbackSeed = 0 },
@@ -941,15 +1028,18 @@ P.Knives = {
     },
     daggers = {
         texture = "models/csgo_knife/knife_push",
-        plainFinish = true,
-        layer = MAT .. "knife_daggers_layer.png",
+        layer = MAT .. "knife_daggers_layer",
         viewCrop = { 0.003, 0.003, 0.997, 0.997 },
-        handleMask = MAT .. "knife_daggers_handle.png",
-        wear = MAT .. "knife_daggers_wear.png",
-        grime = MAT .. "knife_grime.jpg",
-        gridView = MAT .. "debug_knife_daggers_grid.png",
+        handleMask = MAT .. "knife_daggers_handle",
+        wear = MAT .. "knife_daggers_wear",
+        ao = MAT .. "knife_daggers_cs2ao",
+        wearScale = 1.45,
+        gloss = "models/csgo_knife/knife_daggers_gloss",
+        envmapScale = 0,
+        grime = MAT .. "knife_grime",
+        gridView = MAT .. "debug_knife_daggers_grid",
         size = 1024,
-        hydro = { layer = MAT .. "knife_daggers_hydro_layer.png", handleMask = MAT .. "knife_daggers_hydro_handle.png" },
+        hydro = { layer = MAT .. "knife_daggers_hydro_layer", handleMask = MAT .. "knife_daggers_hydro_handle" },
         solidHandle = {
             fade = C(0.8, 0.418, 0.571),
             doppler_p1 = C(0.8, 0.402, 0.486),
@@ -975,14 +1065,14 @@ P.Knives = {
             { rect = { 0, 0, 525, 1024 }, dir = { 0.0, -1.0 }, mid = { 282.0, 337.0 }, len = 600.0 },
             { rect = { 525, 0, 1024, 1024 }, dir = { 0.0, 1.0 }, mid = { 716.0, 717.0 }, len = 600.0 },
         },
-        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/knife_push_exponent", ["$phongboost"] = "5", ["$phongalbedoboost"] = "40", ["$phongfresnelranges"] = "[.8 .8 1]" },
+        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/daggers_exponent", ["$phongboost"] = "8", ["$phongalbedoboost"] = "100", ["$phongfresnelranges"] = "[.2 .5 1]", ["$envmap"] = "env_cubemap", ["$basealphaenvmapmask"] = "1", ["$envmapfresnel"] = "1", ["$envmaptint"] = "[.08 .08 .08]" },
         classes = {
             csgo_daggers_bluesteel = { skin = "bluesteel", material = "models/csgo_knife/knife_push", vmt = "painted", fallbackSeed = 0 },
-            csgo_daggers_boreal = { skin = "boreal", material = "models/csgo_knife/knife_push_boreal" },
-            csgo_daggers_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_push_bright_water" },
+            csgo_daggers_boreal = { skin = "boreal", material = "models/csgo_knife/knife_push_boreal", fallbackSeed = 0 },
+            csgo_daggers_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_push_bright_water", fallbackSeed = 0 },
             csgo_daggers_case = { skin = "case", material = "models/csgo_knife/knife_push", vmt = "painted", fallbackSeed = 0 },
             csgo_daggers_damascus = { skin = "damascus", material = "models/csgo_knife/knife_push", vmt = "painted", fallbackSeed = 0 },
-            csgo_daggers_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_push_ddpat" },
+            csgo_daggers_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_push_ddpat", fallbackSeed = 0 },
             csgo_daggers_fade = { skin = "fade", material = "models/csgo_knife/knife_push", vmt = "painted", fallbackSeed = 0 },
             csgo_daggers_freehand = { skin = "freehand", material = "models/csgo_knife/knife_push", vmt = "painted", fallbackSeed = 0 },
             csgo_daggers_gamma_doppler = { skin = "gamma_doppler_pick", material = "models/csgo_knife/knife_push", vmt = "painted", fallbackSeed = 0 },
@@ -992,7 +1082,7 @@ P.Knives = {
             csgo_daggers_slaughter = { skin = "slaughter", material = "models/csgo_knife/knife_push", vmt = "painted", fallbackSeed = 0 },
             csgo_daggers_tiger = { skin = "tiger", material = "models/csgo_knife/knife_push", vmt = "painted", fallbackSeed = 0 },
             csgo_daggers_ultraviolet = { skin = "ultraviolet", material = "models/csgo_knife/knife_push_ultraviolet" },
-            csgo_daggers_webs = { skin = "crimsonweb", material = "models/csgo_knife/knife_push_webs" },
+            csgo_daggers_webs = { skin = "crimsonweb", material = "models/csgo_knife/knife_push_webs", fallbackSeed = 0 },
             csgo_daggers_doppler = { skin = "doppler", material = "models/csgo_knife/knife_push", vmt = "painted", fallbackSeed = 0 },
             csgo_daggers_gamma_doppler_emerald = { skin = "gamma_doppler", material = "models/csgo_knife/knife_push", vmt = "painted", fallbackSeed = 0 },
             csgo_daggers_doppler_p1 = { skin = "doppler_p1", material = "models/csgo_knife/knife_push", vmt = "painted", fallbackSeed = 0 },
@@ -1008,7 +1098,7 @@ P.Knives = {
             csgo_daggers_gamma_doppler_p4 = { skin = "gamma_doppler_p4", material = "models/csgo_knife/knife_push", vmt = "painted", fallbackSeed = 0 },
             csgo_daggers_stained = { skin = "stained", material = "models/csgo_knife/knife_push", vmt = "painted", fallbackSeed = 0 },
             csgo_daggers_nightstripe = { skin = "nightstripe", material = "models/csgo_knife/knife_push", vmt = "painted", fallbackSeed = 0 },
-            csgo_daggers_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/knife_push", skinTexture = MAT .. "knife_daggers_black_laminate.png" },
+            csgo_daggers_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/knife_push", skinTexture = MAT .. "knife_daggers_black_laminate" },
             csgo_daggers_scorched = { skin = "scorched", material = "models/csgo_knife/knife_push", vmt = "painted", fallbackSeed = 0 },
             csgo_daggers_safari_mesh = { skin = "safari_mesh", material = "models/csgo_knife/knife_push", vmt = "painted", fallbackSeed = 0 },
             csgo_daggers_urban_masked = { skin = "urban_masked", material = "models/csgo_knife/knife_push", vmt = "painted", fallbackSeed = 0 },
@@ -1017,31 +1107,32 @@ P.Knives = {
     navaja = {
         wearScale = 1.45,
         texture = "models/csgo_knife/horizon/knife_gypsy_jack",
-        layer = MAT .. "knife_navaja_layer.png",
+        layer = MAT .. "knife_navaja_layer",
         viewCrop = { 0.003, 0.003, 0.391, 0.879 },
-        handleMask = MAT .. "knife_navaja_handle.png",
-        wear = MAT .. "knife_navaja_wear.png",
-        gloss = "csgo_knife/patterns/knife_navaja_gloss",
-        grime = MAT .. "knife_grime.jpg",
-        gridView = MAT .. "debug_knife_navaja_grid.png",
+        handleMask = MAT .. "knife_navaja_handle",
+        wear = MAT .. "knife_navaja_wear",
+        ao = MAT .. "knife_navaja_cs2ao",
+        gloss = "models/csgo_knife/knife_navaja_gloss",
+        grime = MAT .. "knife_grime",
+        gridView = MAT .. "debug_knife_navaja_grid",
         size = 1024,
         centre = { 185.6, 459.9 },
         fadeDir = { -0.0417, -0.9991 }, fadeMid = { 185.1, 448.8 }, fadeLen = 886.2,
-        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/horizon/knife_gypsy_jack_exponent", ["$phongboost"] = "13", ["$phongfresnelranges"] = "[.8 .8 1]", ["$envmap"] = "env_cubemap", ["$envmapfresnel"] = "1", ["$envmaptint"] = "[.2 .2 .2]" },
+        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/navaja_exponent", ["$phongboost"] = "6", ["$phongfresnelranges"] = "[.8 .8 1]", ["$bumpmap"] = "models/csgo_knife/flat_normal", ["$envmap"] = "env_cubemap", ["$basealphaenvmapmask"] = "1", ["$envmapfresnel"] = "1", ["$envmaptint"] = "[.2 .2 .2]" },
         classes = {
             csgo_navaja_fade = { skin = "fade", material = "models/csgo_knife/horizon/knife_gypsy_jack", vmt = "painted", fallbackSeed = 0 },
             csgo_navaja_case = { skin = "case", material = "models/csgo_knife/horizon/knife_gypsy_jack", vmt = "painted", fallbackSeed = 0 },
             csgo_navaja_marblefade = { skin = "marblefade", material = "models/csgo_knife/horizon/knife_gypsy_jack", vmt = "painted", fallbackSeed = 0 },
-            csgo_navaja_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/horizon/knife_gypsy_jack", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_navaja_crimsonweb_handle.png" },
+            csgo_navaja_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/horizon/knife_gypsy_jack", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_navaja_crimsonweb_handle" },
             csgo_navaja_damascus = { skin = "damascus", material = "models/csgo_knife/horizon/knife_gypsy_jack", vmt = "painted", fallbackSeed = 0 },
             csgo_navaja_slaughter = { skin = "slaughter", material = "models/csgo_knife/horizon/knife_gypsy_jack", vmt = "painted", fallbackSeed = 0 },
             csgo_navaja_tiger = { skin = "tiger", material = "models/csgo_knife/horizon/knife_gypsy_jack", vmt = "painted", fallbackSeed = 0 },
-            csgo_navaja_boreal = { skin = "boreal", material = "models/csgo_knife/horizon/knife_gypsy_jack", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_navaja_boreal_handle.png" },
-            csgo_navaja_ddpat = { skin = "ddpat", material = "models/csgo_knife/horizon/knife_gypsy_jack", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_navaja_ddpat_handle.png" },
+            csgo_navaja_boreal = { skin = "boreal", material = "models/csgo_knife/horizon/knife_gypsy_jack", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_navaja_boreal_handle" },
+            csgo_navaja_ddpat = { skin = "ddpat", material = "models/csgo_knife/horizon/knife_gypsy_jack", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_navaja_ddpat_handle" },
             csgo_navaja_bluesteel = { skin = "bluesteel", material = "models/csgo_knife/horizon/knife_gypsy_jack", vmt = "painted", fallbackSeed = 0 },
             csgo_navaja_rustcoat = { skin = "rustcoat", material = "models/csgo_knife/horizon/knife_gypsy_jack", vmt = "painted", fallbackSeed = 0 },
             csgo_navaja_stained = { skin = "stained", material = "models/csgo_knife/horizon/knife_gypsy_jack", vmt = "painted", fallbackSeed = 0 },
-            csgo_navaja_night = { skin = "night", material = "models/csgo_knife/horizon/knife_gypsy_jack", skinTexture = MAT .. "knife_navaja_night.png" },
+            csgo_navaja_night = { skin = "night", material = "models/csgo_knife/horizon/knife_gypsy_jack", skinTexture = MAT .. "knife_navaja_night" },
             csgo_navaja_scorched = { skin = "scorched", material = "models/csgo_knife/horizon/knife_gypsy_jack", vmt = "painted", fallbackSeed = 0 },
             csgo_navaja_safari_mesh = { skin = "safari_mesh", material = "models/csgo_knife/horizon/knife_gypsy_jack", vmt = "painted", fallbackSeed = 0 },
             csgo_navaja_urban_masked = { skin = "urban_masked", material = "models/csgo_knife/horizon/knife_gypsy_jack", vmt = "painted", fallbackSeed = 0 },
@@ -1061,22 +1152,23 @@ P.Knives = {
             csgo_navaja_gamma_doppler_p2 = { skin = "gamma_doppler_p2", material = "models/csgo_knife/horizon/knife_gypsy_jack", vmt = "painted", fallbackSeed = 0 },
             csgo_navaja_gamma_doppler_p3 = { skin = "gamma_doppler_p3", material = "models/csgo_knife/horizon/knife_gypsy_jack", vmt = "painted", fallbackSeed = 0 },
             csgo_navaja_gamma_doppler_p4 = { skin = "gamma_doppler_p4", material = "models/csgo_knife/horizon/knife_gypsy_jack", vmt = "painted", fallbackSeed = 0 },
-            csgo_navaja_bright_water = { skin = "bright_water", material = "models/csgo_knife/horizon/knife_gypsy_jack", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_navaja_bright_water_handle.png" },
+            csgo_navaja_bright_water = { skin = "bright_water", material = "models/csgo_knife/horizon/knife_gypsy_jack", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_navaja_bright_water_handle" },
             csgo_navaja_freehand = { skin = "freehand", material = "models/csgo_knife/horizon/knife_gypsy_jack", vmt = "painted", fallbackSeed = 0 },
-            csgo_navaja_lore = { skin = "lore", material = "models/csgo_knife/horizon/knife_gypsy_jack", skinTexture = MAT .. "knife_navaja_lore.png" },
-            csgo_navaja_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/horizon/knife_gypsy_jack", skinTexture = MAT .. "knife_navaja_black_laminate.png" },
+            csgo_navaja_lore = { skin = "lore", material = "models/csgo_knife/horizon/knife_gypsy_jack", skinTexture = MAT .. "knife_navaja_lore" },
+            csgo_navaja_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/horizon/knife_gypsy_jack", skinTexture = MAT .. "knife_navaja_black_laminate" },
         },
     },
     stiletto = {
         wearScale = 1.45,
         texture = "models/csgo_knife/horizon/knife_stiletto",
-        layer = MAT .. "knife_stiletto_layer.png",
+        layer = MAT .. "knife_stiletto_layer",
         viewCrop = { 0.003, 0.003, 0.103, 0.866 },
-        handleMask = MAT .. "knife_stiletto_handle.png",
-        wear = MAT .. "knife_stiletto_wear.png",
-        gloss = "csgo_knife/patterns/knife_stiletto_gloss",
-        grime = MAT .. "knife_grime.jpg",
-        gridView = MAT .. "debug_knife_stiletto_grid.png",
+        handleMask = MAT .. "knife_stiletto_handle",
+        wear = MAT .. "knife_stiletto_wear",
+        ao = MAT .. "knife_stiletto_cs2ao",
+        gloss = "models/csgo_knife/knife_stiletto_gloss",
+        grime = MAT .. "knife_grime",
+        gridView = MAT .. "debug_knife_stiletto_grid",
         size = 1024,
         centre = { 53.2, 436.6 },
         fadeDir = { -0.0591, -0.9983 }, fadeMid = { 53.2, 436.9 }, fadeLen = 858.6,
@@ -1084,21 +1176,21 @@ P.Knives = {
             { rect = { 0, 0, 105, 1024 }, dir = { -0.0591, -0.9983 }, mid = { 53.2, 436.9 }, len = 858.6 },
             { rect = { 105, 0, 1024, 1024 }, dir = { -0.0107, 0.9999 }, mid = { 161.1, 556.3 }, len = 918.1 },
         },
-        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/horizon/knife_stiletto_exponent", ["$phongboost"] = "5", ["$phongfresnelranges"] = "[.8 .8 1]", ["$envmap"] = "env_cubemap", ["$envmapfresnel"] = "1" },
+        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/stiletto_exponent", ["$phongboost"] = "6", ["$phongfresnelranges"] = "[.8 .8 1]", ["$bumpmap"] = "models/csgo_knife/flat_normal", ["$envmap"] = "env_cubemap", ["$basealphaenvmapmask"] = "1", ["$envmapfresnel"] = "1" },
         classes = {
             csgo_stiletto_fade = { skin = "fade", material = "models/csgo_knife/horizon/knife_stiletto", vmt = "painted", fallbackSeed = 0 },
             csgo_stiletto_case = { skin = "case", material = "models/csgo_knife/horizon/knife_stiletto", vmt = "painted", fallbackSeed = 0 },
             csgo_stiletto_marblefade = { skin = "marblefade", material = "models/csgo_knife/horizon/knife_stiletto", vmt = "painted", fallbackSeed = 0 },
-            csgo_stiletto_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/horizon/knife_stiletto", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_stiletto_crimsonweb_handle.png" },
+            csgo_stiletto_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/horizon/knife_stiletto", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_stiletto_crimsonweb_handle" },
             csgo_stiletto_damascus = { skin = "damascus", material = "models/csgo_knife/horizon/knife_stiletto", vmt = "painted", fallbackSeed = 0 },
             csgo_stiletto_slaughter = { skin = "slaughter", material = "models/csgo_knife/horizon/knife_stiletto", vmt = "painted", fallbackSeed = 0 },
             csgo_stiletto_tiger = { skin = "tiger", material = "models/csgo_knife/horizon/knife_stiletto", vmt = "painted", fallbackSeed = 0 },
-            csgo_stiletto_boreal = { skin = "boreal", material = "models/csgo_knife/horizon/knife_stiletto", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_stiletto_boreal_handle.png" },
-            csgo_stiletto_ddpat = { skin = "ddpat", material = "models/csgo_knife/horizon/knife_stiletto", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_stiletto_ddpat_handle.png" },
+            csgo_stiletto_boreal = { skin = "boreal", material = "models/csgo_knife/horizon/knife_stiletto", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_stiletto_boreal_handle" },
+            csgo_stiletto_ddpat = { skin = "ddpat", material = "models/csgo_knife/horizon/knife_stiletto", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_stiletto_ddpat_handle" },
             csgo_stiletto_bluesteel = { skin = "bluesteel", material = "models/csgo_knife/horizon/knife_stiletto", vmt = "painted", fallbackSeed = 0 },
             csgo_stiletto_rustcoat = { skin = "rustcoat", material = "models/csgo_knife/horizon/knife_stiletto", vmt = "painted", fallbackSeed = 0 },
             csgo_stiletto_stained = { skin = "stained", material = "models/csgo_knife/horizon/knife_stiletto", vmt = "painted", fallbackSeed = 0 },
-            csgo_stiletto_night = { skin = "night", material = "models/csgo_knife/horizon/knife_stiletto", skinTexture = MAT .. "knife_stiletto_night.png" },
+            csgo_stiletto_night = { skin = "night", material = "models/csgo_knife/horizon/knife_stiletto", skinTexture = MAT .. "knife_stiletto_night" },
             csgo_stiletto_scorched = { skin = "scorched", material = "models/csgo_knife/horizon/knife_stiletto", vmt = "painted", fallbackSeed = 0 },
             csgo_stiletto_safari_mesh = { skin = "safari_mesh", material = "models/csgo_knife/horizon/knife_stiletto", vmt = "painted", fallbackSeed = 0 },
             csgo_stiletto_urban_masked = { skin = "urban_masked", material = "models/csgo_knife/horizon/knife_stiletto", vmt = "painted", fallbackSeed = 0 },
@@ -1118,41 +1210,42 @@ P.Knives = {
             csgo_stiletto_gamma_doppler_p2 = { skin = "gamma_doppler_p2", material = "models/csgo_knife/horizon/knife_stiletto", vmt = "painted", fallbackSeed = 0 },
             csgo_stiletto_gamma_doppler_p3 = { skin = "gamma_doppler_p3", material = "models/csgo_knife/horizon/knife_stiletto", vmt = "painted", fallbackSeed = 0 },
             csgo_stiletto_gamma_doppler_p4 = { skin = "gamma_doppler_p4", material = "models/csgo_knife/horizon/knife_stiletto", vmt = "painted", fallbackSeed = 0 },
-            csgo_stiletto_bright_water = { skin = "bright_water", material = "models/csgo_knife/horizon/knife_stiletto", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_stiletto_bright_water_handle.png" },
+            csgo_stiletto_bright_water = { skin = "bright_water", material = "models/csgo_knife/horizon/knife_stiletto", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_stiletto_bright_water_handle" },
             csgo_stiletto_freehand = { skin = "freehand", material = "models/csgo_knife/horizon/knife_stiletto", vmt = "painted", fallbackSeed = 0 },
-            csgo_stiletto_lore = { skin = "lore", material = "models/csgo_knife/horizon/knife_stiletto", skinTexture = MAT .. "knife_stiletto_lore.png" },
-            csgo_stiletto_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/horizon/knife_stiletto", skinTexture = MAT .. "knife_stiletto_black_laminate.png" },
+            csgo_stiletto_lore = { skin = "lore", material = "models/csgo_knife/horizon/knife_stiletto", skinTexture = MAT .. "knife_stiletto_lore" },
+            csgo_stiletto_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/horizon/knife_stiletto", skinTexture = MAT .. "knife_stiletto_black_laminate" },
         },
     },
     talon = {
         wearScale = 1.45,
         texture = "models/csgo_knife/horizon/knife_widowmaker",
-        layer = MAT .. "knife_talon_layer.png",
+        layer = MAT .. "knife_talon_layer",
         viewCrop = { 0.049, 0.003, 0.997, 0.447 },
-        handleMask = MAT .. "knife_talon_handle.png",
-        wear = MAT .. "knife_talon_wear.png",
-        gloss = "csgo_knife/patterns/knife_talon_gloss",
-        grime = MAT .. "knife_grime.jpg",
-        gridView = MAT .. "debug_knife_talon_grid.png",
+        handleMask = MAT .. "knife_talon_handle",
+        wear = MAT .. "knife_talon_wear",
+        ao = MAT .. "knife_talon_cs2ao",
+        gloss = "models/csgo_knife/knife_talon_gloss",
+        grime = MAT .. "knife_grime",
+        gridView = MAT .. "debug_knife_talon_grid",
         size = 1024,
         centre = { 377.2, 169.7 },
         fadeDir = { 0.8029, -0.5961 }, fadeMid = { 459.7, 108.5 }, fadeLen = 950.1,
         fadeShift = 0.15,
-        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/horizon/knife_widowmaker_exponent", ["$phongboost"] = "5", ["$phongfresnelranges"] = "[.8 .8 1]", ["$envmap"] = "env_cubemap", ["$envmapfresnel"] = "1" },
+        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/talon_exponent", ["$phongboost"] = "6", ["$phongfresnelranges"] = "[.8 .8 1]", ["$bumpmap"] = "models/csgo_knife/flat_normal", ["$envmap"] = "env_cubemap", ["$basealphaenvmapmask"] = "1", ["$envmapfresnel"] = "1" },
         classes = {
             csgo_talon_fade = { skin = "fade", material = "models/csgo_knife/horizon/knife_widowmaker", vmt = "painted", fallbackSeed = 0 },
             csgo_talon_case = { skin = "case", material = "models/csgo_knife/horizon/knife_widowmaker", vmt = "painted", fallbackSeed = 0 },
             csgo_talon_marblefade = { skin = "marblefade", material = "models/csgo_knife/horizon/knife_widowmaker", vmt = "painted", fallbackSeed = 0 },
-            csgo_talon_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/horizon/knife_widowmaker", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_talon_crimsonweb_handle.png" },
+            csgo_talon_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/horizon/knife_widowmaker", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_talon_crimsonweb_handle" },
             csgo_talon_damascus = { skin = "damascus", material = "models/csgo_knife/horizon/knife_widowmaker", vmt = "painted", fallbackSeed = 0 },
             csgo_talon_slaughter = { skin = "slaughter", material = "models/csgo_knife/horizon/knife_widowmaker", vmt = "painted", fallbackSeed = 0 },
             csgo_talon_tiger = { skin = "tiger", material = "models/csgo_knife/horizon/knife_widowmaker", vmt = "painted", fallbackSeed = 0 },
-            csgo_talon_boreal = { skin = "boreal", material = "models/csgo_knife/horizon/knife_widowmaker", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_talon_boreal_handle.png" },
-            csgo_talon_ddpat = { skin = "ddpat", material = "models/csgo_knife/horizon/knife_widowmaker", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_talon_ddpat_handle.png" },
+            csgo_talon_boreal = { skin = "boreal", material = "models/csgo_knife/horizon/knife_widowmaker", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_talon_boreal_handle" },
+            csgo_talon_ddpat = { skin = "ddpat", material = "models/csgo_knife/horizon/knife_widowmaker", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_talon_ddpat_handle" },
             csgo_talon_bluesteel = { skin = "bluesteel", material = "models/csgo_knife/horizon/knife_widowmaker", vmt = "painted", fallbackSeed = 0 },
             csgo_talon_rustcoat = { skin = "rustcoat", material = "models/csgo_knife/horizon/knife_widowmaker", vmt = "painted", fallbackSeed = 0 },
             csgo_talon_stained = { skin = "stained", material = "models/csgo_knife/horizon/knife_widowmaker", vmt = "painted", fallbackSeed = 0 },
-            csgo_talon_night = { skin = "night", material = "models/csgo_knife/horizon/knife_widowmaker", skinTexture = MAT .. "knife_talon_night.png" },
+            csgo_talon_night = { skin = "night", material = "models/csgo_knife/horizon/knife_widowmaker", skinTexture = MAT .. "knife_talon_night" },
             csgo_talon_scorched = { skin = "scorched", material = "models/csgo_knife/horizon/knife_widowmaker", vmt = "painted", fallbackSeed = 0 },
             csgo_talon_safari_mesh = { skin = "safari_mesh", material = "models/csgo_knife/horizon/knife_widowmaker", vmt = "painted", fallbackSeed = 0 },
             csgo_talon_urban_masked = { skin = "urban_masked", material = "models/csgo_knife/horizon/knife_widowmaker", vmt = "painted", fallbackSeed = 0 },
@@ -1172,40 +1265,41 @@ P.Knives = {
             csgo_talon_gamma_doppler_p2 = { skin = "gamma_doppler_p2", material = "models/csgo_knife/horizon/knife_widowmaker", vmt = "painted", fallbackSeed = 0 },
             csgo_talon_gamma_doppler_p3 = { skin = "gamma_doppler_p3", material = "models/csgo_knife/horizon/knife_widowmaker", vmt = "painted", fallbackSeed = 0 },
             csgo_talon_gamma_doppler_p4 = { skin = "gamma_doppler_p4", material = "models/csgo_knife/horizon/knife_widowmaker", vmt = "painted", fallbackSeed = 0 },
-            csgo_talon_bright_water = { skin = "bright_water", material = "models/csgo_knife/horizon/knife_widowmaker", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_talon_bright_water_handle.png" },
+            csgo_talon_bright_water = { skin = "bright_water", material = "models/csgo_knife/horizon/knife_widowmaker", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_talon_bright_water_handle" },
             csgo_talon_freehand = { skin = "freehand", material = "models/csgo_knife/horizon/knife_widowmaker", vmt = "painted", fallbackSeed = 0 },
-            csgo_talon_lore = { skin = "lore", material = "models/csgo_knife/horizon/knife_widowmaker", skinTexture = MAT .. "knife_talon_lore.png" },
-            csgo_talon_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/horizon/knife_widowmaker", skinTexture = MAT .. "knife_talon_black_laminate.png" },
+            csgo_talon_lore = { skin = "lore", material = "models/csgo_knife/horizon/knife_widowmaker", skinTexture = MAT .. "knife_talon_lore" },
+            csgo_talon_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/horizon/knife_widowmaker", skinTexture = MAT .. "knife_talon_black_laminate" },
         },
     },
     ursus = {
         wearScale = 1.45,
         texture = "models/csgo_knife/horizon/knife_ursus",
-        layer = MAT .. "knife_ursus_layer.png",
+        layer = MAT .. "knife_ursus_layer",
         viewCrop = { 0.003, 0.003, 0.469, 0.966 },
-        handleMask = MAT .. "knife_ursus_handle.png",
-        wear = MAT .. "knife_ursus_wear.png",
-        gloss = "csgo_knife/patterns/knife_ursus_gloss",
-        grime = MAT .. "knife_grime.jpg",
-        gridView = MAT .. "debug_knife_ursus_grid.png",
+        handleMask = MAT .. "knife_ursus_handle",
+        wear = MAT .. "knife_ursus_wear",
+        ao = MAT .. "knife_ursus_cs2ao",
+        gloss = "models/csgo_knife/knife_ursus_gloss",
+        grime = MAT .. "knife_grime",
+        gridView = MAT .. "debug_knife_ursus_grid",
         size = 1024,
         centre = { 239.0, 516.1 },
         fadeDir = { -0.0011, -1.0 }, fadeMid = { 239.0, 497.0 }, fadeLen = 970.0,
-        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/horizon/knife_ursus_exponent", ["$phongalbedoboost"] = "12", ["$phongfresnelranges"] = "[.7 .7 1]", ["$envmap"] = "env_cubemap", ["$basealphaenvmapmask"] = "1", ["$envmapfresnel"] = "1", ["$envmaptint"] = "[ 0.5 0.5 0.55 ]" },
+        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/ursus_exponent", ["$phongboost"] = "6", ["$phongfresnelranges"] = "[.8 .8 1]", ["$bumpmap"] = "models/csgo_knife/flat_normal", ["$envmap"] = "env_cubemap", ["$basealphaenvmapmask"] = "1", ["$envmapfresnel"] = "1", ["$envmaptint"] = "[ 0.5 0.5 0.55 ]" },
         classes = {
             csgo_ursus_fade = { skin = "fade", material = "models/csgo_knife/horizon/knife_ursus", vmt = "painted", fallbackSeed = 0 },
             csgo_ursus_case = { skin = "case", material = "models/csgo_knife/horizon/knife_ursus", vmt = "painted", fallbackSeed = 0 },
             csgo_ursus_marblefade = { skin = "marblefade", material = "models/csgo_knife/horizon/knife_ursus", vmt = "painted", fallbackSeed = 0 },
-            csgo_ursus_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/horizon/knife_ursus", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_ursus_crimsonweb_handle.png" },
+            csgo_ursus_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/horizon/knife_ursus", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_ursus_crimsonweb_handle" },
             csgo_ursus_damascus = { skin = "damascus", material = "models/csgo_knife/horizon/knife_ursus", vmt = "painted", fallbackSeed = 0 },
             csgo_ursus_slaughter = { skin = "slaughter", material = "models/csgo_knife/horizon/knife_ursus", vmt = "painted", fallbackSeed = 0 },
             csgo_ursus_tiger = { skin = "tiger", material = "models/csgo_knife/horizon/knife_ursus", vmt = "painted", fallbackSeed = 0 },
-            csgo_ursus_boreal = { skin = "boreal", material = "models/csgo_knife/horizon/knife_ursus", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_ursus_boreal_handle.png" },
-            csgo_ursus_ddpat = { skin = "ddpat", material = "models/csgo_knife/horizon/knife_ursus", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_ursus_ddpat_handle.png" },
+            csgo_ursus_boreal = { skin = "boreal", material = "models/csgo_knife/horizon/knife_ursus", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_ursus_boreal_handle" },
+            csgo_ursus_ddpat = { skin = "ddpat", material = "models/csgo_knife/horizon/knife_ursus", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_ursus_ddpat_handle" },
             csgo_ursus_bluesteel = { skin = "bluesteel", material = "models/csgo_knife/horizon/knife_ursus", vmt = "painted", fallbackSeed = 0 },
             csgo_ursus_rustcoat = { skin = "rustcoat", material = "models/csgo_knife/horizon/knife_ursus", vmt = "painted", fallbackSeed = 0 },
             csgo_ursus_stained = { skin = "stained", material = "models/csgo_knife/horizon/knife_ursus", vmt = "painted", fallbackSeed = 0 },
-            csgo_ursus_night = { skin = "night", material = "models/csgo_knife/horizon/knife_ursus", skinTexture = MAT .. "knife_ursus_night.png" },
+            csgo_ursus_night = { skin = "night", material = "models/csgo_knife/horizon/knife_ursus", skinTexture = MAT .. "knife_ursus_night" },
             csgo_ursus_scorched = { skin = "scorched", material = "models/csgo_knife/horizon/knife_ursus", vmt = "painted", fallbackSeed = 0 },
             csgo_ursus_safari_mesh = { skin = "safari_mesh", material = "models/csgo_knife/horizon/knife_ursus", vmt = "painted", fallbackSeed = 0 },
             csgo_ursus_urban_masked = { skin = "urban_masked", material = "models/csgo_knife/horizon/knife_ursus", vmt = "painted", fallbackSeed = 0 },
@@ -1225,39 +1319,41 @@ P.Knives = {
             csgo_ursus_gamma_doppler_p2 = { skin = "gamma_doppler_p2", material = "models/csgo_knife/horizon/knife_ursus", vmt = "painted", fallbackSeed = 0 },
             csgo_ursus_gamma_doppler_p3 = { skin = "gamma_doppler_p3", material = "models/csgo_knife/horizon/knife_ursus", vmt = "painted", fallbackSeed = 0 },
             csgo_ursus_gamma_doppler_p4 = { skin = "gamma_doppler_p4", material = "models/csgo_knife/horizon/knife_ursus", vmt = "painted", fallbackSeed = 0 },
-            csgo_ursus_bright_water = { skin = "bright_water", material = "models/csgo_knife/horizon/knife_ursus", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_ursus_bright_water_handle.png" },
+            csgo_ursus_bright_water = { skin = "bright_water", material = "models/csgo_knife/horizon/knife_ursus", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_ursus_bright_water_handle" },
             csgo_ursus_freehand = { skin = "freehand", material = "models/csgo_knife/horizon/knife_ursus", vmt = "painted", fallbackSeed = 0 },
-            csgo_ursus_lore = { skin = "lore", material = "models/csgo_knife/horizon/knife_ursus", skinTexture = MAT .. "knife_ursus_lore.png" },
-            csgo_ursus_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/horizon/knife_ursus", skinTexture = MAT .. "knife_ursus_black_laminate.png" },
+            csgo_ursus_lore = { skin = "lore", material = "models/csgo_knife/horizon/knife_ursus", skinTexture = MAT .. "knife_ursus_lore" },
+            csgo_ursus_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/horizon/knife_ursus", skinTexture = MAT .. "knife_ursus_black_laminate" },
         },
     },
     kukri = {
         texture = "models/csgo_knife/knife_kukri",
-        layer = MAT .. "knife_kukri_layer.png",
+        layer = MAT .. "knife_kukri_layer",
         viewCrop = { 0.003, 0.003, 0.478, 0.998 },
-        handleMask = MAT .. "knife_kukri_handle.png",
-        wear = MAT .. "knife_kukri_wear.png",
-        gloss = "csgo_knife/patterns/knife_kukri_gloss",
-        grime = MAT .. "knife_grime.jpg",
-        gridView = MAT .. "debug_knife_kukri_grid.png",
+        handleMask = MAT .. "knife_kukri_handle",
+        wear = MAT .. "knife_kukri_wear",
+        ao = MAT .. "knife_kukri_cs2ao",
+        wearScale = 1.45,
+        gloss = "models/csgo_knife/knife_kukri_gloss",
+        grime = MAT .. "knife_grime",
+        gridView = MAT .. "debug_knife_kukri_grid",
         size = 1024,
         centre = { 226.6, 529.0 },
         fadeDir = { -0.0401, -0.9992 }, fadeMid = { 226.1, 514.5 }, fadeLen = 1012.9,
-        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "csgo_knife/patterns/knife_kukri_exponent", ["$phongboost"] = "6", ["$phongfresnelranges"] = "[.8 .8 1]", ["$bumpmap"] = "models/csgo_knife/flat_normal" },
+        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/kukri_exponent", ["$phongboost"] = "6", ["$phongfresnelranges"] = "[.8 .8 1]", ["$bumpmap"] = "models/csgo_knife/flat_normal", ["$envmap"] = "env_cubemap", ["$basealphaenvmapmask"] = "1", ["$envmapfresnel"] = "1", ["$envmaptint"] = "[.2 .2 .2]" },
         classes = {
             csgo_kukri_fade = { skin = "fade", material = "models/csgo_knife/knife_kukri", vmt = "painted", fallbackSeed = 0 },
             csgo_kukri_case_hardened = { skin = "case", material = "models/csgo_knife/knife_kukri", vmt = "painted", fallbackSeed = 0 },
             csgo_kukri_marblefade = { skin = "marblefade", material = "models/csgo_knife/knife_kukri", vmt = "painted", fallbackSeed = 0 },
-            csgo_kukri_crimson_web = { skin = "crimsonweb", material = "models/csgo_knife/knife_kukri_crimson_web" },
+            csgo_kukri_crimson_web = { skin = "crimsonweb", material = "models/csgo_knife/knife_kukri_crimson_web", fallbackSeed = 0 },
             csgo_kukri_damascus = { skin = "damascus", material = "models/csgo_knife/knife_kukri", vmt = "painted", fallbackSeed = 0 },
             csgo_kukri_slaughter = { skin = "slaughter", material = "models/csgo_knife/knife_kukri", vmt = "painted", fallbackSeed = 0 },
             csgo_kukri_tiger = { skin = "tiger", material = "models/csgo_knife/knife_kukri", vmt = "painted", fallbackSeed = 0 },
-            csgo_kukri_boreal_forest = { skin = "boreal", material = "models/csgo_knife/knife_kukri_boreal_forest" },
-            csgo_kukri_forest_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_kukri_forest_ddpat" },
+            csgo_kukri_boreal_forest = { skin = "boreal", material = "models/csgo_knife/knife_kukri_boreal_forest", fallbackSeed = 0 },
+            csgo_kukri_forest_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_kukri_forest_ddpat", fallbackSeed = 0 },
             csgo_kukri_blue_steel = { skin = "bluesteel", material = "models/csgo_knife/knife_kukri", vmt = "painted", fallbackSeed = 0 },
             csgo_kukri_rustcoat = { skin = "rustcoat", material = "models/csgo_knife/knife_kukri", vmt = "painted", fallbackSeed = 0 },
             csgo_kukri_stained = { skin = "stained", material = "models/csgo_knife/knife_kukri", vmt = "painted", fallbackSeed = 0 },
-            csgo_kukri_night = { skin = "night", material = "models/csgo_knife/knife_kukri", skinTexture = MAT .. "knife_kukri_night.png" },
+            csgo_kukri_night = { skin = "night", material = "models/csgo_knife/knife_kukri", skinTexture = MAT .. "knife_kukri_night" },
             csgo_kukri_scorched = { skin = "scorched", material = "models/csgo_knife/knife_kukri", vmt = "painted", fallbackSeed = 0 },
             csgo_kukri_safari_mesh = { skin = "safari_mesh", material = "models/csgo_knife/knife_kukri", vmt = "painted", fallbackSeed = 0 },
             csgo_kukri_urban_masked = { skin = "urban_masked", material = "models/csgo_knife/knife_kukri", vmt = "painted", fallbackSeed = 0 },
@@ -1277,39 +1373,41 @@ P.Knives = {
             csgo_kukri_gamma_doppler_p2 = { skin = "gamma_doppler_p2", material = "models/csgo_knife/knife_kukri", vmt = "painted", fallbackSeed = 0 },
             csgo_kukri_gamma_doppler_p3 = { skin = "gamma_doppler_p3", material = "models/csgo_knife/knife_kukri", vmt = "painted", fallbackSeed = 0 },
             csgo_kukri_gamma_doppler_p4 = { skin = "gamma_doppler_p4", material = "models/csgo_knife/knife_kukri", vmt = "painted", fallbackSeed = 0 },
-            csgo_kukri_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_kukri", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_kukri_bright_water_handle.png" },
+            csgo_kukri_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_kukri", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_kukri_bright_water_handle" },
             csgo_kukri_freehand = { skin = "freehand", material = "models/csgo_knife/knife_kukri", vmt = "painted", fallbackSeed = 0 },
-            csgo_kukri_lore = { skin = "lore", material = "models/csgo_knife/knife_kukri", skinTexture = MAT .. "knife_kukri_lore.png" },
-            csgo_kukri_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/knife_kukri", skinTexture = MAT .. "knife_kukri_black_laminate.png" },
+            csgo_kukri_lore = { skin = "lore", material = "models/csgo_knife/knife_kukri", skinTexture = MAT .. "knife_kukri_lore" },
+            csgo_kukri_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/knife_kukri", skinTexture = MAT .. "knife_kukri_black_laminate" },
         },
     },
     classic = {
         texture = "models/csgo_knife/knife_classic",
-        layer = MAT .. "knife_classic_layer.png",
+        layer = MAT .. "knife_classic_layer",
         viewCrop = { 0.609, 0.003, 0.966, 0.998 },
-        handleMask = MAT .. "knife_classic_handle.png",
-        wear = MAT .. "knife_classic_wear.png",
-        gloss = "csgo_knife/patterns/knife_classic_gloss",
-        grime = MAT .. "knife_grime.jpg",
-        gridView = MAT .. "debug_knife_classic_grid.png",
+        handleMask = MAT .. "knife_classic_handle",
+        wear = MAT .. "knife_classic_wear",
+        ao = MAT .. "knife_classic_cs2ao",
+        wearScale = 1.45,
+        gloss = "models/csgo_knife/knife_classic_gloss",
+        grime = MAT .. "knife_grime",
+        gridView = MAT .. "debug_knife_classic_grid",
         size = 1024,
         centre = { 807.1, 555.7 },
         fadeDir = { -0.0028, -1.0 }, fadeMid = { 807.0, 514.1 }, fadeLen = 1010.6,
-        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "csgo_knife/patterns/knife_classic_exponent", ["$phongboost"] = "6", ["$phongfresnelranges"] = "[.8 .8 1]", ["$bumpmap"] = "models/csgo_knife/flat_normal" },
+        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/classic_exponent", ["$phongboost"] = "6", ["$phongfresnelranges"] = "[.8 .8 1]", ["$bumpmap"] = "models/csgo_knife/flat_normal", ["$envmap"] = "env_cubemap", ["$basealphaenvmapmask"] = "1", ["$envmapfresnel"] = "1", ["$envmaptint"] = "[.2 .2 .2]" },
         classes = {
             csgo_classic_fade = { skin = "fade", material = "models/csgo_knife/knife_classic", vmt = "painted", fallbackSeed = 0 },
             csgo_classic_case = { skin = "case", material = "models/csgo_knife/knife_classic", vmt = "painted", fallbackSeed = 0 },
             csgo_classic_marblefade = { skin = "marblefade", material = "models/csgo_knife/knife_classic", vmt = "painted", fallbackSeed = 0 },
-            csgo_classic_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/knife_classic", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_classic_crimsonweb_handle.png" },
+            csgo_classic_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/knife_classic", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_classic_crimsonweb_handle" },
             csgo_classic_damascus = { skin = "damascus", material = "models/csgo_knife/knife_classic", vmt = "painted", fallbackSeed = 0 },
             csgo_classic_slaughter = { skin = "slaughter", material = "models/csgo_knife/knife_classic", vmt = "painted", fallbackSeed = 0 },
             csgo_classic_tiger = { skin = "tiger", material = "models/csgo_knife/knife_classic", vmt = "painted", fallbackSeed = 0 },
-            csgo_classic_boreal = { skin = "boreal", material = "models/csgo_knife/knife_classic", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_classic_boreal_handle.png" },
-            csgo_classic_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_classic", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_classic_ddpat_handle.png" },
+            csgo_classic_boreal = { skin = "boreal", material = "models/csgo_knife/knife_classic", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_classic_boreal_handle" },
+            csgo_classic_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_classic", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_classic_ddpat_handle" },
             csgo_classic_bluesteel = { skin = "bluesteel", material = "models/csgo_knife/knife_classic", vmt = "painted", fallbackSeed = 0 },
             csgo_classic_rustcoat = { skin = "rustcoat", material = "models/csgo_knife/knife_classic", vmt = "painted", fallbackSeed = 0 },
             csgo_classic_stained = { skin = "stained", material = "models/csgo_knife/knife_classic", vmt = "painted", fallbackSeed = 0 },
-            csgo_classic_night = { skin = "night", material = "models/csgo_knife/knife_classic", skinTexture = MAT .. "knife_classic_night.png" },
+            csgo_classic_night = { skin = "night", material = "models/csgo_knife/knife_classic", skinTexture = MAT .. "knife_classic_night" },
             csgo_classic_scorched = { skin = "scorched", material = "models/csgo_knife/knife_classic", vmt = "painted", fallbackSeed = 0 },
             csgo_classic_safari_mesh = { skin = "safari_mesh", material = "models/csgo_knife/knife_classic", vmt = "painted", fallbackSeed = 0 },
             csgo_classic_urban_masked = { skin = "urban_masked", material = "models/csgo_knife/knife_classic", vmt = "painted", fallbackSeed = 0 },
@@ -1329,40 +1427,41 @@ P.Knives = {
             csgo_classic_gamma_doppler_p2 = { skin = "gamma_doppler_p2", material = "models/csgo_knife/knife_classic", vmt = "painted", fallbackSeed = 0 },
             csgo_classic_gamma_doppler_p3 = { skin = "gamma_doppler_p3", material = "models/csgo_knife/knife_classic", vmt = "painted", fallbackSeed = 0 },
             csgo_classic_gamma_doppler_p4 = { skin = "gamma_doppler_p4", material = "models/csgo_knife/knife_classic", vmt = "painted", fallbackSeed = 0 },
-            csgo_classic_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_classic", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_classic_bright_water_handle.png" },
+            csgo_classic_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_classic", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_classic_bright_water_handle" },
             csgo_classic_freehand = { skin = "freehand", material = "models/csgo_knife/knife_classic", vmt = "painted", fallbackSeed = 0 },
-            csgo_classic_lore = { skin = "lore", material = "models/csgo_knife/knife_classic", skinTexture = MAT .. "knife_classic_lore.png" },
-            csgo_classic_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/knife_classic", skinTexture = MAT .. "knife_classic_black_laminate.png" },
+            csgo_classic_lore = { skin = "lore", material = "models/csgo_knife/knife_classic", skinTexture = MAT .. "knife_classic_lore" },
+            csgo_classic_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/knife_classic", skinTexture = MAT .. "knife_classic_black_laminate" },
         },
     },
     nomad = {
         wearScale = 1.45,
         texture = "models/csgo_knife/knife_nomad",
-        layer = MAT .. "knife_nomad_layer.png",
+        layer = MAT .. "knife_nomad_layer",
         viewCrop = { 0.443, 0.003, 0.997, 0.998 },
-        handleMask = MAT .. "knife_nomad_handle.png",
-        wear = MAT .. "knife_nomad_wear.png",
-        gloss = "csgo_knife/patterns/knife_nomad_gloss",
-        grime = MAT .. "knife_grime.jpg",
-        gridView = MAT .. "debug_knife_nomad_grid.png",
+        handleMask = MAT .. "knife_nomad_handle",
+        wear = MAT .. "knife_nomad_wear",
+        ao = MAT .. "knife_nomad_cs2ao",
+        gloss = "models/csgo_knife/knife_nomad_gloss",
+        grime = MAT .. "knife_grime",
+        gridView = MAT .. "debug_knife_nomad_grid",
         size = 1024,
         centre = { 763.3, 435.5 },
         fadeDir = { -0.0996, -0.995 }, fadeMid = { 770.9, 511.7 }, fadeLen = 1010.6,
-        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "csgo_knife/patterns/knife_nomad_exponent", ["$phongboost"] = "6", ["$phongfresnelranges"] = "[.8 .8 1]", ["$bumpmap"] = "models/csgo_knife/flat_normal" },
+        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/nomad_exponent", ["$phongboost"] = "6", ["$phongfresnelranges"] = "[.8 .8 1]", ["$bumpmap"] = "models/csgo_knife/flat_normal", ["$envmap"] = "env_cubemap", ["$basealphaenvmapmask"] = "1", ["$envmapfresnel"] = "1", ["$envmaptint"] = "[.2 .2 .2]" },
         classes = {
             csgo_nomad_fade = { skin = "fade", material = "models/csgo_knife/knife_nomad", vmt = "painted", fallbackSeed = 0 },
             csgo_nomad_case = { skin = "case", material = "models/csgo_knife/knife_nomad", vmt = "painted", fallbackSeed = 0 },
             csgo_nomad_marblefade = { skin = "marblefade", material = "models/csgo_knife/knife_nomad", vmt = "painted", fallbackSeed = 0 },
-            csgo_nomad_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/knife_nomad", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_nomad_crimsonweb_handle.png" },
+            csgo_nomad_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/knife_nomad", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_nomad_crimsonweb_handle" },
             csgo_nomad_damascus = { skin = "damascus", material = "models/csgo_knife/knife_nomad", vmt = "painted", fallbackSeed = 0 },
             csgo_nomad_slaughter = { skin = "slaughter", material = "models/csgo_knife/knife_nomad", vmt = "painted", fallbackSeed = 0 },
             csgo_nomad_tiger = { skin = "tiger", material = "models/csgo_knife/knife_nomad", vmt = "painted", fallbackSeed = 0 },
-            csgo_nomad_boreal = { skin = "boreal", material = "models/csgo_knife/knife_nomad", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_nomad_boreal_handle.png" },
-            csgo_nomad_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_nomad", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_nomad_ddpat_handle.png" },
+            csgo_nomad_boreal = { skin = "boreal", material = "models/csgo_knife/knife_nomad", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_nomad_boreal_handle" },
+            csgo_nomad_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_nomad", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_nomad_ddpat_handle" },
             csgo_nomad_bluesteel = { skin = "bluesteel", material = "models/csgo_knife/knife_nomad", vmt = "painted", fallbackSeed = 0 },
             csgo_nomad_rustcoat = { skin = "rustcoat", material = "models/csgo_knife/knife_nomad", vmt = "painted", fallbackSeed = 0 },
             csgo_nomad_stained = { skin = "stained", material = "models/csgo_knife/knife_nomad", vmt = "painted", fallbackSeed = 0 },
-            csgo_nomad_night = { skin = "night", material = "models/csgo_knife/knife_nomad", skinTexture = MAT .. "knife_nomad_night.png" },
+            csgo_nomad_night = { skin = "night", material = "models/csgo_knife/knife_nomad", skinTexture = MAT .. "knife_nomad_night" },
             csgo_nomad_scorched = { skin = "scorched", material = "models/csgo_knife/knife_nomad", vmt = "painted", fallbackSeed = 0 },
             csgo_nomad_safari_mesh = { skin = "safari_mesh", material = "models/csgo_knife/knife_nomad", vmt = "painted", fallbackSeed = 0 },
             csgo_nomad_urban_masked = { skin = "urban_masked", material = "models/csgo_knife/knife_nomad", vmt = "painted", fallbackSeed = 0 },
@@ -1382,40 +1481,41 @@ P.Knives = {
             csgo_nomad_gamma_doppler_p2 = { skin = "gamma_doppler_p2", material = "models/csgo_knife/knife_nomad", vmt = "painted", fallbackSeed = 0 },
             csgo_nomad_gamma_doppler_p3 = { skin = "gamma_doppler_p3", material = "models/csgo_knife/knife_nomad", vmt = "painted", fallbackSeed = 0 },
             csgo_nomad_gamma_doppler_p4 = { skin = "gamma_doppler_p4", material = "models/csgo_knife/knife_nomad", vmt = "painted", fallbackSeed = 0 },
-            csgo_nomad_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_nomad", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_nomad_bright_water_handle.png" },
+            csgo_nomad_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_nomad", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_nomad_bright_water_handle" },
             csgo_nomad_freehand = { skin = "freehand", material = "models/csgo_knife/knife_nomad", vmt = "painted", fallbackSeed = 0 },
-            csgo_nomad_lore = { skin = "lore", material = "models/csgo_knife/knife_nomad", skinTexture = MAT .. "knife_nomad_lore.png" },
-            csgo_nomad_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/knife_nomad", skinTexture = MAT .. "knife_nomad_black_laminate.png" },
+            csgo_nomad_lore = { skin = "lore", material = "models/csgo_knife/knife_nomad", skinTexture = MAT .. "knife_nomad_lore" },
+            csgo_nomad_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/knife_nomad", skinTexture = MAT .. "knife_nomad_black_laminate" },
         },
     },
     paracord = {
         wearScale = 1.45,
         texture = "models/csgo_knife/knife_paracord",
-        layer = MAT .. "knife_paracord_layer.png",
+        layer = MAT .. "knife_paracord_layer",
         viewCrop = { 0.555, 0.003, 0.997, 0.998 },
-        handleMask = MAT .. "knife_paracord_handle.png",
-        wear = MAT .. "knife_paracord_wear.png",
-        gloss = "csgo_knife/patterns/knife_paracord_gloss",
-        grime = MAT .. "knife_grime.jpg",
-        gridView = MAT .. "debug_knife_paracord_grid.png",
+        handleMask = MAT .. "knife_paracord_handle",
+        wear = MAT .. "knife_paracord_wear",
+        ao = MAT .. "knife_paracord_cs2ao",
+        gloss = "models/csgo_knife/knife_paracord_gloss",
+        grime = MAT .. "knife_grime",
+        gridView = MAT .. "debug_knife_paracord_grid",
         size = 1024,
         centre = { 793.1, 515.7 },
         fadeDir = { -0.0292, -0.9996 }, fadeMid = { 793.0, 511.0 }, fadeLen = 1016.1,
-        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "csgo_knife/patterns/knife_paracord_exponent", ["$phongboost"] = "6", ["$phongfresnelranges"] = "[.8 .8 1]", ["$bumpmap"] = "models/csgo_knife/flat_normal" },
+        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/paracord_exponent", ["$phongboost"] = "6", ["$phongfresnelranges"] = "[.8 .8 1]", ["$bumpmap"] = "models/csgo_knife/flat_normal", ["$envmap"] = "env_cubemap", ["$basealphaenvmapmask"] = "1", ["$envmapfresnel"] = "1", ["$envmaptint"] = "[.2 .2 .2]" },
         classes = {
             csgo_paracord_fade = { skin = "fade", material = "models/csgo_knife/knife_paracord", vmt = "painted", fallbackSeed = 0 },
             csgo_paracord_case = { skin = "case", material = "models/csgo_knife/knife_paracord", vmt = "painted", fallbackSeed = 0 },
             csgo_paracord_marblefade = { skin = "marblefade", material = "models/csgo_knife/knife_paracord", vmt = "painted", fallbackSeed = 0 },
-            csgo_paracord_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/knife_paracord", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_paracord_crimsonweb_handle.png" },
+            csgo_paracord_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/knife_paracord", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_paracord_crimsonweb_handle" },
             csgo_paracord_damascus = { skin = "damascus", material = "models/csgo_knife/knife_paracord", vmt = "painted", fallbackSeed = 0 },
             csgo_paracord_slaughter = { skin = "slaughter", material = "models/csgo_knife/knife_paracord", vmt = "painted", fallbackSeed = 0 },
             csgo_paracord_tiger = { skin = "tiger", material = "models/csgo_knife/knife_paracord", vmt = "painted", fallbackSeed = 0 },
-            csgo_paracord_boreal = { skin = "boreal", material = "models/csgo_knife/knife_paracord", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_paracord_boreal_handle.png" },
-            csgo_paracord_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_paracord", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_paracord_ddpat_handle.png" },
+            csgo_paracord_boreal = { skin = "boreal", material = "models/csgo_knife/knife_paracord", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_paracord_boreal_handle" },
+            csgo_paracord_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_paracord", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_paracord_ddpat_handle" },
             csgo_paracord_bluesteel = { skin = "bluesteel", material = "models/csgo_knife/knife_paracord", vmt = "painted", fallbackSeed = 0 },
             csgo_paracord_rustcoat = { skin = "rustcoat", material = "models/csgo_knife/knife_paracord", vmt = "painted", fallbackSeed = 0 },
             csgo_paracord_stained = { skin = "stained", material = "models/csgo_knife/knife_paracord", vmt = "painted", fallbackSeed = 0 },
-            csgo_paracord_night = { skin = "night", material = "models/csgo_knife/knife_paracord", skinTexture = MAT .. "knife_paracord_night.png" },
+            csgo_paracord_night = { skin = "night", material = "models/csgo_knife/knife_paracord", skinTexture = MAT .. "knife_paracord_night" },
             csgo_paracord_scorched = { skin = "scorched", material = "models/csgo_knife/knife_paracord", vmt = "painted", fallbackSeed = 0 },
             csgo_paracord_safari_mesh = { skin = "safari_mesh", material = "models/csgo_knife/knife_paracord", vmt = "painted", fallbackSeed = 0 },
             csgo_paracord_urban_masked = { skin = "urban_masked", material = "models/csgo_knife/knife_paracord", vmt = "painted", fallbackSeed = 0 },
@@ -1435,40 +1535,41 @@ P.Knives = {
             csgo_paracord_gamma_doppler_p2 = { skin = "gamma_doppler_p2", material = "models/csgo_knife/knife_paracord", vmt = "painted", fallbackSeed = 0 },
             csgo_paracord_gamma_doppler_p3 = { skin = "gamma_doppler_p3", material = "models/csgo_knife/knife_paracord", vmt = "painted", fallbackSeed = 0 },
             csgo_paracord_gamma_doppler_p4 = { skin = "gamma_doppler_p4", material = "models/csgo_knife/knife_paracord", vmt = "painted", fallbackSeed = 0 },
-            csgo_paracord_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_paracord", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_paracord_bright_water_handle.png" },
+            csgo_paracord_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_paracord", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_paracord_bright_water_handle" },
             csgo_paracord_freehand = { skin = "freehand", material = "models/csgo_knife/knife_paracord", vmt = "painted", fallbackSeed = 0 },
-            csgo_paracord_lore = { skin = "lore", material = "models/csgo_knife/knife_paracord", skinTexture = MAT .. "knife_paracord_lore.png" },
-            csgo_paracord_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/knife_paracord", skinTexture = MAT .. "knife_paracord_black_laminate.png" },
+            csgo_paracord_lore = { skin = "lore", material = "models/csgo_knife/knife_paracord", skinTexture = MAT .. "knife_paracord_lore" },
+            csgo_paracord_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/knife_paracord", skinTexture = MAT .. "knife_paracord_black_laminate" },
         },
     },
     skeleton = {
         wearScale = 1.45,
         texture = "models/csgo_knife/knife_skeleton",
-        layer = MAT .. "knife_skeleton_layer.png",
+        layer = MAT .. "knife_skeleton_layer",
         viewCrop = { 0.349, 0.003, 0.989, 0.998 },
-        handleMask = MAT .. "knife_skeleton_handle.png",
-        wear = MAT .. "knife_skeleton_wear.png",
-        gloss = "csgo_knife/patterns/knife_skeleton_gloss",
-        grime = MAT .. "knife_grime.jpg",
-        gridView = MAT .. "debug_knife_skeleton_grid.png",
+        handleMask = MAT .. "knife_skeleton_handle",
+        wear = MAT .. "knife_skeleton_wear",
+        ao = MAT .. "knife_skeleton_cs2ao",
+        gloss = "models/csgo_knife/knife_skeleton_gloss",
+        grime = MAT .. "knife_grime",
+        gridView = MAT .. "debug_knife_skeleton_grid",
         size = 1024,
         centre = { 588.7, 517.5 },
         fadeDir = { 0.03, -0.9996 }, fadeMid = { 588.9, 512.1 }, fadeLen = 1017.3,
-        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "csgo_knife/patterns/knife_skeleton_exponent", ["$phongboost"] = "6", ["$phongfresnelranges"] = "[.8 .8 1]", ["$bumpmap"] = "models/csgo_knife/flat_normal" },
+        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/skeleton_exponent", ["$phongboost"] = "6", ["$phongfresnelranges"] = "[.8 .8 1]", ["$bumpmap"] = "models/csgo_knife/flat_normal", ["$envmap"] = "env_cubemap", ["$basealphaenvmapmask"] = "1", ["$envmapfresnel"] = "1", ["$envmaptint"] = "[.2 .2 .2]" },
         classes = {
             csgo_skeleton_fade = { skin = "fade", material = "models/csgo_knife/knife_skeleton", vmt = "painted", fallbackSeed = 0 },
             csgo_skeleton_case = { skin = "case", material = "models/csgo_knife/knife_skeleton", vmt = "painted", fallbackSeed = 0 },
             csgo_skeleton_marblefade = { skin = "marblefade", material = "models/csgo_knife/knife_skeleton", vmt = "painted", fallbackSeed = 0 },
-            csgo_skeleton_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/knife_skeleton", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_skeleton_crimsonweb_handle.png" },
+            csgo_skeleton_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/knife_skeleton", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_skeleton_crimsonweb_handle" },
             csgo_skeleton_damascus = { skin = "damascus", material = "models/csgo_knife/knife_skeleton", vmt = "painted", fallbackSeed = 0 },
             csgo_skeleton_slaughter = { skin = "slaughter", material = "models/csgo_knife/knife_skeleton", vmt = "painted", fallbackSeed = 0 },
             csgo_skeleton_tiger = { skin = "tiger", material = "models/csgo_knife/knife_skeleton", vmt = "painted", fallbackSeed = 0 },
-            csgo_skeleton_boreal = { skin = "boreal", material = "models/csgo_knife/knife_skeleton", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_skeleton_boreal_handle.png" },
-            csgo_skeleton_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_skeleton", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_skeleton_ddpat_handle.png" },
+            csgo_skeleton_boreal = { skin = "boreal", material = "models/csgo_knife/knife_skeleton", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_skeleton_boreal_handle" },
+            csgo_skeleton_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_skeleton", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_skeleton_ddpat_handle" },
             csgo_skeleton_bluesteel = { skin = "bluesteel", material = "models/csgo_knife/knife_skeleton", vmt = "painted", fallbackSeed = 0 },
             csgo_skeleton_rustcoat = { skin = "rustcoat", material = "models/csgo_knife/knife_skeleton", vmt = "painted", fallbackSeed = 0 },
             csgo_skeleton_stained = { skin = "stained", material = "models/csgo_knife/knife_skeleton", vmt = "painted", fallbackSeed = 0 },
-            csgo_skeleton_night = { skin = "night", material = "models/csgo_knife/knife_skeleton", skinTexture = MAT .. "knife_skeleton_night.png" },
+            csgo_skeleton_night = { skin = "night", material = "models/csgo_knife/knife_skeleton", skinTexture = MAT .. "knife_skeleton_night" },
             csgo_skeleton_scorched = { skin = "scorched", material = "models/csgo_knife/knife_skeleton", vmt = "painted", fallbackSeed = 0 },
             csgo_skeleton_safari_mesh = { skin = "safari_mesh", material = "models/csgo_knife/knife_skeleton", vmt = "painted", fallbackSeed = 0 },
             csgo_skeleton_urban_masked = { skin = "urban_masked", material = "models/csgo_knife/knife_skeleton", vmt = "painted", fallbackSeed = 0 },
@@ -1488,40 +1589,41 @@ P.Knives = {
             csgo_skeleton_gamma_doppler_p2 = { skin = "gamma_doppler_p2", material = "models/csgo_knife/knife_skeleton", vmt = "painted", fallbackSeed = 0 },
             csgo_skeleton_gamma_doppler_p3 = { skin = "gamma_doppler_p3", material = "models/csgo_knife/knife_skeleton", vmt = "painted", fallbackSeed = 0 },
             csgo_skeleton_gamma_doppler_p4 = { skin = "gamma_doppler_p4", material = "models/csgo_knife/knife_skeleton", vmt = "painted", fallbackSeed = 0 },
-            csgo_skeleton_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_skeleton", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_skeleton_bright_water_handle.png" },
+            csgo_skeleton_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_skeleton", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_skeleton_bright_water_handle" },
             csgo_skeleton_freehand = { skin = "freehand", material = "models/csgo_knife/knife_skeleton", vmt = "painted", fallbackSeed = 0 },
-            csgo_skeleton_lore = { skin = "lore", material = "models/csgo_knife/knife_skeleton", skinTexture = MAT .. "knife_skeleton_lore.png" },
-            csgo_skeleton_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/knife_skeleton", skinTexture = MAT .. "knife_skeleton_black_laminate.png" },
+            csgo_skeleton_lore = { skin = "lore", material = "models/csgo_knife/knife_skeleton", skinTexture = MAT .. "knife_skeleton_lore" },
+            csgo_skeleton_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/knife_skeleton", skinTexture = MAT .. "knife_skeleton_black_laminate" },
         },
     },
     survival = {
         wearScale = 1.45,
         texture = "models/csgo_knife/knife_survival",
-        layer = MAT .. "knife_survival_layer.png",
+        layer = MAT .. "knife_survival_layer",
         viewCrop = { 0.6, 0.003, 0.997, 0.998 },
-        handleMask = MAT .. "knife_survival_handle.png",
-        wear = MAT .. "knife_survival_wear.png",
-        gloss = "csgo_knife/patterns/knife_survival_gloss",
-        grime = MAT .. "knife_grime.jpg",
-        gridView = MAT .. "debug_knife_survival_grid.png",
+        handleMask = MAT .. "knife_survival_handle",
+        wear = MAT .. "knife_survival_wear",
+        ao = MAT .. "knife_survival_cs2ao",
+        gloss = "models/csgo_knife/knife_survival_gloss",
+        grime = MAT .. "knife_grime",
+        gridView = MAT .. "debug_knife_survival_grid",
         size = 1024,
         centre = { 699.0, 545.8 },
         fadeDir = { 0.043, -0.9991 }, fadeMid = { 700.6, 510.2 }, fadeLen = 994.5,
-        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "csgo_knife/patterns/knife_survival_exponent", ["$phongboost"] = "6", ["$phongfresnelranges"] = "[.8 .8 1]", ["$bumpmap"] = "models/csgo_knife/flat_normal" },
+        painted = { ["$phongalbedotint"] = "1", ["$phongexponenttexture"] = "models/csgo_knife/survival_exponent", ["$phongboost"] = "6", ["$phongfresnelranges"] = "[.8 .8 1]", ["$bumpmap"] = "models/csgo_knife/flat_normal", ["$envmap"] = "env_cubemap", ["$basealphaenvmapmask"] = "1", ["$envmapfresnel"] = "1", ["$envmaptint"] = "[.2 .2 .2]" },
         classes = {
             csgo_survival_fade = { skin = "fade", material = "models/csgo_knife/knife_survival", vmt = "painted", fallbackSeed = 0 },
             csgo_survival_case = { skin = "case", material = "models/csgo_knife/knife_survival", vmt = "painted", fallbackSeed = 0 },
             csgo_survival_marblefade = { skin = "marblefade", material = "models/csgo_knife/knife_survival", vmt = "painted", fallbackSeed = 0 },
-            csgo_survival_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/knife_survival", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_survival_crimsonweb_handle.png" },
+            csgo_survival_crimsonwebs = { skin = "crimsonweb", material = "models/csgo_knife/knife_survival", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_survival_crimsonweb_handle" },
             csgo_survival_damascus = { skin = "damascus", material = "models/csgo_knife/knife_survival", vmt = "painted", fallbackSeed = 0 },
             csgo_survival_slaughter = { skin = "slaughter", material = "models/csgo_knife/knife_survival", vmt = "painted", fallbackSeed = 0 },
             csgo_survival_tiger = { skin = "tiger", material = "models/csgo_knife/knife_survival", vmt = "painted", fallbackSeed = 0 },
-            csgo_survival_boreal = { skin = "boreal", material = "models/csgo_knife/knife_survival", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_survival_boreal_handle.png" },
-            csgo_survival_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_survival", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_survival_ddpat_handle.png" },
+            csgo_survival_boreal = { skin = "boreal", material = "models/csgo_knife/knife_survival", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_survival_boreal_handle" },
+            csgo_survival_ddpat = { skin = "ddpat", material = "models/csgo_knife/knife_survival", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_survival_ddpat_handle" },
             csgo_survival_bluesteel = { skin = "bluesteel", material = "models/csgo_knife/knife_survival", vmt = "painted", fallbackSeed = 0 },
             csgo_survival_rustcoat = { skin = "rustcoat", material = "models/csgo_knife/knife_survival", vmt = "painted", fallbackSeed = 0 },
             csgo_survival_stained = { skin = "stained", material = "models/csgo_knife/knife_survival", vmt = "painted", fallbackSeed = 0 },
-            csgo_survival_night = { skin = "night", material = "models/csgo_knife/knife_survival", skinTexture = MAT .. "knife_survival_night.png" },
+            csgo_survival_night = { skin = "night", material = "models/csgo_knife/knife_survival", skinTexture = MAT .. "knife_survival_night_pat" },
             csgo_survival_scorched = { skin = "scorched", material = "models/csgo_knife/knife_survival", vmt = "painted", fallbackSeed = 0 },
             csgo_survival_safari_mesh = { skin = "safari_mesh", material = "models/csgo_knife/knife_survival", vmt = "painted", fallbackSeed = 0 },
             csgo_survival_urban_masked = { skin = "urban_masked", material = "models/csgo_knife/knife_survival", vmt = "painted", fallbackSeed = 0 },
@@ -1541,10 +1643,10 @@ P.Knives = {
             csgo_survival_gamma_doppler_p2 = { skin = "gamma_doppler_p2", material = "models/csgo_knife/knife_survival", vmt = "painted", fallbackSeed = 0 },
             csgo_survival_gamma_doppler_p3 = { skin = "gamma_doppler_p3", material = "models/csgo_knife/knife_survival", vmt = "painted", fallbackSeed = 0 },
             csgo_survival_gamma_doppler_p4 = { skin = "gamma_doppler_p4", material = "models/csgo_knife/knife_survival", vmt = "painted", fallbackSeed = 0 },
-            csgo_survival_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_survival", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_survival_bright_water_handle.png" },
+            csgo_survival_bright_water = { skin = "bright_water", material = "models/csgo_knife/knife_survival", vmt = "painted", fallbackSeed = 0, handleTexture = MAT .. "knife_survival_bright_water_handle" },
             csgo_survival_freehand = { skin = "freehand", material = "models/csgo_knife/knife_survival", vmt = "painted", fallbackSeed = 0 },
-            csgo_survival_lore = { skin = "lore", material = "models/csgo_knife/knife_survival", skinTexture = MAT .. "knife_survival_lore.png" },
-            csgo_survival_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/knife_survival", skinTexture = MAT .. "knife_survival_black_laminate.png" },
+            csgo_survival_lore = { skin = "lore", material = "models/csgo_knife/knife_survival", skinTexture = MAT .. "knife_survival_lore" },
+            csgo_survival_black_laminate = { skin = "black_laminate", material = "models/csgo_knife/knife_survival", skinTexture = MAT .. "knife_survival_black_laminate" },
         },
     },
 }
@@ -1594,6 +1696,12 @@ P.NewSkinKnives = { bayonet = true, karambit = true }
 for kid in pairs(P.NewSkinKnives) do
     local knife = P.Knives[kid]
     for _, sk in ipairs(P.NewSkins) do
+        knife.classes["csgo_" .. kid .. "_" .. sk] = { skin = sk, material = knife.texture, vmt = "painted", fallbackSeed = 0 }
+    end
+end
+P.MarbleSkins = { "kintsugi_marble", "agate_marble", "gilded_marble", "dragon_scale", "carbon_fibre" }
+for kid, knife in pairs(P.Knives) do
+    for _, sk in ipairs(P.MarbleSkins) do
         knife.classes["csgo_" .. kid .. "_" .. sk] = { skin = sk, material = knife.texture, vmt = "painted", fallbackSeed = 0 }
     end
 end
@@ -1883,14 +1991,14 @@ local function drawMat(name, tex)
 end
 
 local texCache = {}
-local function pngTexture(path, wrap)
-    local key = path .. (wrap and "|w" or "")
-    if (texCache[key] != nil) then
-        return texCache[key] or nil
+local function patternTexture(path)
+    if (texCache[path] != nil) then
+        return texCache[path] or nil
     end
-    local m = Material(path, wrap and "noclamp smooth" or "smooth")
-    texCache[key] = (m and not m:IsError()) and m:GetTexture("$basetexture") or false
-    return texCache[key] or nil
+    local m = CreateMaterial("vcpat_tex_" .. util.CRC(path), "UnlitGeneric", { ["$basetexture"] = path })
+    local tex = m and m:GetTexture("$basetexture")
+    texCache[path] = (tex and not tex:IsError()) and tex or false
+    return texCache[path] or nil
 end
 
 local vmtCache = {}
@@ -1922,6 +2030,8 @@ P.Finishes = {
     paint = { shine = 0.5, phong = 20, envmap = 0.04 },
     pearl = { shine = 1.0, phong = 10, envmap = 0.2, pearl = true, gloss = true },
     holo = { shine = 1.0, phong = 16, envmap = 0.3, pearl = true, gloss = true },
+    marble = { shine = 1.0, phong = 28, envmap = 0.2, gloss = true },
+    gem = { shine = 1.0, phong = 40, envmap = 0.45, gloss = true },
 }
 P.SkinFinish = {
     fade = "anodized", marblefade = "anodized", slaughter = "anodized", tiger = "anodized", freehand = "anodized",
@@ -1929,7 +2039,7 @@ P.SkinFinish = {
     doppler_ruby = "pearl", doppler_sapphire = "pearl", doppler_blackpearl = "pearl",
     gamma_doppler = "pearl", gamma_doppler_p1 = "pearl", gamma_doppler_p2 = "pearl", gamma_doppler_p3 = "pearl", gamma_doppler_p4 = "pearl",
     case = "patina", damascus = "patina", bluesteel = "patina", rustcoat = "patina", stained = "patina",
-    plasma = "anodized", aurora_drift = "anodized", lava_flow = "patina", glitch = "paint", energy_sweep = "anodized", frost_creep = "anodized", electric_arc = "anodized", galaxy = "anodized", ripple = "anodized", burn = "patina", drip = "anodized", creamy = "paint", chromatic_case = "patina", neon_tiger = "anodized", hex_grid = "anodized",
+    plasma = "anodized", aurora_drift = "anodized", kintsugi_marble = "anodized", agate_marble = "anodized", dragon_scale = "patina", carbon_fibre = "anodized", lava_flow = "patina", glitch = "paint", energy_sweep = "anodized", frost_creep = "anodized", electric_arc = "anodized", galaxy = "anodized", ripple = "anodized", burn = "patina", drip = "anodized", creamy = "paint", chromatic_case = "patina", neon_tiger = "anodized", hex_grid = "anodized",
     zebra_pop = "paint", leopard_pop = "paint", digital_camo = "paint", crimsonweb = "paint", boreal = "paint", ddpat = "paint", bright_water = "paint",
     scorched = "paint", safari_mesh = "paint", urban_masked = "paint", nightstripe = "paint", ultraviolet_paint = "paint",
 }
@@ -1941,7 +2051,7 @@ function P.Finish(skin)
         return nil
     end
     local f = P.Finishes[skin.finish or P.SkinFinish[skin.animatedFrom or skin.id] or "paint"] or P.Finishes.paint
-    local warp = f.pearl and pearlCv:GetBool() and ("csgo_knife/patterns/warp/" .. (skin.warpId or skin.id))
+    local warp = f.pearl and pearlCv:GetBool() and ("models/csgo_knife/warp/" .. (skin.warpId or skin.id))
     if (warp and not file.Exists("materials/" .. warp .. ".vtf", "GAME")) then
         warp = nil
     end
@@ -1968,7 +2078,8 @@ function P.ApplyFinish(m, skin, knife)
     end
     local k = knife and knife.shineScale or 1
     m:SetFloat("$phongboost", f.phong * k)
-    m:SetVector("$envmaptint", Vector(f.envmap * k, f.envmap * k, f.envmap * k))
+    local ek = f.envmap * k * ((knife and knife.envmapScale) or 1)
+    m:SetVector("$envmaptint", Vector(ek, ek, ek))
 end
 
 local function knifeRT(i, size)
@@ -2009,7 +2120,7 @@ function P.PaintedFor(knife)
 end
 
 local function slotMaterial(i, entry)
-    local sp = (entry.vmt == "painted") and P.PaintedFor(entry.knife) or P.SkinParams(entry.material)
+    local sp = P.PaintedFor(entry.knife)
     if (not sp) then
         return nil
     end
@@ -2018,7 +2129,7 @@ local function slotMaterial(i, entry)
     if (f and f.envmap > 0) then
         params["$envmap"] = "env_cubemap"
         params["$envmapfresnel"] = "1"
-        local ek = f.envmap * (entry.knife.shineScale or 1)
+        local ek = f.envmap * (entry.knife.shineScale or 1) * (entry.knife.envmapScale or 1)
         params["$envmaptint"] = string.format("[%f %f %f]", ek, ek, ek)
     end
     if (f and f.warp) then
@@ -2801,7 +2912,7 @@ local function fxShade(f, u0, u1, steps, g0, g1, spread)
 end
 
 P.Effects.burn = function(knife, skin, pl, size, fx, now)
-    local noise = pngTexture(fx.noise, true)
+    local noise = patternTexture(fx.noise)
     if (not noise) then
         return
     end
@@ -2971,7 +3082,7 @@ P.Effects.glitch = function(knife, skin, pl, size, fx, now)
 end
 
 P.Effects.lava = function(knife, skin, pl, size, fx, now)
-    local tex = pngTexture(fx.image, true)
+    local tex = patternTexture(fx.image)
     if (not tex) then
         return
     end
@@ -3035,7 +3146,7 @@ function P.PaintSkin(entry, pl, layer, knifeView, handleColor)
     startTarget(paintRT(size), size)
     render.OverrideAlphaWriteEnable(true, true)
     if (pat.image) then
-        local tex = pngTexture(pat.image, true)
+        local tex = patternTexture(pat.image)
         if (not tex) then
             render.OverrideAlphaWriteEnable(false) endTarget()
             return false
@@ -3066,7 +3177,7 @@ function P.PaintSkin(entry, pl, layer, knifeView, handleColor)
         render.Clear(r, g, b, skin.clearBase and 0 or 255)
         render.OverrideBlend(true, BLEND_SRC_ALPHA, BLEND_ONE_MINUS_SRC_ALPHA, BLENDFUNC_ADD, BLEND_ONE, BLEND_ONE_MINUS_SRC_ALPHA, BLENDFUNC_ADD)
         for i = 1, 3 do
-            local tex = pngTexture(pat.weights[i], not pat.clamp)
+            local tex = patternTexture(pat.weights[i])
             if (not tex) then
                 render.OverrideBlend(false) render.OverrideAlphaWriteEnable(false) endTarget()
                 return false
@@ -3085,7 +3196,7 @@ function P.PaintSkin(entry, pl, layer, knifeView, handleColor)
         render.OverrideAlphaWriteEnable(true, true)
     end
     if (handleColor and knife.handleMask) then
-        local ht = pngTexture(knife.handleMask)
+        local ht = patternTexture(knife.handleMask)
         if (ht) then
             local hm = drawMat("handlemask_" .. knife.id, ht)
             local k = Brightness(skin)
@@ -3113,7 +3224,7 @@ local function WearMask(knife, amount)
     if (not knife.wear or amount <= 0.001) then
         return nil
     end
-    local tex = pngTexture(knife.wear)
+    local tex = patternTexture(knife.wear)
     if (not tex) then
         return nil
     end
@@ -3157,7 +3268,7 @@ end
 local buildBaked
 
 local function drawGrime(knife, grimeAmt)
-    local grimeTex = grimeAmt > 0.005 and knife.grime and pngTexture(knife.grime, true)
+    local grimeTex = grimeAmt > 0.005 and knife.grime and patternTexture(knife.grime)
     if (not grimeTex) then
         return
     end
@@ -3172,12 +3283,12 @@ end
 
 buildBaked = function(slot, entry, knife, plain, layer, amount)
     local size = knife.size
-    local st = entry.skinTexture and pngTexture(entry.skinTexture) or Material(entry.material):GetTexture("$basetexture")
+    local st = entry.skinTexture and patternTexture(entry.skinTexture) or Material(entry.material):GetTexture("$basetexture")
     if (not st or st:IsError()) then
         return false
     end
     local skin = drawMat("skinbase_" .. entry.id, st)
-    local ht = knife.handleMask and pngTexture(knife.handleMask)
+    local ht = knife.handleMask and patternTexture(knife.handleMask)
     local handle = ht and drawMat("handlemask_" .. knife.id, ht)
     local wearMask = WearMask(knife, amount)
 
@@ -3284,7 +3395,7 @@ local function build(slot)
         knife = knife.hydroView
     end
     local size = knife.size
-    local layerTex = pngTexture(knife.layer)
+    local layerTex = patternTexture(knife.layer)
     if (not layerTex) then
         return false
     end
@@ -3294,11 +3405,11 @@ local function build(slot)
     end
     local plain = drawMat("plain_" .. knife.id, Material(knife.texture):GetTexture("$basetexture"))
     local skinBase, handleMask
-    local paintHandle = (entry.skinData.paintHandle or entry.paintHandle or solidHandle) and knife.handleMask and pngTexture(knife.handleMask)
+    local paintHandle = (entry.skinData.paintHandle or entry.paintHandle or solidHandle) and knife.handleMask and patternTexture(knife.handleMask)
     paintHandle = paintHandle and drawMat("handlemask_" .. knife.id, paintHandle)
     if (entry.skinData.handleFromSkin) then
-        local st = entry.handleTexture and pngTexture(entry.handleTexture) or Material(entry.material):GetTexture("$basetexture")
-        local ht = knife.handleMask and pngTexture(knife.handleMask)
+        local st = entry.handleTexture and patternTexture(entry.handleTexture) or Material(entry.material):GetTexture("$basetexture")
+        local ht = knife.handleMask and patternTexture(knife.handleMask)
         if (st and not st:IsError()) then
             skinBase = drawMat("skinbase_" .. entry.id, st)
             handleMask = ht and drawMat("handlemask_" .. knife.id, ht)
@@ -3359,10 +3470,44 @@ local function build(slot)
         render.OverrideBlend(true, BLEND_DST_ALPHA, BLEND_ONE_MINUS_DST_ALPHA, BLENDFUNC_ADD, BLEND_ZERO, BLEND_ONE, BLENDFUNC_ADD)
         drawFull(paint)
 
+        local aoTex = knife.ao and patternTexture(knife.ao)
+        if (aoTex) then
+            render.OverrideBlend(true, BLEND_DST_COLOR, BLEND_ZERO, BLENDFUNC_ADD, BLEND_ZERO, BLEND_ONE, BLENDFUNC_ADD)
+            drawFull(drawMat("ao_" .. knife.id, aoTex))
+        end
+
         drawGrime(knife, P.GrimeAmount(slot.wear, entry.skinData))
 
         render.OverrideAlphaWriteEnable(true, true)
         render.OverrideColorWriteEnable(true, false)
+        local metalLayer = entry.skinData.metalLayer
+        local metalTex = metalLayer and patternTexture(P.Patterns[entry.skinData.pattern].weights[metalLayer])
+        if (metalTex) then
+            local stone = entry.skinData.stoneShine or 0.5
+            local boost = math.min((1 - stone) / stone, 1)
+            local solid = drawMat("solid_white", "color/white")
+            solid:SetFloat("$alpha", stone)
+            render.OverrideBlend(true, BLEND_ZERO, BLEND_ONE, BLENDFUNC_ADD, BLEND_ZERO, BLEND_SRC_ALPHA, BLENDFUNC_ADD)
+            drawFull(solid)
+            solid:SetFloat("$alpha", 1)
+            local metalMat = drawMat("metal_" .. entry.skinData.pattern, metalTex)
+            metalMat:SetFloat("$alpha", boost)
+            render.OverrideBlend(true, BLEND_ZERO, BLEND_ONE, BLENDFUNC_ADD, BLEND_DST_ALPHA, BLEND_ONE, BLENDFUNC_ADD)
+            local parts = P.PatternParts(knife, entry.skinData, pl)
+            for _, part in ipairs(parts) do
+                patternQuad(metalMat, size, part.uvAt, 1, 1, 1, part.rect)
+            end
+            metalMat:SetFloat("$alpha", 1)
+            local sparkleTex = entry.skinData.sparkle and patternTexture(MAT .. "cs2_gem_sparkle")
+            if (sparkleTex) then
+                local sparkleMat = drawMat("gem_sparkle", sparkleTex)
+                sparkleMat:SetFloat("$alpha", boost)
+                for _, part in ipairs(parts) do
+                    patternQuad(sparkleMat, size, part.uvAt, 1, 1, 1, part.rect)
+                end
+                sparkleMat:SetFloat("$alpha", 1)
+            end
+        end
         local finish = (not knife.plainFinish) and P.Finish(entry.skinData) or nil
         if (finish) then
             local solid = drawMat("solid_white", "color/white")
@@ -3407,9 +3552,6 @@ function P.GetMaterial(entry, seed, wear)
 
     if (entry and entry.skinData and entry.skinData.baked) then
         if ((tonumber(wear) or -1) < 0) then
-            if (not entry.skinTexture) then
-                return nil
-            end
             wear = 0
         end
         seed = 0
@@ -3729,7 +3871,7 @@ local function srcMat(path)
     if (srcMats[path] != nil) then
         return srcMats[path] or nil
     end
-    local tex = pngTexture(path, true)
+    local tex = patternTexture(path)
     if (not tex) then
         srcMats[path] = false
         return nil

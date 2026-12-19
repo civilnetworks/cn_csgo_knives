@@ -1,6 +1,15 @@
 VertexLitGeneric
 {
-	"$baseTexture" 	 "models/csgo_knife/knife_m9_bay"
-	"$bumpMap"  "models/csgo_knife/flat_normal"
-	"$phongExponentTexture"	   "models/csgo_knife/green_exponent"
+	"$baseTexture"	"models/csgo_knife/knife_m9_bay"
+	"$bumpMap"	"models/csgo_knife/m9_mask"
+	"$phong"	"1"
+	"$phongExponentTexture"	"models/csgo_knife/m9_exponent"
+	"$phongBoost"	"8"
+	"$phongAlbedoTint"	"1"
+	"$phongAlbedoBoost"	"100"
+	"$phongFresnelRanges"	"[.2 .5 1]"
+	"$envmap"	"env_cubemap"
+	"$normalmapalphaenvmapmask"	"1"
+	"$envmapFresnel"	"1"
+	"$envmapTint"	"[.2 .2 .2]"
 }

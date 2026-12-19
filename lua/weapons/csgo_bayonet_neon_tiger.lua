@@ -14,6 +14,7 @@ end
 SWEP.PrintName      = "Bayonet Knife" .. " | " .. "Tiger Stripe Neon"
 SWEP.Category       = "CS:GO Knives - Custom"
 SWEP.SubCategory    = "Bayonet Knife"
+SWEP.IconOverride   = "vgui/entities/csgo_bayonet"
 
 SWEP.Spawnable      = true
 SWEP.AdminSpawnable = true

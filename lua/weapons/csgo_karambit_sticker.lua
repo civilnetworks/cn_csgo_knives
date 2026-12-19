@@ -14,6 +14,7 @@ end
 SWEP.PrintName      = "Karambit Knife" .. " | " .. "Sticker"
 SWEP.Category       = "CS:GO Knives - Custom"
 SWEP.SubCategory    = "Karambit Knife"
+SWEP.IconOverride   = "vgui/entities/csgo_karambit"
 
 SWEP.Spawnable      = true
 SWEP.AdminSpawnable = true
