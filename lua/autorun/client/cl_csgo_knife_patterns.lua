@@ -2419,15 +2419,52 @@ local function fxHue(out, h)
 end
 
 local FX_HOLO_STRIPS = 256
+local fxVec = Vector()
+local fxMeshMaterial
 
-local function drawBand(cx, cy, dx, dy, deg, width, c, alpha)
-    local stripW = width / FX_BAND_STEPS
-    for i = -FX_BAND_STEPS, FX_BAND_STEPS do
-        local k = 1 - math.abs(i) / FX_BAND_STEPS
-        local o = i * stripW
-        surface.SetDrawColor(c[1] * 255, c[2] * 255, c[3] * 255, alpha * k * k)
-        surface.DrawTexturedRectRotated(cx + dx * o, cy + dy * o, stripW + 1, FX_BAND_LENGTH, deg)
+local function fxMeshMat()
+    if (not fxMeshMaterial) then
+        fxMeshMaterial = CreateMaterial("vcpat_fxmesh", "UnlitGeneric", {
+            ["$basetexture"] = "color/white",
+            ["$translucent"] = "1",
+            ["$vertexcolor"] = "1",
+            ["$vertexalpha"] = "1",
+            ["$ignorez"] = "1",
+            ["$nocull"] = "1",
+            ["$gammacolorread"] = "1",
+            ["$linearwrite"] = "1",
+        })
     end
+    return fxMeshMaterial
+end
+
+local function fxVertex(x, y, r, g, b, a)
+    fxVec:SetUnpacked(x, y, 0)
+    mesh.Position(fxVec)
+    mesh.Color(r, g, b, a)
+    mesh.AdvanceVertex()
+end
+
+local function fxQuad(x1, y1, x2, y2, lx, ly, r1, g1, b1, a1, r2, g2, b2, a2)
+    fxVertex(x1 - lx, y1 - ly, r1, g1, b1, a1)
+    fxVertex(x1 + lx, y1 + ly, r1, g1, b1, a1)
+    fxVertex(x2 + lx, y2 + ly, r2, g2, b2, a2)
+    fxVertex(x2 - lx, y2 - ly, r2, g2, b2, a2)
+end
+
+local function drawBand(cx, cy, dx, dy, width, c, alpha)
+    local stripW = width / FX_BAND_STEPS
+    local lx, ly = -dy * FX_BAND_LENGTH * 0.5, dx * FX_BAND_LENGTH * 0.5
+    local r, g, b = c[1] * 255, c[2] * 255, c[3] * 255
+    render.SetMaterial(fxMeshMat())
+    mesh.Begin(MATERIAL_QUADS, FX_BAND_STEPS * 2)
+    for i = -FX_BAND_STEPS, FX_BAND_STEPS - 1 do
+        local k1 = 1 - math.abs(i) / FX_BAND_STEPS
+        local k2 = 1 - math.abs(i + 1) / FX_BAND_STEPS
+        local o1, o2 = i * stripW, (i + 1) * stripW
+        fxQuad(cx + dx * o1, cy + dy * o1, cx + dx * o2, cy + dy * o2, lx, ly, r, g, b, alpha * k1 * k1, r, g, b, alpha * k2 * k2)
+    end
+    mesh.End()
 end
 
 P.Effects.sweep = function(knife, skin, pl, size, fx, now)
@@ -2463,12 +2500,12 @@ P.Effects.sweep = function(knife, skin, pl, size, fx, now)
 
         local trailU = -0.08 + 1.16 * math.Clamp(p - fx.trail * 0.5, 0, 1)
         local tx, ty = fxAt(f, trailU, 0)
-        drawBand(tx, ty, f.dx, f.dy, f.deg, width * 3, col, glow * 0.3 * math.Clamp(1 + fx.trail - p, 0, 1))
+        drawBand(tx, ty, f.dx, f.dy, width * 3, col, glow * 0.3 * math.Clamp(1 + fx.trail - p, 0, 1))
 
         if (p <= 1) then
             local cx, cy = fxAt(f, -0.08 + 1.16 * p, 0)
-            drawBand(cx, cy, f.dx, f.dy, f.deg, width, col, glow)
-            drawBand(cx, cy, f.dx, f.dy, f.deg, width * 0.3, core, 255)
+            drawBand(cx, cy, f.dx, f.dy, width, col, glow)
+            drawBand(cx, cy, f.dx, f.dy, width * 0.3, core, 255)
         end
 
         fxUnscissor(blade)
@@ -2497,17 +2534,27 @@ P.Effects.holo = function(knife, skin, pl, size, fx, now)
     local band = fx.bandWidth * s
     local strength = fxValue(pl, fx, "strength")
     local half = size * 0.5
+    local lx, ly = -dy * FX_BAND_LENGTH * 0.5, dx * FX_BAND_LENGTH * 0.5
+    local base = (1 - strength) * 255
+    local tint = strength * 255
 
     cam.Start2D()
-    surface.SetMaterial(fxWhite())
     render.OverrideBlend(true, BLEND_DST_COLOR, BLEND_ZERO, BLENDFUNC_ADD, BLEND_ZERO, BLEND_ONE, BLENDFUNC_ADD)
-    for i = 0, FX_HOLO_STRIPS - 1 do
-        local o = (i + 0.5) * stripW - span * 0.5
-        local c = fxHue(fxPrismColor, o / band + phase)
-        surface.SetDrawColor((1 - strength + c[1] * strength) * 255, (1 - strength + c[2] * strength) * 255, (1 - strength + c[3] * strength) * 255, 255)
-        surface.DrawTexturedRectRotated(half + dx * o, half + dy * o, stripW + 1, FX_BAND_LENGTH, deg)
+    render.SetMaterial(fxMeshMat())
+    mesh.Begin(MATERIAL_QUADS, FX_HOLO_STRIPS)
+    local o1 = -span * 0.5
+    local c = fxHue(fxPrismColor, o1 / band + phase)
+    local r1, g1, b1 = base + c[1] * tint, base + c[2] * tint, base + c[3] * tint
+    for i = 1, FX_HOLO_STRIPS do
+        local o2 = i * stripW - span * 0.5
+        c = fxHue(fxPrismColor, o2 / band + phase)
+        local r2, g2, b2 = base + c[1] * tint, base + c[2] * tint, base + c[3] * tint
+        fxQuad(half + dx * o1, half + dy * o1, half + dx * o2, half + dy * o2, lx, ly, r1, g1, b1, 255, r2, g2, b2, 255)
+        o1, r1, g1, b1 = o2, r2, g2, b2
     end
+    mesh.End()
 
+    surface.SetMaterial(fxWhite())
     render.OverrideBlend(true, BLEND_SRC_ALPHA, BLEND_ONE, BLENDFUNC_ADD, BLEND_ZERO, BLEND_ONE, BLENDFUNC_ADD)
     local seed = (pl.baseOx or pl.ox) * 1000
     local glitter = fxValue(pl, fx, "glitter")
@@ -2561,14 +2608,14 @@ local function fxDot(x, y, r, cr, cg, cb, a)
     surface.DrawTexturedRectRotated(x, y, r * 0.8, r * 0.8, 45)
 end
 
-local function fxFill(f, u0, u1, steps, cr, cg, cb, a0, a1)
-    local w = (u1 - u0) * f.len / steps
-    for i = 0, steps - 1 do
-        local k = (i + 0.5) / steps
-        local x, y = fxAt(f, u0 + (u1 - u0) * k, 0)
-        surface.SetDrawColor(cr, cg, cb, a0 + (a1 - a0) * k)
-        surface.DrawTexturedRectRotated(x, y, w + 1, f.half * 2.4, f.deg)
-    end
+local function fxFill(f, u0, u1, cr, cg, cb, a0, a1)
+    local x1, y1 = fxAt(f, u0, 0)
+    local x2, y2 = fxAt(f, u1, 0)
+    local l = f.half * 1.2
+    render.SetMaterial(fxMeshMat())
+    mesh.Begin(MATERIAL_QUADS, 1)
+    fxQuad(x1, y1, x2, y2, -f.dy * l, f.dx * l, cr, cg, cb, a0, cr, cg, cb, a1)
+    mesh.End()
 end
 
 P.Effects.frost = function(knife, skin, pl, size, fx, now)
@@ -2610,8 +2657,8 @@ P.Effects.frost = function(knife, skin, pl, size, fx, now)
 
         render.OverrideBlend(false)
         local coverA = shatter and (1 - math.min(breakK * 3, 1)) or alpha
-        fxFill(f, front - 0.06, front + 0.02, 6, tr, tg, tb, 0, fx.cover * coverA)
-        fxFill(f, front + 0.02, 1.1, 20, tr, tg, tb, fx.cover * coverA, fx.cover * coverA * 1.15)
+        fxFill(f, front - 0.06, front + 0.02, tr, tg, tb, 0, fx.cover * coverA)
+        fxFill(f, front + 0.02, 1.1, tr, tg, tb, fx.cover * coverA, fx.cover * coverA * 1.15)
 
         fxAdditive()
         for i = 1, fx.crystals do
@@ -2639,7 +2686,7 @@ P.Effects.frost = function(knife, skin, pl, size, fx, now)
             end
         end
         if (flash > 0) then
-            fxFill(f, -0.1, 1.1, 4, 255, 255, 255, 120 * flash, 120 * flash)
+            fxFill(f, -0.1, 1.1, 255, 255, 255, 120 * flash, 120 * flash)
         end
         fxUnscissor(blade)
     end
@@ -2747,7 +2794,7 @@ P.Effects.arc = function(knife, skin, pl, size, fx, now)
             end
             local x1, y1 = fxAt(f, u0, fxHash(key + 0.2) * 0.6 - 0.3)
             local x2, y2 = fxAt(f, u0 + fx.bigSpan * (0.7 + 0.3 * fxHash(key + 0.3)), fxHash(key + 0.4) * 0.6 - 0.3)
-            fxFill(f, -0.1, 1.1, 6, r, g, b, 45 * bigEnv, 45 * bigEnv)
+            fxFill(f, -0.1, 1.1, r, g, b, 45 * bigEnv, 45 * bigEnv)
             local mx, my = fxBolt(x1, y1, x2, y2, key, slot, frac, fx.segs + 6, fx.jag, s * fx.bigThick, bigEnv, r, g, b, kr, kg, kb)
             for br = 1, fx.branches do
                 local bx, by = fxAt(f, u0 + fx.bigSpan * (0.3 + 0.4 * fxHash(key + br * 1.7)), (fxHash(key + br * 2.3) < 0.5) and -0.85 or 0.85)
@@ -2900,15 +2947,14 @@ local function fxNoiseQuad(mat, f, sx, sy, tx, ty, alpha, spread)
     surface.DrawTexturedRectRotated(x, y, f.len * 1.4, f.half * 2.6 * spread, f.deg)
 end
 
-local function fxShade(f, u0, u1, steps, g0, g1, spread)
-    local w = (u1 - u0) * f.len / steps
-    for i = 0, steps - 1 do
-        local k = (i + 0.5) / steps
-        local g = g0 + (g1 - g0) * k
-        local x, y = fxAt(f, u0 + (u1 - u0) * k, 0)
-        surface.SetDrawColor(g, g, g, 255)
-        surface.DrawTexturedRectRotated(x, y, w + 1, f.half * 2.8 * spread, f.deg)
-    end
+local function fxShade(f, u0, u1, g0, g1, spread)
+    local x1, y1 = fxAt(f, u0, 0)
+    local x2, y2 = fxAt(f, u1, 0)
+    local l = f.half * 1.4 * spread
+    render.SetMaterial(fxMeshMat())
+    mesh.Begin(MATERIAL_QUADS, 1)
+    fxQuad(x1, y1, x2, y2, -f.dy * l, f.dx * l, g0, g0, g0, 255, g1, g1, g1, 255)
+    mesh.End()
 end
 
 P.Effects.burn = function(knife, skin, pl, size, fx, now)
@@ -2943,12 +2989,12 @@ P.Effects.burn = function(knife, skin, pl, size, fx, now)
             fxNoiseQuad(noiseMat, f, layer.scale * 2.1, layer.scale * 1.3 * spread, -now * layer.speed * 1.7 * speedMul + li * 0.53, bi * 0.41, 170, spread)
             render.OverrideBlend(true, BLEND_DST_COLOR, BLEND_ZERO, BLENDFUNC_ADD, BLEND_ZERO, BLEND_ONE, BLENDFUNC_ADD)
             surface.SetMaterial(fxWhite())
-            fxShade(f, -0.25, -0.06, 2, 0, 0, spread)
+            fxShade(f, -0.25, -0.06, 0, 0, spread)
             local reach = math.min(layer.reach * height * pulse, 1.1)
-            fxShade(f, -0.06, reach, 18, 255, 0, spread)
-            fxShade(f, reach, 1.3, 4, 0, 0, spread)
+            fxShade(f, -0.06, reach, 255, 0, spread)
+            fxShade(f, reach, 1.3, 0, 0, spread)
             render.OverrideBlend(true, BLEND_ONE, BLEND_ONE, BLENDFUNC_REVERSE_SUBTRACT, BLEND_ZERO, BLEND_ONE, BLENDFUNC_ADD)
-            fxShade(f, -0.25, 1.3, 2, layer.bias * 255, layer.bias * 255, spread)
+            fxShade(f, -0.25, 1.3, layer.bias * 255, layer.bias * 255, spread)
             render.OverrideBlend(false)
             fxUnscissor(blade)
         end
@@ -2973,7 +3019,7 @@ P.Effects.burn = function(knife, skin, pl, size, fx, now)
     for bi, blade in ipairs(blades) do
         fxScissor(blade, s)
         local f = fxFrame(blade, s)
-        fxFill(f, -0.08, fx.ember * height, 12, hr, hg, hb, 90 * pulse, 0)
+        fxFill(f, -0.08, fx.ember * height, hr, hg, hb, 90 * pulse, 0)
         for i = 1, fxValue(pl, fx, "sparks") do
             local key = i * 3.91 + bi * 57
             local phase = (now * fx.sparkSpeed * (0.6 + 0.8 * fxHash(key)) + fxHash(key + 0.7)) % 1
